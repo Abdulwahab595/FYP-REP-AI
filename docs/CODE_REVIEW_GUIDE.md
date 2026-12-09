@@ -1,12 +1,13 @@
 # REP-AI code review guide
 
-Start with the current Android entry points and their tests. The app source corresponds to v0.22, with exercise selection, a shared live coaching layout and consistent saved-set summaries.
+Start with the current Android entry points and their tests. The app source corresponds to v0.23, with exercise selection, a shared live coaching layout, consistent saved-set summaries and exercise-specific correction wording.
 
 | Review area | Main files |
 | --- | --- |
 | Exercise-selection screen and coach destinations | `android/app/src/main/java/com/repai/dataset/armcheck/ExerciseSelectionActivity.kt` |
 | Shared camera, count, guidance and action layout | `android/app/src/main/java/com/repai/dataset/armcheck/CoachScreenLayout.kt` |
 | Saved final results, coverage and affected rep numbers | `CoachSetSummary.kt`, `CoachSetSummaryDialog.kt` and `CoachSetSummaryTest.kt` in `armcheck` |
+| Shared correction wording | `android/app/src/main/java/com/repai/dataset/armcheck/CoachCorrectionText.kt` |
 | Exercise navigation and curl coach | `android/app/src/main/java/com/repai/dataset/armcheck/ArmCheckActivity.kt` |
 | Curl counting, learned scores and coaching decisions | `CurlRepDetector.kt` in the `rep` package, and `CurlLearnedMath.kt`, `CurlCoachingPolicy.kt` in `armcheck` |
 | Shoulder-press session and coaching UI | `ShoulderCoachCore.kt`, `ShoulderCoachActivity.kt` and related `Shoulder*` files in `armcheck` |
@@ -30,6 +31,6 @@ Start with the current Android entry points and their tests. The app source corr
 
 Check that counting and depth assessment remain separate, weak or borderline measurements remain unassessed, and Finish cannot manufacture a completed rep. The direct mode should count its first completed squat as rep 1 and freeze assessments after eight. Check that the summary and movement review display the saved per-rep decisions and that voice cues come from fresh shallow-depth findings.
 
-The latest build passed all 228 JVM tests with zero failures, errors or skips. Software checks cover repetition counting, Python/Kotlin geometry consistency, saved feedback and comparison-review playback. The v0.22 source and APK checks are recorded in `set-ui-v22-delivery-receipt.json`. New summary checks verify that the final saved states determine affected rep numbers and assessment coverage. Raw-rule results do not override final unknown decisions.
+The latest build passed all 228 JVM tests with zero failures, errors or skips. Software checks cover repetition counting, Python/Kotlin geometry consistency, saved feedback and comparison-review playback. The v0.23 source and APK checks are recorded in `voice-v23-delivery-receipt.json`. Recorded wording substitutions preserve the existing speech guards and priorities. Summary checks verify that final saved states determine affected rep numbers and assessment coverage. Raw-rule results do not override final unknown decisions.
 
-Device checks cover live camera sampling, audible corrections, recording save and Android review playback. The user confirmed v0.21's live-screen layout. The v0.22 native summary layout and summary/review navigation check is pending.
+Device checks cover live camera sampling, audible corrections, recording save and Android review playback. The user confirmed v0.21's live-screen layout. The v0.22 native summary/navigation and the audible delivery of the new v0.23 wording remain pending.

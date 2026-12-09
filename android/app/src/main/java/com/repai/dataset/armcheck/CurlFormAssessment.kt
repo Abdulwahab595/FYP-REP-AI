@@ -43,8 +43,8 @@ data class CurlFormResult(
     val profileId: String get() = profile.id
     /** One target-specific cue; absence is never an overall correct-form verdict. */
     val correction: String? get() = when {
-        incompleteExtension.state == CurlIssueState.PRESENT -> "Lower the weight a little further with control."
-        elbowMovement.state == CurlIssueState.PRESENT -> "Keep your upper arm steady by your side."
+        incompleteExtension.state == CurlIssueState.PRESENT -> CoachCorrectionText.CURL_EXTENSION
+        elbowMovement.state == CurlIssueState.PRESENT -> CoachCorrectionText.CURL_UPPER_ARM
         else -> null
     }
 }

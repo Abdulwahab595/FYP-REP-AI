@@ -117,7 +117,7 @@ class ShoulderCoachTest {
     }
     @Test fun targetAnnouncementRetainsLastRepCorrection() {
         val cue=ShoulderSpeechPolicy().next(live(8,ShoulderExtensionState.INCOMPLETE_EXTENSION),10000)!!
-        assertEquals("target_reached",cue.kind);assertTrue(cue.text.contains("higher"))
+        assertEquals("target_reached",cue.kind);assertTrue(cue.text.contains("straighten your arms further"))
     }
     @Test fun movementReviewRetainsBothArmsAndStoredResults() {
         val s=session();stream(listOf(150.0,110.0)).forEach(s::append)

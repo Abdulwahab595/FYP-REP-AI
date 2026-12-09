@@ -19,15 +19,15 @@ class CurlCoachGuidanceTest {
         val x = message(issue = "selected_arm_visibility_low", count = 8, unavailable = true)
         assertTrue(x.text.contains("Right arm unclear"))
         assertTrue(x.needsAttention)
-        assertFalse(x.text.contains("Lower the weight"))
+        assertFalse(x.text.contains("let your arm straighten further"))
     }
 
     @Test fun finalCorrectionIsHighlightedOnlyWhileFreshAndRecording() {
         val x = message(elapsed = 7000)
-        assertEquals("Rep 2: Lower the weight a little further with control.", x.text)
+        assertEquals("Rep 2: Lower with control and let your arm straighten further.", x.text)
         assertTrue(x.needsAttention)
         for (y in listOf(message(elapsed = 7001), message(elapsed = 999), message(recording = false))) {
-            assertFalse(y.text.contains("Lower the weight"))
+            assertFalse(y.text.contains("let your arm straighten further"))
             assertFalse(y.needsAttention)
         }
     }
@@ -37,7 +37,7 @@ class CurlCoachGuidanceTest {
         val x = message(assessment = uncertain)
         assertTrue(x.text.contains("uncertain"))
         assertTrue(x.needsAttention)
-        assertFalse(x.text.contains("Lower the weight"))
+        assertFalse(x.text.contains("let your arm straighten further"))
         val clear = message(assessment = uncertain.copy(incompleteExtension = CurlIssueResult(CurlIssueState.NOT_OBSERVED, "clear")))
         assertTrue(clear.text.contains("Tracking your right arm"))
         assertFalse(clear.text.contains("correct"))
@@ -50,7 +50,7 @@ class CurlCoachGuidanceTest {
         val failed = message(unavailable = true)
         assertTrue(failed.text.contains("unavailable"))
         assertTrue(failed.needsAttention)
-        assertFalse(failed.text.contains("Lower the weight"))
+        assertFalse(failed.text.contains("let your arm straighten further"))
     }
 
     @Test fun targetShowsActualFinishReadinessInsteadOfStaleCorrection() {

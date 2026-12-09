@@ -10,7 +10,7 @@ object SquatCoachPresentation {
         val unknown=record.reps.size-shallow-reference
         val next=when {
             record.schemaVersion=="squat-coach-v3" -> when {
-                shallow>0 -> "Aim for thighs roughly parallel to the floor, with control and within a comfortable range."
+                shallow>0 -> "${CoachCorrectionText.SQUAT_DEPTH} Stay within a comfortable range."
                 unknown>0 -> "Keep a steady side view, your feet visible, and return to standing after each squat."
                 record.detectedReps==0 -> "Stand tall briefly, then squat and return to standing."
                 else -> "Keep the same controlled pace and depth."
@@ -18,7 +18,7 @@ object SquatCoachPresentation {
             record.schemaVersion=="squat-coach-v2" && record.depthReference?.status==SquatReferenceStatus.COLLECTING -> "Set two reliable, consistent complete reference reps before your working set."
             record.schemaVersion=="squat-coach-v2" && record.depthReference?.status==SquatReferenceStatus.LOST -> "Start a new set to establish a fresh depth target from the same fixed side view."
             record.schemaVersion=="squat-coach-v2" && record.referenceModel==null -> "Restart the app to try loading depth feedback. Counting remains available."
-            record.schemaVersion=="squat-coach-v2" && shallow>0 -> "Aim for your reference depth with control, within a comfortable range."
+            record.schemaVersion=="squat-coach-v2" && shallow>0 -> "${CoachCorrectionText.SQUAT_REFERENCE_DEPTH} Stay within a comfortable range."
             record.model==null -> "Restart the app before the next set to try loading depth feedback. Counting remains available."
             shallow>0 -> "Try a little more depth, with control and within a comfortable range."
             unknown>0 -> "Keep a steady side view, your feet visible, and finish standing before Finish."
@@ -72,6 +72,6 @@ class SquatCoachSpeechPolicy {
         if (rep.result.state!=SquatDepthState.SHALLOW || now-live.latestReceivedAtMs !in 0L..2000L) return null
         if (lastCorrection?.let { now-it<8000 }==true) return null
         lastCorrection=now
-        return SquatVoiceCue("SHALLOW_DEPTH","Try a little more depth, with control.")
+        return SquatVoiceCue("SHALLOW_DEPTH",CoachCorrectionText.SQUAT_GENERIC_DEPTH)
     }
 }

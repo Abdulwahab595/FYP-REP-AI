@@ -201,7 +201,7 @@ class SquatReferenceTest {
     @Test fun workingSpeechIsFreshSpecificCooledDownAndResetPerSession() {
         val rep=run(listOf(complete,complete,partial)).reps.single();val policy=SquatReferenceSpeechPolicy()
         val cue=policy.next(live(rep),1000);assertEquals("SHALLOW_DEPTH",cue?.kind)
-        assertTrue(cue!!.text.contains("toward your reference depth"));assertEquals(1,cue.repNumber)
+        assertTrue(cue!!.text.contains("saved depth target"));assertEquals(1,cue.repNumber)
         assertNull(policy.next(live(rep),1100));assertNull(policy.next(live(rep.copy(number=2),received=2000),2000))
         assertEquals("SHALLOW_DEPTH",policy.next(live(rep.copy(number=3),received=9500),9500)?.kind)
         assertEquals("SHALLOW_DEPTH",policy.next(live(rep,id="new",received=9600),9600)?.kind)
@@ -214,7 +214,7 @@ class SquatReferenceTest {
     @Test fun eighthShallowCorrectionIsNotMaskedByTargetAnnouncement() {
         val rep=run(listOf(complete,complete,partial)).reps.single().copy(number=8)
         val policy=SquatReferenceSpeechPolicy();val cue=policy.next(live(rep),1000)
-        assertEquals("SHALLOW_TARGET",cue?.kind);assertTrue(cue!!.text.contains("Go a little lower"))
+        assertEquals("SHALLOW_TARGET",cue?.kind);assertTrue(cue!!.text.contains("saved depth target"))
         assertNull(policy.next(live(rep),1100))
         val unknown=rep.copy(result=SquatDepthScore(SquatDepthState.UNKNOWN,null,"uncertain"))
         assertFalse(SquatReferenceSpeechPolicy().next(live(unknown),1000)!!.text.contains("lower"))

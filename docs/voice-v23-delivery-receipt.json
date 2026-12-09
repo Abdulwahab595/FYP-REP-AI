@@ -1,0 +1,320 @@
+{
+  "status": "Specific correction wording built and checked. Audible delivery of the new phrases and the v0.22 native summary still need phone confirmation.",
+  "apk": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\REP-AI-v0.23-Specific-Corrections.apk",
+  "apk_bytes": 63121518,
+  "apk_sha256": "bc1f76914d3c2a05861eda3f747235da64aad33fe02d49cf2db4af3af960b040",
+  "version_code": 23,
+  "version_name": "0.23-specific-corrections",
+  "package": "com.repai.dataset.armcheck",
+  "signer_sha256": "c4604fc0115e32ebfbe76d443f2f1eb87699452e676b16f9573556206c082ebc",
+  "update_signature_verified": true,
+  "tests": {
+    "tests": 228,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "Warning": 143
+  },
+  "source_check": {
+    "changed_existing_android_inputs": [
+      "android/app/src/main/java/com/repai/dataset/armcheck/CoachSetSummary.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/CurlFormAssessment.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/CurlSetReview.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/ShoulderCoachCore.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/ShoulderMovementReview.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/SquatCoachPresentation.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/SquatMovementReview.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/SquatReferencePresentation.kt",
+      "android/app/src/test/java/com/repai/dataset/armcheck/CoachSetSummaryTest.kt",
+      "android/app/src/test/java/com/repai/dataset/armcheck/CurlCoachGuidanceTest.kt",
+      "android/app/src/test/java/com/repai/dataset/armcheck/CurlFormAssessmentTest.kt",
+      "android/app/src/test/java/com/repai/dataset/armcheck/CurlSetReviewTest.kt",
+      "android/app/src/test/java/com/repai/dataset/armcheck/ShoulderCoachTest.kt",
+      "android/app/src/test/java/com/repai/dataset/armcheck/SquatReferenceTest.kt",
+      "android/app/build.gradle.kts"
+    ],
+    "other_v22_inputs_preserved": 141,
+    "new_android_inputs": [
+      "android/app/src/main/java/com/repai/dataset/armcheck/CoachCorrectionText.kt"
+    ],
+    "frozen_build_inputs": 157,
+    "wording_substitutions_verified_against_baseline": "29ee50ff5429202526787e31471e7ca3007c970a"
+  },
+  "all_apk_assets_identical": true,
+  "native_saved_result_checks": [
+    {
+      "case": "curl",
+      "summary_counts_coverage_and_rep_numbers_preserved": true,
+      "review_results_geometry_timing_and_initial_rep_preserved": true
+    },
+    {
+      "case": "press",
+      "summary_counts_coverage_and_rep_numbers_preserved": true,
+      "review_results_geometry_timing_and_initial_rep_preserved": true
+    },
+    {
+      "case": "squat-36",
+      "summary_counts_coverage_and_rep_numbers_preserved": true,
+      "review_results_geometry_timing_and_initial_rep_preserved": true
+    },
+    {
+      "case": "squat-38",
+      "summary_counts_coverage_and_rep_numbers_preserved": true,
+      "review_results_geometry_timing_and_initial_rep_preserved": true
+    },
+    {
+      "case": "squat-unknown",
+      "summary_counts_coverage_and_rep_numbers_preserved": true,
+      "review_results_geometry_timing_and_initial_rep_preserved": true
+    }
+  ],
+  "behavior_preserved": "Only the recorded text substitutions, shared correction constants, and saved squat-mode wording selection changed. Detection, scoring, counts, speech guards, priorities, freshness and cooldowns retain their baseline code.",
+  "visual_check": {
+    "reviews": [
+      {
+        "case": "curl",
+        "nativePayload": true,
+        "savedLabels": true,
+        "repPicker": 8,
+        "feedbackBeforeComparison": true,
+        "videoPlays": false,
+        "poseOverlay": true,
+        "halfSpeed": true,
+        "widths": [
+          320,
+          360,
+          720
+        ]
+      },
+      {
+        "case": "press",
+        "nativePayload": true,
+        "savedLabels": true,
+        "repPicker": 8,
+        "feedbackBeforeComparison": true,
+        "videoPlays": true,
+        "poseOverlay": true,
+        "halfSpeed": true,
+        "widths": [
+          320,
+          360,
+          720
+        ]
+      },
+      {
+        "case": "squat-36",
+        "nativePayload": true,
+        "savedLabels": true,
+        "repPicker": 8,
+        "feedbackBeforeComparison": true,
+        "videoPlays": true,
+        "poseOverlay": true,
+        "halfSpeed": true,
+        "widths": [
+          320,
+          360,
+          720
+        ]
+      },
+      {
+        "case": "squat-38",
+        "nativePayload": true,
+        "savedLabels": true,
+        "repPicker": 8,
+        "feedbackBeforeComparison": true,
+        "videoPlays": true,
+        "poseOverlay": true,
+        "halfSpeed": true,
+        "widths": [
+          320,
+          360,
+          720
+        ]
+      },
+      {
+        "case": "squat-unknown",
+        "nativePayload": true,
+        "savedLabels": true,
+        "repPicker": 8,
+        "feedbackBeforeComparison": true,
+        "videoPlays": false,
+        "poseOverlay": true,
+        "halfSpeed": true,
+        "widths": [
+          320,
+          360,
+          720
+        ]
+      }
+    ],
+    "summaryLayoutReference": [
+      {
+        "case": "curl",
+        "width": 320,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "curl",
+        "width": 320,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "curl",
+        "width": 360,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "curl",
+        "width": 360,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "press",
+        "width": 320,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "press",
+        "width": 320,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "press",
+        "width": 360,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "press",
+        "width": 360,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "squat-36",
+        "width": 320,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "squat-36",
+        "width": 320,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "squat-36",
+        "width": 360,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 535.203125
+      },
+      {
+        "case": "squat-36",
+        "width": 360,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 511.203125
+      },
+      {
+        "case": "squat-38",
+        "width": 320,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "squat-38",
+        "width": 320,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "squat-38",
+        "width": 360,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "squat-38",
+        "width": 360,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "squat-unknown",
+        "width": 320,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "squat-unknown",
+        "width": 320,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "squat-unknown",
+        "width": 360,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "squat-unknown",
+        "width": 360,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      }
+    ],
+    "errors": [],
+    "scope": "Desktop browser review of native saved payloads and real videos. Summary screenshots are HTML spacing references for native views. Android rendering and navigation need phone confirmation."
+  },
+  "phone_check": "Use existing saved sets to check updated guidance and the summary/review flow. Hear the new corrections during the next live set; no additional dataset recording is required solely for this wording update.",
+  "next_step": "Resolve any phone UI/wording feedback, then address the queued uneven-press assessment when requested. The general trained squat classifier remains an open development item.",
+  "build_log_sha256": "91fba4ad80e441227bc80801a0a89279f9dd9b6c3bce1e1f60b88f0bceac2b10"
+}

@@ -31,7 +31,7 @@ internal object ShoulderMovementReview {
                 ShoulderExtensionState.UNKNOWN -> CurlIssueState.UNKNOWN
             }
             CurlReplayRep(rep.number,state,CurlIssueState.UNKNOWN,
-                if(state==CurlIssueState.PRESENT) "Finish the upward press with control." else null,clip)
+                if(state==CurlIssueState.PRESENT) CoachCorrectionText.SHOULDER_EXTENSION else null,clip)
         }
         val initial=reps.firstOrNull { it.flagged && it.clip!=null } ?: reps.firstOrNull { it.clip!=null } ?: return null
         return CurlMovementReview("both",record.detectedReps,initial.number,reps,record.video?.fileName,"shoulder_press")

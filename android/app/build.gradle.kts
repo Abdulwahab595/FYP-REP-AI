@@ -11,8 +11,8 @@ android {
         applicationId = "com.repai.dataset.armcheck"
         minSdk = 24
         targetSdk = 34
-        versionCode = 22
-        versionName = "0.22-set-results-ui"
+        versionCode = 23
+        versionName = "0.23-specific-corrections"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

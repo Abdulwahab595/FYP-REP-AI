@@ -47,8 +47,8 @@ data class CurlSetReview(
                 countOnly -> "For form feedback, choose a fixed side view with your working arm nearest the camera."
                 unavailable -> "Restart the app before your next set to try loading form coaching again. Your rep count is saved."
                 record.detectedReps == 0 -> "Keep your working arm visible. Hold it down briefly, then curl and lower with control."
-                issues[0].flagged > 0 -> "Lower the weight a little further with control."
-                issues[1].flagged > 0 -> "Keep your upper arm steady by your side."
+                issues[0].flagged > 0 -> CoachCorrectionText.CURL_EXTENSION
+                issues[1].flagged > 0 -> CoachCorrectionText.CURL_UPPER_ARM
                 issues.any { it.unknown > 0 } -> "Keep a steady side view and finish lowering before you tap Finish."
                 else -> "Keep the same controlled pace and fixed side view."
             }

@@ -30,8 +30,18 @@ All 228 JVM tests passed, including six new saved-summary checks. Lint has no er
 
 Phone confirmation is pending. Open an existing set with Review last set, tap Summary, inspect the cards, then open Review movement and return. No fresh exercise recording is required for this UI check. The verification receipt is `set-ui-v22-delivery-receipt.json`.
 
+## Step 4 — Specific spoken corrections
+
+v0.23 makes the curl extension cue refer to arm straightening, the shoulder-press cue refer to arm extension, and the direct squat cue refer to the existing thigh-parallel depth target. The direction-neutral upper-arm cue is retained. Shared text keeps the spoken correction, summary tip and saved-rep guidance consistent. Earlier squat records keep guidance appropriate to their saved assessment mode.
+
+Eligibility, error priority, freshness windows, cooldowns, repeated-event handling, voice controls and TTS dispatch remain unchanged. The curl speech-record validator continues to match the final assessment's correction. This step adds no new model or error category. Report and presentation files are unchanged.
+
+All 228 JVM tests passed, with zero failures/errors/skips; lint has no errors. Every edited build input was reconstructed from the v0.22 source using a recorded substitution list. All APK assets match v0.22. Five native saved-result comparisons retain counts, final states, coverage, rep selection, pose coordinates and replay timing while allowing guidance text to change. Browser checks passed five review cases and twenty summary spacing-reference cases. The summary references are not native phone screenshots.
+
+The latest APK contains the v0.22 summary, so both pending phone checks can use this update. Existing saved sets suffice for inspecting the summary and revised guidance. Hear the new corrections during the next live set when their matching findings occur. The verification receipt is `voice-v23-delivery-receipt.json`; wording is documented in `CORRECTION_WORDING.md`.
+
 ## Following steps
 
-1. Confirm the saved-results layout and review navigation on the phone.
-2. Refine spoken correction wording around each supported error.
-3. Add uneven-press assessment after the current interface and coaching flows are stable.
+1. Confirm the saved-results layout, review navigation and new correction wording on the phone.
+2. Add uneven-press assessment when requested, after the current interface and coaching flows are stable.
+3. Continue the separate general squat-classifier development and broader live-user validation work.

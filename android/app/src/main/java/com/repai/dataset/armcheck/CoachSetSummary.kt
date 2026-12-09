@@ -80,7 +80,7 @@ internal data class CoachSetSummary(
             val assessed=record.reps.count { it.result.state!=ShoulderExtensionState.UNKNOWN }
             val unknown=record.reps.size-assessed
             val next=when {
-                flagged.isNotEmpty() -> "Finish the upward press with control."
+                flagged.isNotEmpty() -> CoachCorrectionText.SHOULDER_EXTENSION
                 unknown>0 -> "Keep both arms clearly visible for the next set."
                 record.detectedReps==0 -> "Hold the bent-arm starting position briefly, then press and return with control."
                 else -> "Keep the same controlled movement."

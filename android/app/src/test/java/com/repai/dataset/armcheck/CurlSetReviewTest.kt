@@ -28,7 +28,7 @@ class CurlSetReviewTest {
         val review = CurlSetReview.from(record(clear to clear, unknown to clear))
         assertEquals(CurlIssueReview("Arm straightening", 0, 1, 1), review.issues[0])
         assertEquals(2, review.issues[1].checked)
-        assertFalse(review.nextSet.contains("Lower the weight"))
+        assertFalse(review.nextSet.contains("let your arm straighten further"))
         assertTrue(review.notes.any { it.contains("not labelled correct") })
     }
 
@@ -46,7 +46,7 @@ class CurlSetReviewTest {
         val review = CurlSetReview.from(record(flagged to clear, clear to flagged, unknown to flagged))
         assertEquals(CurlIssueReview("Arm straightening", 1, 2, 1), review.issues[0])
         assertEquals(CurlIssueReview("Upper-arm steadiness", 2, 3, 0), review.issues[1])
-        assertEquals("Lower the weight a little further with control.", review.nextSet)
+        assertEquals("Lower with control and let your arm straighten further.", review.nextSet)
         val movementOnly = CurlSetReview.from(record(clear to flagged))
         assertEquals("Keep your upper arm steady by your side.", movementOnly.nextSet)
     }

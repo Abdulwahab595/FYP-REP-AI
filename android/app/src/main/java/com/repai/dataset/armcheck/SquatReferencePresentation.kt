@@ -113,8 +113,8 @@ class SquatReferenceSpeechPolicy(private val referenceFree: Boolean=false) {
             if(isFresh && rep.result.state==SquatDepthState.SHALLOW) {
                 lastCorrection=now
                 return SquatVoiceCue("SHALLOW_TARGET",if(referenceFree)
-                    "Eight counted. Go a little lower with control on your next set. Tap Finish."
-                    else "Eight counted. Go a little lower with control, toward your reference depth. Then tap Finish.",rep.number)
+                    CoachCorrectionText.SQUAT_TARGET
+                    else CoachCorrectionText.SQUAT_REFERENCE_TARGET,rep.number)
             }
             return SquatVoiceCue("TARGET_REACHED",if(rep.result.state==SquatDepthState.UNKNOWN)
                 "Eight counted. Some depth checks were unclear. Tap Finish." else "Eight counted. Stand tall, then tap Finish.",rep.number)
@@ -122,7 +122,7 @@ class SquatReferenceSpeechPolicy(private val referenceFree: Boolean=false) {
         if(!isFresh || rep.result.state!=SquatDepthState.SHALLOW) return null
         if(lastCorrection?.let { now-it<8000 }==true) return null
         lastCorrection=now
-        return SquatVoiceCue("SHALLOW_DEPTH",if(referenceFree) "Go a little lower with control."
-            else "Go a little lower with control, toward your reference depth.",rep.number)
+        return SquatVoiceCue("SHALLOW_DEPTH",if(referenceFree) CoachCorrectionText.SQUAT_DEPTH
+            else CoachCorrectionText.SQUAT_REFERENCE_DEPTH,rep.number)
     }
 }

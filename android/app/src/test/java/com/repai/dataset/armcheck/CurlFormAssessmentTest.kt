@@ -57,7 +57,7 @@ class CurlFormAssessmentTest {
         val result = assess(evidence(extension = 130.0))
         assertEquals(CurlIssueState.PRESENT, result.incompleteExtension.state)
         assertEquals(CurlIssueState.NOT_OBSERVED, result.elbowMovement.state)
-        assertEquals("Lower the weight a little further with control.", result.correction)
+        assertEquals("Lower with control and let your arm straighten further.", result.correction)
     }
     @Test fun movingUpperArmWithFullReturnGetsOnlyMovementCue() {
         val result = assess(evidence(shoulderTravel = 55.0))
@@ -69,7 +69,7 @@ class CurlFormAssessmentTest {
         val result = assess(evidence(extension = 130.0, shoulderTravel = 55.0))
         assertEquals(CurlIssueState.PRESENT, result.incompleteExtension.state)
         assertEquals(CurlIssueState.PRESENT, result.elbowMovement.state)
-        assertEquals("Lower the weight a little further with control.", result.correction)
+        assertEquals("Lower with control and let your arm straighten further.", result.correction)
     }
     @Test fun borderlineExtensionIsUnknownInsteadOfForcedIntoAClass() {
         val result = assess(evidence(extension = 155.0))

@@ -34,7 +34,11 @@ internal object SquatMovementReview {
                 SquatDepthState.UNKNOWN -> CurlIssueState.UNKNOWN
             }
             CurlReplayRep(rep.number,state,CurlIssueState.UNKNOWN,
-                if(state==CurlIssueState.PRESENT) "Go a little lower with control." else null,clip)
+                if(state==CurlIssueState.PRESENT) when(record.schemaVersion) {
+                    "squat-coach-v3" -> CoachCorrectionText.SQUAT_DEPTH
+                    "squat-coach-v2" -> CoachCorrectionText.SQUAT_REFERENCE_DEPTH
+                    else -> CoachCorrectionText.SQUAT_GENERIC_DEPTH
+                } else null,clip)
         }
         val initial=reps.firstOrNull { it.flagged && it.clip!=null } ?: reps.firstOrNull { it.clip!=null } ?: return null
         return CurlMovementReview(side.wireName,record.detectedReps,initial.number,reps,record.video?.fileName,"squat_depth")

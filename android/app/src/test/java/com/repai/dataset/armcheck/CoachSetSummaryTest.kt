@@ -39,7 +39,7 @@ class CoachSetSummaryTest {
         assertEquals(2,check.assessed)
         assertEquals(1,check.unknown)
         assertEquals("Rep 2",check.repList)
-        assertEquals("Finish the upward press with control.",summary.nextSet)
+        assertEquals("Press upward with control and straighten your arms further.",summary.nextSet)
     }
 
     @Test fun entirelyUnassessedAndEmptyShoulderSetsCannotShowClearResults() {

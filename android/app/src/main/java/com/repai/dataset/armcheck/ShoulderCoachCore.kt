@@ -99,12 +99,12 @@ class ShoulderSpeechPolicy {
         if(live.count>=8 && !targetAnnounced) {
             targetAnnounced=true
             return ShoulderVoiceCue("target_reached",if(correction)
-                "Eight reps reached. Press a little higher with control next time. Tap Finish."
+                CoachCorrectionText.SHOULDER_TARGET
                 else "Eight reps reached. Tap Finish.",live.count)
         }
         if(correction && (lastCorrectionAt==null || now-lastCorrectionAt!!>=6000)) {
             lastCorrectionAt=now
-            return ShoulderVoiceCue("incomplete_overhead_extension","Press a little higher with control.",live.count)
+            return ShoulderVoiceCue("incomplete_overhead_extension",CoachCorrectionText.SHOULDER_EXTENSION,live.count)
         }
         return null
     }
@@ -112,7 +112,7 @@ class ShoulderSpeechPolicy {
 
 object ShoulderCoachPresentation {
     fun repLine(rep: ShoulderCoachRep)= "Rep ${rep.number} · "+when(rep.result.state) {
-        ShoulderExtensionState.INCOMPLETE_EXTENSION -> "Finish the upward press with control."
+        ShoulderExtensionState.INCOMPLETE_EXTENSION -> CoachCorrectionText.SHOULDER_EXTENSION
         ShoulderExtensionState.REFERENCE_EXTENSION -> "No extension issue observed."
         ShoulderExtensionState.UNKNOWN -> "Arm extension could not be assessed."
     }
@@ -131,7 +131,7 @@ object ShoulderCoachPresentation {
             else record.reps.joinToString("\n",transform=::repLine)
         return "${record.detectedReps} / ${record.targetReps} reps counted\n\nArm extension\n"+
             "$bad need attention · $good no issue observed · $unknown could not be assessed\n\n"+
-            byRep+"\n\n"+(if(bad>0) "For your next set: finish the upward press with control."
+            byRep+"\n\n"+(if(bad>0) "For your next set: ${CoachCorrectionText.SHOULDER_EXTENSION}"
             else if(unknown>0) "Keep both arms clearly visible for the next set."
             else "Keep the same controlled movement.")+"\n\n"+
             "Extension check only. Unassessed reps are not labelled correct. An unfinished movement is not counted.\nSaved on this phone."
