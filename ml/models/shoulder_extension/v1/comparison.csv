@@ -1,0 +1,7 @@
+candidate,features,validation_accuracy,validation_macro_f1,validation_false_corrections,training_grouped_cv_macro_f1,selected
+lr_avg_extension,avg_elbow_p90_deg,1.0,1.0,0,1.0,True
+lr_worst_arm_extension,worst_arm_elbow_p90_deg,1.0,1.0,0,1.0,False
+lr_both_arms,left_elbow_p90_deg; right_elbow_p90_deg,1.0,1.0,0,1.0,False
+lr_extension_rom_shoulder,avg_elbow_p90_deg; avg_elbow_rom_p90_p10_deg; avg_shoulder_p90_deg,1.0,1.0,0,1.0,False
+linear_svm_avg_extension,avg_elbow_p90_deg,1.0,1.0,0,1.0,False
+tree_avg_extension,avg_elbow_p90_deg,1.0,1.0,0,1.0,False

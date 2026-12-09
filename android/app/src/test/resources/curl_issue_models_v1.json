@@ -1,0 +1,48 @@
+{
+  "schema": "curl-issue-model-bundle-v1",
+  "id": "iteration2-issue-models-v1",
+  "mode": "experimental_logging_only",
+  "training_unique_reps": 400,
+  "training_unique_sessions": 50,
+  "training_source_fingerprint": "02bb357f3e9b72738b6a633a42232672978b20c1c13fb50995145387c44d67c4",
+  "config_sha256": "7de2c971cfd06982156c54d9835f9c1e76d0df06af49c9070dec0dca79942fee",
+  "source_report_sha256": "8f9a495580944b5eec67af532d6198b3d67ce0312db42bf6101671f01916aeba",
+  "artifact_sha256": {
+    "incomplete_extension": "1900673957fbb67626280f95214b38b1b5d2338a254efd6b6d85a6e475502fc3",
+    "upper_arm_movement": "fe0ecd555392660fd0e6fcb9662ba0695ad5537562d75b047d7e7a75c439e6b7"
+  },
+  "models": {
+    "incomplete_extension": {
+      "schema_version": "issue-linear-model-v1",
+      "issue": "incomplete_extension",
+      "feature_definition": "90th percentile of elbow samples strictly after the minimum elbow position through resolved return",
+      "mean": 141.0166066085591,
+      "scale": 13.287922497862372,
+      "coefficient": -2.815380281091579,
+      "intercept": -0.2984057876376136,
+      "positive_label": "partial_range",
+      "config_sha256": "7de2c971cfd06982156c54d9835f9c1e76d0df06af49c9070dec0dca79942fee",
+      "source_fingerprint": "02bb357f3e9b72738b6a633a42232672978b20c1c13fb50995145387c44d67c4",
+      "deployable": false,
+      "meaning": "Uncalibrated model score for a weak intended-label target; not an anatomical limit or accuracy claim.",
+      "expected_direction_check_passes": true,
+      "zero_logit_feature_value": 139.608202562515
+    },
+    "upper_arm_movement": {
+      "schema_version": "issue-linear-model-v1",
+      "issue": "upper_arm_movement",
+      "feature_definition": "90th minus 10th percentile of shoulder angle across the rep",
+      "mean": 14.765060122076957,
+      "scale": 11.33859557712722,
+      "coefficient": 2.2059339426351268,
+      "intercept": 0.243686273975454,
+      "positive_label": "elbow_moving",
+      "config_sha256": "7de2c971cfd06982156c54d9835f9c1e76d0df06af49c9070dec0dca79942fee",
+      "source_fingerprint": "02bb357f3e9b72738b6a633a42232672978b20c1c13fb50995145387c44d67c4",
+      "deployable": false,
+      "meaning": "Uncalibrated model score for a weak intended-label target; not an anatomical limit or accuracy claim.",
+      "expected_direction_check_passes": true,
+      "zero_logit_feature_value": 13.512502166962468
+    }
+  }
+}

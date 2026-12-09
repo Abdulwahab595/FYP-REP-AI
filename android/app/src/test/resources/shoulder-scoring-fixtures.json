@@ -1,0 +1,461 @@
+{
+  "schema_version": "shoulder-scoring-fixtures-v1",
+  "model_sha256": "c37f88616f9a84eb360fa50b889da567c209d6611d3f26890ee3820698184e09",
+  "note": "For later Kotlin-versus-export arithmetic checks, not additional accuracy evidence.",
+  "fixtures": [
+    {
+      "recording_id": "correct__2",
+      "rep_index": 1,
+      "features": [
+        151.64736663770788
+      ],
+      "expected_score": 0.005942685030244719
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 2,
+      "features": [
+        147.75445120039055
+      ],
+      "expected_score": 0.012572905955372029
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 3,
+      "features": [
+        151.97839767458913
+      ],
+      "expected_score": 0.0055747021713636906
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 4,
+      "features": [
+        149.9441891384713
+      ],
+      "expected_score": 0.008253373654606764
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 5,
+      "features": [
+        146.6083955643071
+      ],
+      "expected_score": 0.015658275746752576
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 6,
+      "features": [
+        147.1845194293615
+      ],
+      "expected_score": 0.014023924557559303
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 7,
+      "features": [
+        147.80219901275441
+      ],
+      "expected_score": 0.012458295951985108
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 8,
+      "features": [
+        148.89241085668573
+      ],
+      "expected_score": 0.010104974760495931
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 1,
+      "features": [
+        137.0319540235545
+      ],
+      "expected_score": 0.09270429827180784
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 2,
+      "features": [
+        142.58282075448716
+      ],
+      "expected_score": 0.03359735104863587
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 3,
+      "features": [
+        141.64261517847993
+      ],
+      "expected_score": 0.04005862391887093
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 4,
+      "features": [
+        144.07985384314054
+      ],
+      "expected_score": 0.025335554530811884
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 5,
+      "features": [
+        145.24998619251323
+      ],
+      "expected_score": 0.02028965893730328
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 6,
+      "features": [
+        144.27146795435758
+      ],
+      "expected_score": 0.024432634692362846
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 7,
+      "features": [
+        145.68117669748025
+      ],
+      "expected_score": 0.018690166951446423
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 8,
+      "features": [
+        145.00721100678942
+      ],
+      "expected_score": 0.02124844259482708
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 1,
+      "features": [
+        135.88881594165966
+      ],
+      "expected_score": 0.1131425959518852
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 2,
+      "features": [
+        134.19750676755984
+      ],
+      "expected_score": 0.15051697086354127
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 3,
+      "features": [
+        141.35878605473582
+      ],
+      "expected_score": 0.04223296737330199
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 4,
+      "features": [
+        145.90368414466937
+      ],
+      "expected_score": 0.017913835482825196
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 5,
+      "features": [
+        150.46922958465763
+      ],
+      "expected_score": 0.007459213972044561
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 6,
+      "features": [
+        145.61741690633812
+      ],
+      "expected_score": 0.018918646303852926
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 7,
+      "features": [
+        145.86601467505344
+      ],
+      "expected_score": 0.018043002100885278
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 8,
+      "features": [
+        144.65555135045153
+      ],
+      "expected_score": 0.022716272395141006
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 9,
+      "features": [
+        141.868734323011
+      ],
+      "expected_score": 0.03840355966261165
+    },
+    {
+      "recording_id": "incomplete_range__22",
+      "rep_index": 1,
+      "features": [
+        104.71385827746298
+      ],
+      "expected_score": 0.9819378820352734
+    },
+    {
+      "recording_id": "incomplete_range__22",
+      "rep_index": 2,
+      "features": [
+        112.65815956067817
+      ],
+      "expected_score": 0.9207647093292453
+    },
+    {
+      "recording_id": "incomplete_range__22",
+      "rep_index": 3,
+      "features": [
+        112.39107900437244
+      ],
+      "expected_score": 0.9244674858846196
+    },
+    {
+      "recording_id": "incomplete_range__22",
+      "rep_index": 4,
+      "features": [
+        110.34334087114847
+      ],
+      "expected_score": 0.9479631167687755
+    },
+    {
+      "recording_id": "incomplete_range__22",
+      "rep_index": 5,
+      "features": [
+        107.16016020899906
+      ],
+      "expected_score": 0.9712681044512418
+    },
+    {
+      "recording_id": "incomplete_range__22",
+      "rep_index": 6,
+      "features": [
+        110.68906283582757
+      ],
+      "expected_score": 0.9445494972777504
+    },
+    {
+      "recording_id": "incomplete_range__22",
+      "rep_index": 7,
+      "features": [
+        110.26249770558127
+      ],
+      "expected_score": 0.9487322176581497
+    },
+    {
+      "recording_id": "incomplete_range__25",
+      "rep_index": 1,
+      "features": [
+        103.15289562514268
+      ],
+      "expected_score": 0.9865982644030288
+    },
+    {
+      "recording_id": "incomplete_range__25",
+      "rep_index": 2,
+      "features": [
+        101.75642887000411
+      ],
+      "expected_score": 0.9897492227985774
+    },
+    {
+      "recording_id": "incomplete_range__25",
+      "rep_index": 3,
+      "features": [
+        102.8081874180565
+      ],
+      "expected_score": 0.9874552303586006
+    },
+    {
+      "recording_id": "incomplete_range__25",
+      "rep_index": 4,
+      "features": [
+        107.16042478292334
+      ],
+      "expected_score": 0.9712666704449557
+    },
+    {
+      "recording_id": "incomplete_range__25",
+      "rep_index": 5,
+      "features": [
+        112.70184447911976
+      ],
+      "expected_score": 0.9201434977990965
+    },
+    {
+      "recording_id": "incomplete_range__25",
+      "rep_index": 6,
+      "features": [
+        100.43409930144375
+      ],
+      "expected_score": 0.9920525002059428
+    },
+    {
+      "recording_id": "incomplete_range__25",
+      "rep_index": 7,
+      "features": [
+        100.60492018514638
+      ],
+      "expected_score": 0.9917866090245173
+    },
+    {
+      "recording_id": "incomplete_range__25",
+      "rep_index": 8,
+      "features": [
+        102.55062430726932
+      ],
+      "expected_score": 0.9880600175638988
+    },
+    {
+      "recording_id": "incomplete_range__30",
+      "rep_index": 1,
+      "features": [
+        101.99973204387418
+      ],
+      "expected_score": 0.9892585342399187
+    },
+    {
+      "recording_id": "incomplete_range__30",
+      "rep_index": 2,
+      "features": [
+        103.76137379968849
+      ],
+      "expected_score": 0.9849424120447111
+    },
+    {
+      "recording_id": "incomplete_range__30",
+      "rep_index": 3,
+      "features": [
+        104.61666923656307
+      ],
+      "expected_score": 0.9822696346717215
+    },
+    {
+      "recording_id": "incomplete_range__30",
+      "rep_index": 4,
+      "features": [
+        107.5566121402196
+      ],
+      "expected_score": 0.9690395992001166
+    },
+    {
+      "recording_id": "incomplete_range__30",
+      "rep_index": 5,
+      "features": [
+        109.04278426848845
+      ],
+      "expected_score": 0.9591035073002742
+    },
+    {
+      "recording_id": "incomplete_range__30",
+      "rep_index": 6,
+      "features": [
+        104.53184404409271
+      ],
+      "expected_score": 0.9825542882734019
+    },
+    {
+      "recording_id": "incomplete_range__30",
+      "rep_index": 7,
+      "features": [
+        105.9402552112665
+      ],
+      "expected_score": 0.9771909020004546
+    },
+    {
+      "recording_id": "incomplete_range__30",
+      "rep_index": 8,
+      "features": [
+        104.36598780265645
+      ],
+      "expected_score": 0.983097953251848
+    },
+    {
+      "case": "domain_probe",
+      "features": [
+        0.0
+      ],
+      "expected_score": 0.9999999999729425
+    },
+    {
+      "case": "domain_probe",
+      "features": [
+        60.0
+      ],
+      "expected_score": 0.9999968871217619
+    },
+    {
+      "case": "domain_probe",
+      "features": [
+        90.0
+      ],
+      "expected_score": 0.9989452660269512
+    },
+    {
+      "case": "domain_probe",
+      "features": [
+        110.0
+      ],
+      "expected_score": 0.9511559705412606
+    },
+    {
+      "case": "domain_probe",
+      "features": [
+        120.0
+      ],
+      "expected_score": 0.7363073011297936
+    },
+    {
+      "case": "domain_probe",
+      "features": [
+        130.0
+      ],
+      "expected_score": 0.28591251759255437
+    },
+    {
+      "case": "domain_probe",
+      "features": [
+        140.0
+      ],
+      "expected_score": 0.054294804336738146
+    },
+    {
+      "case": "domain_probe",
+      "features": [
+        150.0
+      ],
+      "expected_score": 0.00816512094169129
+    },
+    {
+      "case": "domain_probe",
+      "features": [
+        180.0
+      ],
+      "expected_score": 2.427028901792172e-05
+    },
+    {
+      "case": "domain_probe",
+      "features": [
+        125.2871603012549
+      ],
+      "expected_score": 0.5000000000000001
+    }
+  ]
+}

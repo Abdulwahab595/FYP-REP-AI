@@ -1,0 +1,100 @@
+{
+  "schema_version": "direct-kotlin-jvm-validation-v1",
+  "completed_at_utc": "2026-10-06T06:24:02.392709100Z",
+  "run_manifest": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\curl-kotlin-checks\\20261006-112323-022-070726bb\\run-manifest.json",
+  "method": "Compile current Kotlin sources with Kotlin 1.9.22; JUnit 4.13.2; only android.util.Log.d replaced with no-op.",
+  "scope": "JVM logic and phone JSON replay only; no APK, camera, UI, or physical-device test.",
+  "tests": 103,
+  "failures": 0,
+  "passed": true,
+  "suites": [
+    {
+      "name": "com.repai.dataset.armcheck.ArmCheckCoreTest",
+      "tests": 16,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 382,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlCoachPhoneRegressionTest",
+      "tests": 1,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 347,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlCoachSessionTest",
+      "tests": 8,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 483,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlCycleObserverTest",
+      "tests": 16,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 15,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlDemoTest",
+      "tests": 7,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 124,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlFormAssessmentTest",
+      "tests": 18,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 113,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlLearnedInputTest",
+      "tests": 7,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 672,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlLearnedMathTest",
+      "tests": 6,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 226,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlPendingReturnTest",
+      "tests": 10,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 23,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlRepMeasurementsTest",
+      "tests": 13,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 6,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.ExampleUnitTest",
+      "tests": 1,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 0,
+      "failure_details": []
+    }
+  ]
+}

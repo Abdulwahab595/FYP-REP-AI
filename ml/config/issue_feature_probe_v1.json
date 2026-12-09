@@ -1,0 +1,39 @@
+{
+  "id": "issue-specific-summary-features-v1",
+  "date": "2026-10-06",
+  "diagnostic_basis": "docs/phone-transfer-diagnosis-2026-10-06.md",
+  "fit_partition": "development",
+  "evaluation_partition": "calibration",
+  "view_policy": "Both saved channels, half weight each, no physical active-arm assertion",
+  "model": "Separate weighted StandardScaler + binary LogisticRegression per issue",
+  "C": 1.0,
+  "class_weight": "balanced",
+  "max_iter": 2500,
+  "random_state": 17,
+  "positions": 32,
+  "smoothing": "Legacy already smoothed; new traces causal five-observation mean before interpolation",
+  "heads": {
+    "incomplete_extension": {
+      "positive_label": "partial_range",
+      "negative_label": "correct",
+      "feature": "90th percentile of elbow samples strictly after the minimum elbow position through resolved return",
+      "expected_coefficient_sign": "negative",
+      "minimum_return_positions": 3,
+      "required_landmarks": ["shoulder", "elbow", "wrist"]
+    },
+    "upper_arm_movement": {
+      "positive_label": "elbow_moving",
+      "negative_label": "correct",
+      "feature": "90th minus 10th percentile of shoulder angle across the rep",
+      "expected_coefficient_sign": "positive",
+      "required_landmarks": ["shoulder", "elbow", "hip"]
+    }
+  },
+  "decision_boundary": "logit zero for diagnostic binary label; probability is not calibrated confidence",
+  "quality_policy": "Each head requires its own selected landmarks, including smoothing history; minimum visibility/presence 0.8, in-frame, gap <=500 ms, resolved return, no recorded view caution",
+  "uncertain_cases": "Report forced predictions separately from screened predictions; unknown is never a negative target",
+  "hyperparameter_search": false,
+  "training_on_phone_or_videos": false,
+  "fresh_test_available": false,
+  "deployable": false
+}

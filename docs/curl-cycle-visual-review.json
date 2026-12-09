@@ -1,0 +1,1556 @@
+{
+  "schema_version": "sampled-curl-cycle-review-v1",
+  "date": "2026-10-04",
+  "reviewed_by": "assistant_visual_inspection_of_local_contact_sheets",
+  "method": "Inspected six upright contact sheets containing four sampled views per detected cycle: start, flexion peak, maximum projected shoulder angle, and return. Compared saved Kotlin traces. This is not an exhaustive frame-by-frame or blinded review.",
+  "reviewed_cycle_count": 24,
+  "frame_cells_reviewed": 96,
+  "maximum_frame_seek_difference_ms": 0.499999999996362,
+  "role": "development_review_not_independent_accuracy_ground_truth",
+  "intended_conditions_source": "docs/development_video_owner_confirmation.json",
+  "metadata_note": "Right arm and intended error meanings are owner-confirmed. Eight cycles per clip are algorithmic detections with sampled visual support, not a separately quoted numeric owner count.",
+  "limitations": [
+    "One participant and one clip per intended condition.",
+    "Pose-guided frame selection can miss between-frame behavior; review is not independent of the detector.",
+    "Body turns/view changes affect projected angles despite high landmark confidence.",
+    "No overall correct-form labels, accuracy percentage, trained classifier, or thresholds are established by this review."
+  ],
+  "entries": [
+    {
+      "file": "AbdulCorrectCurl595.mp4",
+      "source_sha256": "ccecb91cf9d44a4770c90d137342ceed3b92990e0bed8946c29cfb034f2e14da",
+      "cycle": 1,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        500,
+        7400
+      ],
+      "flexion_peak_ms": 4400,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 500,
+          "decoded_ms": 499.98888888888894,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 4400,
+          "decoded_ms": 4399.877777777779,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 500,
+          "decoded_ms": 499.98888888888894,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 7400,
+          "decoded_ms": 7399.788888888889,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": false,
+      "overall_form_verdict": null,
+      "notes": "Initial setup/head orientation changes; return is visibly near straight.",
+      "numeric_end_extension_degrees": 169.61127491135522,
+      "numeric_shoulder_robust_span_degrees": 5.215448102331582
+    },
+    {
+      "file": "AbdulCorrectCurl595.mp4",
+      "source_sha256": "ccecb91cf9d44a4770c90d137342ceed3b92990e0bed8946c29cfb034f2e14da",
+      "cycle": 2,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        7400,
+        12800
+      ],
+      "flexion_peak_ms": 10400,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 7400,
+          "decoded_ms": 7399.788888888889,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 10400,
+          "decoded_ms": 10399.7,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 7900,
+          "decoded_ms": 7899.766666666667,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 12800,
+          "decoded_ms": 12799.633333333335,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": false,
+      "overall_form_verdict": null,
+      "notes": "Observed keyframes support the targeted distinction; intervening frames were not exhaustively graded.",
+      "numeric_end_extension_degrees": 172.7652132667842,
+      "numeric_shoulder_robust_span_degrees": 3.7674172708974067
+    },
+    {
+      "file": "AbdulCorrectCurl595.mp4",
+      "source_sha256": "ccecb91cf9d44a4770c90d137342ceed3b92990e0bed8946c29cfb034f2e14da",
+      "cycle": 3,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        12800,
+        18099
+      ],
+      "flexion_peak_ms": 15700,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 12800,
+          "decoded_ms": 12799.633333333335,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 15700,
+          "decoded_ms": 15699.544444444446,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 13300,
+          "decoded_ms": 13299.622222222222,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 18099,
+          "decoded_ms": 18099.477777777778,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": false,
+      "overall_form_verdict": null,
+      "notes": "Observed keyframes support the targeted distinction; intervening frames were not exhaustively graded.",
+      "numeric_end_extension_degrees": 171.61150723946008,
+      "numeric_shoulder_robust_span_degrees": 3.222771478157055
+    },
+    {
+      "file": "AbdulCorrectCurl595.mp4",
+      "source_sha256": "ccecb91cf9d44a4770c90d137342ceed3b92990e0bed8946c29cfb034f2e14da",
+      "cycle": 4,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        18499,
+        23199
+      ],
+      "flexion_peak_ms": 20899,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 18499,
+          "decoded_ms": 18499.466666666667,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 20899,
+          "decoded_ms": 20899.4,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 21999,
+          "decoded_ms": 21999.36666666667,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 23199,
+          "decoded_ms": 23199.333333333336,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": false,
+      "overall_form_verdict": null,
+      "notes": "Observed keyframes support the targeted distinction; intervening frames were not exhaustively graded.",
+      "numeric_end_extension_degrees": 174.51476255420036,
+      "numeric_shoulder_robust_span_degrees": 2.7475471771165347
+    },
+    {
+      "file": "AbdulCorrectCurl595.mp4",
+      "source_sha256": "ccecb91cf9d44a4770c90d137342ceed3b92990e0bed8946c29cfb034f2e14da",
+      "cycle": 5,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        23199,
+        27999
+      ],
+      "flexion_peak_ms": 25599,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 23199,
+          "decoded_ms": 23199.333333333336,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 25599,
+          "decoded_ms": 25599.26666666667,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 23599,
+          "decoded_ms": 23599.322222222225,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 27999,
+          "decoded_ms": 27999.2,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": false,
+      "overall_form_verdict": null,
+      "notes": "Observed keyframes support the targeted distinction; intervening frames were not exhaustively graded.",
+      "numeric_end_extension_degrees": 175.09065323495884,
+      "numeric_shoulder_robust_span_degrees": 2.3361150852192476
+    },
+    {
+      "file": "AbdulCorrectCurl595.mp4",
+      "source_sha256": "ccecb91cf9d44a4770c90d137342ceed3b92990e0bed8946c29cfb034f2e14da",
+      "cycle": 6,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        27999,
+        32399
+      ],
+      "flexion_peak_ms": 30099,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 27999,
+          "decoded_ms": 27999.2,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 30099,
+          "decoded_ms": 30099.133333333335,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 28499,
+          "decoded_ms": 28499.17777777778,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 32399,
+          "decoded_ms": 32399.06666666667,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": false,
+      "overall_form_verdict": null,
+      "notes": "Observed keyframes support the targeted distinction; intervening frames were not exhaustively graded.",
+      "numeric_end_extension_degrees": 173.96549356847413,
+      "numeric_shoulder_robust_span_degrees": 2.0431670464802254
+    },
+    {
+      "file": "AbdulCorrectCurl595.mp4",
+      "source_sha256": "ccecb91cf9d44a4770c90d137342ceed3b92990e0bed8946c29cfb034f2e14da",
+      "cycle": 7,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        32399,
+        37599
+      ],
+      "flexion_peak_ms": 34999,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 32399,
+          "decoded_ms": 32399.06666666667,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 34999,
+          "decoded_ms": 34998.98888888889,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 32699,
+          "decoded_ms": 32699.055555555562,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 37599,
+          "decoded_ms": 37598.92222222222,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": false,
+      "overall_form_verdict": null,
+      "notes": "Head turns toward camera near return; the arm still visibly returns near straight.",
+      "numeric_end_extension_degrees": 170.40686136063275,
+      "numeric_shoulder_robust_span_degrees": 2.794684543214814
+    },
+    {
+      "file": "AbdulCorrectCurl595.mp4",
+      "source_sha256": "ccecb91cf9d44a4770c90d137342ceed3b92990e0bed8946c29cfb034f2e14da",
+      "cycle": 8,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        38599,
+        42699
+      ],
+      "flexion_peak_ms": 40599,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 38599,
+          "decoded_ms": 38598.88888888889,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 40599,
+          "decoded_ms": 40598.833333333336,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 41699,
+          "decoded_ms": 41698.799999999996,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 42699,
+          "decoded_ms": 42698.77777777778,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": false,
+      "overall_form_verdict": null,
+      "notes": "Observed keyframes support the targeted distinction; intervening frames were not exhaustively graded.",
+      "numeric_end_extension_degrees": 169.628736975307,
+      "numeric_shoulder_robust_span_degrees": 2.59076299412183
+    },
+    {
+      "file": "AbdulElbowMovingCurl.mp4",
+      "source_sha256": "daea6c1fc6afb1237f2665f3b2df336a717da8822a5585af186d1512d3803f9d",
+      "cycle": 1,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        1200,
+        8600
+      ],
+      "flexion_peak_ms": 4000,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 1200,
+          "decoded_ms": 1199.9666666666667,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 4000,
+          "decoded_ms": 3999.888888888889,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 4700,
+          "decoded_ms": 4699.866666666667,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 8600,
+          "decoded_ms": 8599.755555555555,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "visible_forward_or_upward_movement",
+      "body_view_change_caution": true,
+      "overall_form_verdict": null,
+      "notes": "Initial setup/body orientation changes accompany visible forward/lifting upper-arm motion.",
+      "numeric_end_extension_degrees": 169.7904518636283,
+      "numeric_shoulder_robust_span_degrees": 45.10644115791864
+    },
+    {
+      "file": "AbdulElbowMovingCurl.mp4",
+      "source_sha256": "daea6c1fc6afb1237f2665f3b2df336a717da8822a5585af186d1512d3803f9d",
+      "cycle": 2,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        8600,
+        13400
+      ],
+      "flexion_peak_ms": 10700,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 8600,
+          "decoded_ms": 8599.755555555555,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 10700,
+          "decoded_ms": 10699.7,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 11000,
+          "decoded_ms": 10999.688888888888,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 13400,
+          "decoded_ms": 13399.622222222224,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "visible_forward_or_upward_movement",
+      "body_view_change_caution": true,
+      "overall_form_verdict": null,
+      "notes": "Body-view variation accompanies elbow motion; projected features are not yaw invariant.",
+      "numeric_end_extension_degrees": 173.84214897915922,
+      "numeric_shoulder_robust_span_degrees": 58.61182771095722
+    },
+    {
+      "file": "AbdulElbowMovingCurl.mp4",
+      "source_sha256": "daea6c1fc6afb1237f2665f3b2df336a717da8822a5585af186d1512d3803f9d",
+      "cycle": 3,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        13400,
+        17799
+      ],
+      "flexion_peak_ms": 15600,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 13400,
+          "decoded_ms": 13399.622222222224,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 15600,
+          "decoded_ms": 15599.555555555557,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 15500,
+          "decoded_ms": 15499.555555555557,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 17799,
+          "decoded_ms": 17799.48888888889,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "visible_forward_or_upward_movement",
+      "body_view_change_caution": true,
+      "overall_form_verdict": null,
+      "notes": "Body-view variation accompanies elbow motion; projected features are not yaw invariant.",
+      "numeric_end_extension_degrees": 174.2286389312356,
+      "numeric_shoulder_robust_span_degrees": 43.9733927463905
+    },
+    {
+      "file": "AbdulElbowMovingCurl.mp4",
+      "source_sha256": "daea6c1fc6afb1237f2665f3b2df336a717da8822a5585af186d1512d3803f9d",
+      "cycle": 4,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        17799,
+        23099
+      ],
+      "flexion_peak_ms": 20799,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 17799,
+          "decoded_ms": 17799.48888888889,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 20799,
+          "decoded_ms": 20799.411111111112,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 20699,
+          "decoded_ms": 20699.411111111112,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 23099,
+          "decoded_ms": 23099.344444444443,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "visible_forward_or_upward_movement",
+      "body_view_change_caution": true,
+      "overall_form_verdict": null,
+      "notes": "Body-view variation accompanies elbow motion; projected features are not yaw invariant.",
+      "numeric_end_extension_degrees": 173.79815073610038,
+      "numeric_shoulder_robust_span_degrees": 41.55592587928223
+    },
+    {
+      "file": "AbdulElbowMovingCurl.mp4",
+      "source_sha256": "daea6c1fc6afb1237f2665f3b2df336a717da8822a5585af186d1512d3803f9d",
+      "cycle": 5,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        23099,
+        27799
+      ],
+      "flexion_peak_ms": 26099,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 23099,
+          "decoded_ms": 23099.344444444443,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 26099,
+          "decoded_ms": 26099.25555555556,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 25899,
+          "decoded_ms": 25899.26666666667,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 27799,
+          "decoded_ms": 27799.21111111111,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "visible_forward_or_upward_movement",
+      "body_view_change_caution": true,
+      "overall_form_verdict": null,
+      "notes": "Body-view variation accompanies elbow motion; projected features are not yaw invariant.",
+      "numeric_end_extension_degrees": 174.6740542870854,
+      "numeric_shoulder_robust_span_degrees": 42.845263425400944
+    },
+    {
+      "file": "AbdulElbowMovingCurl.mp4",
+      "source_sha256": "daea6c1fc6afb1237f2665f3b2df336a717da8822a5585af186d1512d3803f9d",
+      "cycle": 6,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        27799,
+        31699
+      ],
+      "flexion_peak_ms": 30199,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 27799,
+          "decoded_ms": 27799.21111111111,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 30199,
+          "decoded_ms": 30199.144444444446,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 30099,
+          "decoded_ms": 30099.144444444446,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 31699,
+          "decoded_ms": 31699.100000000002,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "visible_forward_or_upward_movement",
+      "body_view_change_caution": true,
+      "overall_form_verdict": null,
+      "notes": "Body-view variation accompanies elbow motion; projected features are not yaw invariant.",
+      "numeric_end_extension_degrees": 169.31296113998508,
+      "numeric_shoulder_robust_span_degrees": 40.5197219468305
+    },
+    {
+      "file": "AbdulElbowMovingCurl.mp4",
+      "source_sha256": "daea6c1fc6afb1237f2665f3b2df336a717da8822a5585af186d1512d3803f9d",
+      "cycle": 7,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        32199,
+        36099
+      ],
+      "flexion_peak_ms": 34299,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 32199,
+          "decoded_ms": 32199.088888888888,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 34299,
+          "decoded_ms": 34299.02222222223,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 34299,
+          "decoded_ms": 34299.02222222223,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 36099,
+          "decoded_ms": 36098.97777777778,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "visible_forward_or_upward_movement",
+      "body_view_change_caution": true,
+      "overall_form_verdict": null,
+      "notes": "Body-view variation accompanies elbow motion; projected features are not yaw invariant.",
+      "numeric_end_extension_degrees": 172.4202726728867,
+      "numeric_shoulder_robust_span_degrees": 55.69587331552886
+    },
+    {
+      "file": "AbdulElbowMovingCurl.mp4",
+      "source_sha256": "daea6c1fc6afb1237f2665f3b2df336a717da8822a5585af186d1512d3803f9d",
+      "cycle": 8,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        36099,
+        40099
+      ],
+      "flexion_peak_ms": 38599,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 36099,
+          "decoded_ms": 36098.97777777778,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 38599,
+          "decoded_ms": 38598.91111111111,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 38499,
+          "decoded_ms": 38498.91111111111,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 40099,
+          "decoded_ms": 40098.86666666667,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "near_straight_return_visible",
+      "upper_arm_visual": "visible_forward_or_upward_movement",
+      "body_view_change_caution": true,
+      "overall_form_verdict": null,
+      "notes": "Upper arm visibly advances during flexion; return includes a turn toward the camera.",
+      "numeric_end_extension_degrees": 166.95525974951858,
+      "numeric_shoulder_robust_span_degrees": 43.1167887299346
+    },
+    {
+      "file": "AbdulIncompleteRangeCurl.mp4",
+      "source_sha256": "0daf569dd892480184a9f32647da49f299dd1550f3c55ab9f21684fb6e8d24ae",
+      "cycle": 1,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        1000,
+        7700
+      ],
+      "flexion_peak_ms": 5400,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 1000,
+          "decoded_ms": 999.9666666666667,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 5400,
+          "decoded_ms": 5399.844444444445,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 1200,
+          "decoded_ms": 1199.9666666666667,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 7700,
+          "decoded_ms": 7699.777777777778,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "visibly_bent_return",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": true,
+      "overall_form_verdict": null,
+      "notes": "Starts near straight, but ends visibly bent. Whole-cycle maximum would mix the initial pose with the return being assessed.",
+      "numeric_end_extension_degrees": 130.25273705401213,
+      "numeric_shoulder_robust_span_degrees": 6.975850410915714
+    },
+    {
+      "file": "AbdulIncompleteRangeCurl.mp4",
+      "source_sha256": "0daf569dd892480184a9f32647da49f299dd1550f3c55ab9f21684fb6e8d24ae",
+      "cycle": 2,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        7700,
+        12400
+      ],
+      "flexion_peak_ms": 10000,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 7700,
+          "decoded_ms": 7699.777777777778,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 10000,
+          "decoded_ms": 9999.711111111112,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 10300,
+          "decoded_ms": 10299.699999999999,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 12400,
+          "decoded_ms": 12399.644444444444,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "visibly_bent_return",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": false,
+      "overall_form_verdict": null,
+      "notes": "Observed keyframes support the targeted distinction; intervening frames were not exhaustively graded.",
+      "numeric_end_extension_degrees": 130.6790951319948,
+      "numeric_shoulder_robust_span_degrees": 3.005688926031332
+    },
+    {
+      "file": "AbdulIncompleteRangeCurl.mp4",
+      "source_sha256": "0daf569dd892480184a9f32647da49f299dd1550f3c55ab9f21684fb6e8d24ae",
+      "cycle": 3,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        13100,
+        17600
+      ],
+      "flexion_peak_ms": 15200,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 13100,
+          "decoded_ms": 13099.622222222222,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 15200,
+          "decoded_ms": 15199.566666666668,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 13700,
+          "decoded_ms": 13699.611111111113,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 17600,
+          "decoded_ms": 17599.500000000004,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "visibly_bent_return",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": false,
+      "overall_form_verdict": null,
+      "notes": "Observed keyframes support the targeted distinction; intervening frames were not exhaustively graded.",
+      "numeric_end_extension_degrees": 135.92073713536809,
+      "numeric_shoulder_robust_span_degrees": 2.717213365702994
+    },
+    {
+      "file": "AbdulIncompleteRangeCurl.mp4",
+      "source_sha256": "0daf569dd892480184a9f32647da49f299dd1550f3c55ab9f21684fb6e8d24ae",
+      "cycle": 4,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        17600,
+        21899
+      ],
+      "flexion_peak_ms": 19799,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 17600,
+          "decoded_ms": 17599.500000000004,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 19799,
+          "decoded_ms": 19799.433333333334,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 19899,
+          "decoded_ms": 19899.433333333334,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 21899,
+          "decoded_ms": 21899.37777777778,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "visibly_bent_return",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": true,
+      "overall_form_verdict": null,
+      "notes": "Bent return with a turn toward the camera; retain view-change caution.",
+      "numeric_end_extension_degrees": 115.64051444441462,
+      "numeric_shoulder_robust_span_degrees": 3.7439811668596605
+    },
+    {
+      "file": "AbdulIncompleteRangeCurl.mp4",
+      "source_sha256": "0daf569dd892480184a9f32647da49f299dd1550f3c55ab9f21684fb6e8d24ae",
+      "cycle": 5,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        22999,
+        27199
+      ],
+      "flexion_peak_ms": 25099,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 22999,
+          "decoded_ms": 22999.344444444447,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 25099,
+          "decoded_ms": 25099.28888888889,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 23299,
+          "decoded_ms": 23299.333333333332,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 27199,
+          "decoded_ms": 27199.222222222226,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "visibly_bent_return",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": true,
+      "overall_form_verdict": null,
+      "notes": "Begins turned toward camera and returns closer to side view; bent return remains visible.",
+      "numeric_end_extension_degrees": 129.7869023990055,
+      "numeric_shoulder_robust_span_degrees": 3.1877781571573975
+    },
+    {
+      "file": "AbdulIncompleteRangeCurl.mp4",
+      "source_sha256": "0daf569dd892480184a9f32647da49f299dd1550f3c55ab9f21684fb6e8d24ae",
+      "cycle": 6,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        27199,
+        31699
+      ],
+      "flexion_peak_ms": 29199,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 27199,
+          "decoded_ms": 27199.222222222226,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 29199,
+          "decoded_ms": 29199.166666666668,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 31099,
+          "decoded_ms": 31099.111111111113,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 31699,
+          "decoded_ms": 31699.100000000002,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "visibly_bent_return",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": false,
+      "overall_form_verdict": null,
+      "notes": "Observed keyframes support the targeted distinction; intervening frames were not exhaustively graded.",
+      "numeric_end_extension_degrees": 133.2932375268927,
+      "numeric_shoulder_robust_span_degrees": 2.5807318130333603
+    },
+    {
+      "file": "AbdulIncompleteRangeCurl.mp4",
+      "source_sha256": "0daf569dd892480184a9f32647da49f299dd1550f3c55ab9f21684fb6e8d24ae",
+      "cycle": 7,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        31699,
+        36099
+      ],
+      "flexion_peak_ms": 33699,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 31699,
+          "decoded_ms": 31699.100000000002,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 33699,
+          "decoded_ms": 33699.044444444444,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 34799,
+          "decoded_ms": 34799.01111111111,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 36099,
+          "decoded_ms": 36098.96666666667,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "visibly_bent_return",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": false,
+      "overall_form_verdict": null,
+      "notes": "Return is visibly more extended than several other cycles in this clip; retain severity variation instead of forcing identical error magnitude.",
+      "numeric_end_extension_degrees": 140.7299802959301,
+      "numeric_shoulder_robust_span_degrees": 3.039692834134777
+    },
+    {
+      "file": "AbdulIncompleteRangeCurl.mp4",
+      "source_sha256": "0daf569dd892480184a9f32647da49f299dd1550f3c55ab9f21684fb6e8d24ae",
+      "cycle": 8,
+      "right_arm_owner_confirmed": true,
+      "observed_interval_ms": [
+        36099,
+        41099
+      ],
+      "flexion_peak_ms": 38199,
+      "frame_evidence": [
+        {
+          "role": "Start",
+          "requested_ms": 36099,
+          "decoded_ms": 36098.96666666667,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Flexion",
+          "requested_ms": 38199,
+          "decoded_ms": 38198.91111111111,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Upper arm",
+          "requested_ms": 40799,
+          "decoded_ms": 40798.833333333336,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        },
+        {
+          "role": "Return",
+          "requested_ms": 41099,
+          "decoded_ms": 41098.833333333336,
+          "crop_upright_pixels": [
+            194,
+            192,
+            1026,
+            1382
+          ]
+        }
+      ],
+      "return_extension_visual": "visibly_bent_return",
+      "upper_arm_visual": "generally_steady_near_torso_at_reviewed_frames",
+      "body_view_change_caution": true,
+      "overall_form_verdict": null,
+      "notes": "Bent return while turning toward camera; retain view-change caution.",
+      "numeric_end_extension_degrees": 124.0337416078179,
+      "numeric_shoulder_robust_span_degrees": 4.480766237110666
+    }
+  ]
+}

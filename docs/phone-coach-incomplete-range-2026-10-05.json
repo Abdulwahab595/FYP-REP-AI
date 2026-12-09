@@ -1,0 +1,190 @@
+{
+  "schema_version": "curl-phone-fault-trial-audit-v1",
+  "created_at_utc": "2026-10-05T14:29:25.756167+00:00",
+  "source_zip": "C:\\Users\\abdul\\Downloads\\REP_AI_curl-incompletr range.zip",
+  "source_zip_sha256": "6c22301fcde3026ac9fe4036f50d6c177c7bd62584290c0246e4ca3beac27ccf",
+  "entry": "coach_right_1791209828549_a6fd1588-153e-4c47-9958-f550f90d5ece.json",
+  "entry_sha256": "b40bc19e9d620ac3f9cd5591d12b48c533b173fefb6eb95f53ffca66b45dd95b",
+  "private_byte_identical_copy": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\ml\\data\\development\\phone-coach\\coach_right_1791209828549_a6fd1588-153e-4c47-9958-f550f90d5ece.json",
+  "unchanged_older_entries": 10,
+  "session_id": "coach_right_1791209828549_a6fd1588-153e-4c47-9958-f550f90d5ece",
+  "local_start": "2026-10-05T19:17:08.549000+05:00",
+  "device": {
+    "manufacturer": "vivo",
+    "model": "V2438",
+    "android_sdk": "35",
+    "app_version": "0.4-curl-coach-preview",
+    "camera": "rear",
+    "orientation": "portrait",
+    "pose_running_mode": "VIDEO_on_camera_worker",
+    "landmark_coordinate_space": "normalized_upright_rotated_bitmap",
+    "counting_geometry": "upright_pixel_scaled_angles"
+  },
+  "active_arm": "right",
+  "owner_report": {
+    "physical_reps": 5,
+    "intended_fault": "incomplete extension",
+    "stationary_support": "Owner said temporary stationary support was secured immediately before this instructed test; not independently view-verified.",
+    "audible_correction": {
+      "confirmed": true,
+      "owner_words": "Yes i heard twice i tink",
+      "approximate_times_heard": 2
+    }
+  },
+  "detected_reps": 5,
+  "count_matches_owner_report": true,
+  "tracking": {
+    "frames": 381,
+    "duration_s": 41.064,
+    "quality_issues": {
+      "none": 381
+    },
+    "sample_gap_min_median_max_ms": [
+      60,
+      80.0,
+      161
+    ]
+  },
+  "outcomes": {
+    "incomplete_extension": {
+      "PRESENT": 5
+    },
+    "elbow_movement": {
+      "NOT_OBSERVED": 5
+    }
+  },
+  "per_rep": [
+    {
+      "rep": 1,
+      "return_angle_degrees": 136.99190344737053,
+      "return_reason": "next_flexion",
+      "observed_at_s": 8.99,
+      "assessed_at_s": 10.271,
+      "incomplete_extension": {
+        "reason": "return_extension_short",
+        "state": "PRESENT"
+      },
+      "elbow_movement": {
+        "reason": "no_clear_upper_arm_movement",
+        "state": "NOT_OBSERVED"
+      },
+      "shoulder_robust_range_degrees": 5.401770864597035,
+      "torso_relative_elbow_spread": 0.08399975336015451,
+      "samples": 61,
+      "minimum_joint_visibility": 0.9082212448120117,
+      "minimum_joint_presence": 0.9974015951156616
+    },
+    {
+      "rep": 2,
+      "return_angle_degrees": 131.05765149503674,
+      "return_reason": "next_flexion",
+      "observed_at_s": 16.839,
+      "assessed_at_s": 17.799,
+      "incomplete_extension": {
+        "reason": "return_extension_short",
+        "state": "PRESENT"
+      },
+      "elbow_movement": {
+        "reason": "no_clear_upper_arm_movement",
+        "state": "NOT_OBSERVED"
+      },
+      "shoulder_robust_range_degrees": 3.3288656469789775,
+      "torso_relative_elbow_spread": 0.051646275872026484,
+      "samples": 71,
+      "minimum_joint_visibility": 0.9356865882873535,
+      "minimum_joint_presence": 0.9977638721466064
+    },
+    {
+      "rep": 3,
+      "return_angle_degrees": 133.28265630590826,
+      "return_reason": "next_flexion",
+      "observed_at_s": 22.044,
+      "assessed_at_s": 22.765,
+      "incomplete_extension": {
+        "reason": "return_extension_short",
+        "state": "PRESENT"
+      },
+      "elbow_movement": {
+        "reason": "no_clear_upper_arm_movement",
+        "state": "NOT_OBSERVED"
+      },
+      "shoulder_robust_range_degrees": 3.5758977063553345,
+      "torso_relative_elbow_spread": 0.05152400859196849,
+      "samples": 45,
+      "minimum_joint_visibility": 0.9264143109321594,
+      "minimum_joint_presence": 0.9959815740585327
+    },
+    {
+      "rep": 4,
+      "return_angle_degrees": 122.27333207209155,
+      "return_reason": "next_flexion",
+      "observed_at_s": 27.57,
+      "assessed_at_s": 27.57,
+      "incomplete_extension": {
+        "reason": "return_extension_short",
+        "state": "PRESENT"
+      },
+      "elbow_movement": {
+        "reason": "no_clear_upper_arm_movement",
+        "state": "NOT_OBSERVED"
+      },
+      "shoulder_robust_range_degrees": 2.9638808719951673,
+      "torso_relative_elbow_spread": 0.05077866262023539,
+      "samples": 47,
+      "minimum_joint_visibility": 0.9297643303871155,
+      "minimum_joint_presence": 0.99603670835495
+    },
+    {
+      "rep": 5,
+      "return_angle_degrees": 126.38283345846888,
+      "return_reason": "explicit_set_end_with_stable_return",
+      "observed_at_s": 37.3,
+      "assessed_at_s": 41.175,
+      "incomplete_extension": {
+        "reason": "return_extension_short",
+        "state": "PRESENT"
+      },
+      "elbow_movement": {
+        "reason": "no_clear_upper_arm_movement",
+        "state": "NOT_OBSERVED"
+      },
+      "shoulder_robust_range_degrees": 3.119069343014374,
+      "torso_relative_elbow_spread": 0.04428569788568783,
+      "samples": 113,
+      "minimum_joint_visibility": 0.9050864577293396,
+      "minimum_joint_presence": 0.9970905780792236
+    }
+  ],
+  "ending": {
+    "end_reason": "manual_finish",
+    "return_reason": "explicit_set_end_with_stable_return",
+    "recent_window_span_ms": 400,
+    "recent_window_range_degrees": 2.020663985960482,
+    "peak_minus_final_degrees": 2.365324135980856,
+    "last_frame_age_ms": 111,
+    "finish_after_last_count_s": 3.875
+  },
+  "verification": [
+    "Independent EMA recomputation matches all5 stored observer endpoints and resolved return angles.",
+    "All5 measurement windows match raw observations from same arm/session.",
+    "Stored outcomes agree with profile thresholds and selected-joint quality gates."
+  ],
+  "interpretation": "All five owner-reported incomplete-extension reps were counted and flagged in this one phone trial; no elbow-movement flag and no unknown reps.",
+  "limitations": [
+    "Single participant and one intended-fault trial; not a population accuracy estimate.",
+    "No source video to verify actual view/body form independently.",
+    "JSON contains assessment results, not speech playback telemetry. Final rep is assessed during Finish and included in summary; a live cue is not required for every flagged rep.",
+    "Elbow-movement fault trial and improvement of final-return behavior remain pending."
+  ],
+  "source_or_apk_changed": false,
+  "next_step": "Test elbow/upper-arm movement separately using the stationary setup; correction speech is now owner-confirmed for incomplete extension.",
+  "voice_policy_check": {
+    "expected_live_correction_cycles": [
+      1,
+      3
+    ],
+    "repeated_correction_min_interval_ms": 8000,
+    "assumptions": "Voice enabled/ready, UI active and capture callbacks delivered; this is a policy check, not audio playback telemetry.",
+    "last_rep_assessed_at_finish_in_summary": true
+  }
+}

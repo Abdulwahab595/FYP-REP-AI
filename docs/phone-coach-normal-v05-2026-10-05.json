@@ -1,0 +1,539 @@
+{
+  "schema_version": "curl-phone-normal-trial-audit-v1",
+  "created_at_utc": "2026-10-05T17:15:15.832942+00:00",
+  "source_zip": "C:\\Users\\abdul\\Downloads\\REP_AI_curl_7866.zip",
+  "source_zip_sha256": "d45ad5381264bfe9675b23656b657ee890d32be4d4bc1315f3a8db14134d3bc0",
+  "entry": "coach_right_1791218343448_3bb296ec-2289-4644-b256-fc366566d416.json",
+  "entry_sha256": "92f6f22bbacf19933eacf31ce99fdd7fa732d8e4329d1b685d637882f4f11a3a",
+  "private_byte_identical_copy": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\ml\\data\\development\\phone-coach\\coach_right_1791218343448_3bb296ec-2289-4644-b256-fc366566d416.json",
+  "unchanged_older_entries": 13,
+  "local_start": "2026-10-05T21:39:03.448000+05:00",
+  "session_id": "coach_right_1791218343448_3bb296ec-2289-4644-b256-fc366566d416",
+  "device": {
+    "manufacturer": "vivo",
+    "model": "V2438",
+    "android_sdk": "35",
+    "app_version": "0.5-curl-coach-preview",
+    "camera": "rear",
+    "orientation": "portrait",
+    "pose_running_mode": "VIDEO_on_camera_worker",
+    "landmark_coordinate_space": "normalized_upright_rotated_bitmap",
+    "counting_geometry": "upright_pixel_scaled_angles"
+  },
+  "active_arm": "right",
+  "owner_report": {
+    "verbatim": "Alright i performed  6 bicept curl reps  and after  6th stayed idle for a short time",
+    "physical_reps": 6,
+    "normal_attempt_context": "Submitted in response to requested normal-curl phone check.",
+    "audio_confirmation": "Owner explicitly confirmed: No spoken correction."
+  },
+  "detected_reps": 6,
+  "count_matches_owner_report": true,
+  "observed_event_statuses": {
+    "COMPLETED": 6
+  },
+  "tracking": {
+    "frames": 289,
+    "duration_s": 40.737,
+    "quality_issues": {
+      "none": 289
+    },
+    "sample_gap_min_median_max_ms": [
+      119,
+      120.0,
+      181
+    ]
+  },
+  "outcomes": {
+    "incomplete_extension": {
+      "NOT_OBSERVED": 6
+    },
+    "elbow_movement": {
+      "NOT_OBSERVED": 5,
+      "UNKNOWN": 1
+    }
+  },
+  "per_rep": [
+    {
+      "rep": 1,
+      "samples": 62,
+      "return_reason": "next_flexion",
+      "return_angle_degrees": 170.87277086272502,
+      "assessment": {
+        "cycle_id": 1,
+        "elbow_movement": {
+          "reason": "no_clear_upper_arm_movement",
+          "state": "NOT_OBSERVED"
+        },
+        "incomplete_extension": {
+          "reason": "no_clear_extension_shortfall",
+          "state": "NOT_OBSERVED"
+        },
+        "profile": {
+          "elbow_spread_clear_at_or_below": 0.1,
+          "elbow_spread_issue_at_or_above": 0.18,
+          "extension_clear_at_or_above": 160.0,
+          "extension_issue_at_or_below": 150.0,
+          "id": "development-margins-v2-per-issue-quality",
+          "maximum_gap_ms": 500,
+          "minimum_duration_ms": 700,
+          "minimum_joint_presence": 0.8,
+          "minimum_joint_visibility": 0.8,
+          "minimum_samples": 10,
+          "shoulder_motion_clear_at_or_below": 8.0,
+          "shoulder_motion_issue_at_or_above": 20.0
+        }
+      },
+      "joint_quality": {
+        "12": {
+          "visibility": {
+            "minimum": 0.9999294281005859,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9997842907905579,
+            "samples_below_requirement": 0
+          }
+        },
+        "14": {
+          "visibility": {
+            "minimum": 0.9692795276641846,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9953879714012146,
+            "samples_below_requirement": 0
+          }
+        },
+        "16": {
+          "visibility": {
+            "minimum": 0.9024878740310669,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9989414811134338,
+            "samples_below_requirement": 0
+          }
+        },
+        "24": {
+          "visibility": {
+            "minimum": 0.9999054074287415,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9999023675918579,
+            "samples_below_requirement": 0
+          }
+        }
+      },
+      "shoulder_robust_span_degrees": 5.181138907300152,
+      "torso_relative_elbow_spread": 0.0648317551835613
+    },
+    {
+      "rep": 2,
+      "samples": 34,
+      "return_reason": "next_flexion",
+      "return_angle_degrees": 176.72475779367548,
+      "assessment": {
+        "cycle_id": 2,
+        "elbow_movement": {
+          "reason": "movement_borderline_or_disagrees",
+          "state": "UNKNOWN"
+        },
+        "incomplete_extension": {
+          "reason": "no_clear_extension_shortfall",
+          "state": "NOT_OBSERVED"
+        },
+        "profile": {
+          "elbow_spread_clear_at_or_below": 0.1,
+          "elbow_spread_issue_at_or_above": 0.18,
+          "extension_clear_at_or_above": 160.0,
+          "extension_issue_at_or_below": 150.0,
+          "id": "development-margins-v2-per-issue-quality",
+          "maximum_gap_ms": 500,
+          "minimum_duration_ms": 700,
+          "minimum_joint_presence": 0.8,
+          "minimum_joint_visibility": 0.8,
+          "minimum_samples": 10,
+          "shoulder_motion_clear_at_or_below": 8.0,
+          "shoulder_motion_issue_at_or_above": 20.0
+        }
+      },
+      "joint_quality": {
+        "12": {
+          "visibility": {
+            "minimum": 0.999856173992157,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9996442794799805,
+            "samples_below_requirement": 0
+          }
+        },
+        "14": {
+          "visibility": {
+            "minimum": 0.9667428135871887,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.995625376701355,
+            "samples_below_requirement": 0
+          }
+        },
+        "16": {
+          "visibility": {
+            "minimum": 0.9061541557312012,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9986281394958496,
+            "samples_below_requirement": 0
+          }
+        },
+        "24": {
+          "visibility": {
+            "minimum": 0.9999181628227234,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.999893307685852,
+            "samples_below_requirement": 0
+          }
+        }
+      },
+      "shoulder_robust_span_degrees": 7.866633134258741,
+      "torso_relative_elbow_spread": 0.10739682735626999
+    },
+    {
+      "rep": 3,
+      "samples": 35,
+      "return_reason": "next_flexion",
+      "return_angle_degrees": 167.160600772586,
+      "assessment": {
+        "cycle_id": 3,
+        "elbow_movement": {
+          "reason": "no_clear_upper_arm_movement",
+          "state": "NOT_OBSERVED"
+        },
+        "incomplete_extension": {
+          "reason": "no_clear_extension_shortfall",
+          "state": "NOT_OBSERVED"
+        },
+        "profile": {
+          "elbow_spread_clear_at_or_below": 0.1,
+          "elbow_spread_issue_at_or_above": 0.18,
+          "extension_clear_at_or_above": 160.0,
+          "extension_issue_at_or_below": 150.0,
+          "id": "development-margins-v2-per-issue-quality",
+          "maximum_gap_ms": 500,
+          "minimum_duration_ms": 700,
+          "minimum_joint_presence": 0.8,
+          "minimum_joint_visibility": 0.8,
+          "minimum_samples": 10,
+          "shoulder_motion_clear_at_or_below": 8.0,
+          "shoulder_motion_issue_at_or_above": 20.0
+        }
+      },
+      "joint_quality": {
+        "12": {
+          "visibility": {
+            "minimum": 0.9999077916145325,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9998965263366699,
+            "samples_below_requirement": 0
+          }
+        },
+        "14": {
+          "visibility": {
+            "minimum": 0.9741979837417603,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9978787899017334,
+            "samples_below_requirement": 0
+          }
+        },
+        "16": {
+          "visibility": {
+            "minimum": 0.9182544946670532,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9990563988685608,
+            "samples_below_requirement": 0
+          }
+        },
+        "24": {
+          "visibility": {
+            "minimum": 0.9999430179595947,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9999536275863647,
+            "samples_below_requirement": 0
+          }
+        }
+      },
+      "shoulder_robust_span_degrees": 7.0515723029801105,
+      "torso_relative_elbow_spread": 0.09090364860511259
+    },
+    {
+      "rep": 4,
+      "samples": 31,
+      "return_reason": "next_flexion",
+      "return_angle_degrees": 170.36126347706815,
+      "assessment": {
+        "cycle_id": 4,
+        "elbow_movement": {
+          "reason": "no_clear_upper_arm_movement",
+          "state": "NOT_OBSERVED"
+        },
+        "incomplete_extension": {
+          "reason": "no_clear_extension_shortfall",
+          "state": "NOT_OBSERVED"
+        },
+        "profile": {
+          "elbow_spread_clear_at_or_below": 0.1,
+          "elbow_spread_issue_at_or_above": 0.18,
+          "extension_clear_at_or_above": 160.0,
+          "extension_issue_at_or_below": 150.0,
+          "id": "development-margins-v2-per-issue-quality",
+          "maximum_gap_ms": 500,
+          "minimum_duration_ms": 700,
+          "minimum_joint_presence": 0.8,
+          "minimum_joint_visibility": 0.8,
+          "minimum_samples": 10,
+          "shoulder_motion_clear_at_or_below": 8.0,
+          "shoulder_motion_issue_at_or_above": 20.0
+        }
+      },
+      "joint_quality": {
+        "12": {
+          "visibility": {
+            "minimum": 0.9999681115150452,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9998838901519775,
+            "samples_below_requirement": 0
+          }
+        },
+        "14": {
+          "visibility": {
+            "minimum": 0.9788050651550293,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.997057318687439,
+            "samples_below_requirement": 0
+          }
+        },
+        "16": {
+          "visibility": {
+            "minimum": 0.9306772947311401,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9991133809089661,
+            "samples_below_requirement": 0
+          }
+        },
+        "24": {
+          "visibility": {
+            "minimum": 0.9999364018440247,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.999947190284729,
+            "samples_below_requirement": 0
+          }
+        }
+      },
+      "shoulder_robust_span_degrees": 5.08168804430582,
+      "torso_relative_elbow_spread": 0.09152796719245977
+    },
+    {
+      "rep": 5,
+      "samples": 28,
+      "return_reason": "next_flexion",
+      "return_angle_degrees": 167.22836078434642,
+      "assessment": {
+        "cycle_id": 5,
+        "elbow_movement": {
+          "reason": "no_clear_upper_arm_movement",
+          "state": "NOT_OBSERVED"
+        },
+        "incomplete_extension": {
+          "reason": "no_clear_extension_shortfall",
+          "state": "NOT_OBSERVED"
+        },
+        "profile": {
+          "elbow_spread_clear_at_or_below": 0.1,
+          "elbow_spread_issue_at_or_above": 0.18,
+          "extension_clear_at_or_above": 160.0,
+          "extension_issue_at_or_below": 150.0,
+          "id": "development-margins-v2-per-issue-quality",
+          "maximum_gap_ms": 500,
+          "minimum_duration_ms": 700,
+          "minimum_joint_presence": 0.8,
+          "minimum_joint_visibility": 0.8,
+          "minimum_samples": 10,
+          "shoulder_motion_clear_at_or_below": 8.0,
+          "shoulder_motion_issue_at_or_above": 20.0
+        }
+      },
+      "joint_quality": {
+        "12": {
+          "visibility": {
+            "minimum": 0.99997478723526,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9999281167984009,
+            "samples_below_requirement": 0
+          }
+        },
+        "14": {
+          "visibility": {
+            "minimum": 0.9803617596626282,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9976518750190735,
+            "samples_below_requirement": 0
+          }
+        },
+        "16": {
+          "visibility": {
+            "minimum": 0.9326286911964417,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9990943670272827,
+            "samples_below_requirement": 0
+          }
+        },
+        "24": {
+          "visibility": {
+            "minimum": 0.9999385476112366,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9999594688415527,
+            "samples_below_requirement": 0
+          }
+        }
+      },
+      "shoulder_robust_span_degrees": 4.527193493763315,
+      "torso_relative_elbow_spread": 0.08006747262769505
+    },
+    {
+      "rep": 6,
+      "samples": 42,
+      "return_reason": "explicit_set_end_with_stable_return",
+      "return_angle_degrees": 168.328349552655,
+      "assessment": {
+        "cycle_id": 6,
+        "elbow_movement": {
+          "reason": "no_clear_upper_arm_movement",
+          "state": "NOT_OBSERVED"
+        },
+        "incomplete_extension": {
+          "reason": "no_clear_extension_shortfall",
+          "state": "NOT_OBSERVED"
+        },
+        "profile": {
+          "elbow_spread_clear_at_or_below": 0.1,
+          "elbow_spread_issue_at_or_above": 0.18,
+          "extension_clear_at_or_above": 160.0,
+          "extension_issue_at_or_below": 150.0,
+          "id": "development-margins-v2-per-issue-quality",
+          "maximum_gap_ms": 500,
+          "minimum_duration_ms": 700,
+          "minimum_joint_presence": 0.8,
+          "minimum_joint_visibility": 0.8,
+          "minimum_samples": 10,
+          "shoulder_motion_clear_at_or_below": 8.0,
+          "shoulder_motion_issue_at_or_above": 20.0
+        }
+      },
+      "joint_quality": {
+        "12": {
+          "visibility": {
+            "minimum": 0.9998882412910461,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9995840191841125,
+            "samples_below_requirement": 0
+          }
+        },
+        "14": {
+          "visibility": {
+            "minimum": 0.9737550020217896,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9967204928398132,
+            "samples_below_requirement": 0
+          }
+        },
+        "16": {
+          "visibility": {
+            "minimum": 0.9133667349815369,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9989055395126343,
+            "samples_below_requirement": 0
+          }
+        },
+        "24": {
+          "visibility": {
+            "minimum": 0.9999248385429382,
+            "samples_below_requirement": 0
+          },
+          "presence": {
+            "minimum": 0.9999370574951172,
+            "samples_below_requirement": 0
+          }
+        }
+      },
+      "shoulder_robust_span_degrees": 2.492639158079065,
+      "torso_relative_elbow_spread": 0.06661656820601501
+    }
+  ],
+  "speech": {
+    "expected_form_corrections": 0,
+    "eight_reached_expected": false,
+    "playback_telemetry_available": false
+  },
+  "ending": {
+    "reason": "manual_finish",
+    "return_reason": "explicit_set_end_with_stable_return",
+    "recent_window_range_degrees": 0.4589673055701269,
+    "peak_minus_final_degrees": 1.6682580843369692,
+    "last_frame_age_ms": 139,
+    "unfinished_cycle": false,
+    "finish_after_last_count_s": 9.212
+  },
+  "verification": [
+    "13 older JSON entries byte-identical to prior archive.",
+    "Independent EMA matches all six observer endpoints and resolved returns.",
+    "All six measurement windows match same-session raw observations.",
+    "Independent landmark-based shoulder angles and torso-relative percentile spreads match stored measurements.",
+    "Required-joint confidence passes for both errors in all six windows.",
+    "Extension outcomes and elbow-motion outcomes agree with configured thresholds; rep 2 is in the elbow-spread uncertainty band."
+  ],
+  "limitations": [
+    "Single owner/device normal-attempt trial; not population accuracy or independent physical-form video verification.",
+    "Side view is declared by the user, not automatically verified.",
+    "Rep 2 elbow movement is UNKNOWN, not correct and not a detected fault.",
+    "A successful finish in this recording does not resolve previous end-of-set usability failures.",
+    "No custom-trained form classifier is running."
+  ],
+  "source_or_apk_changed": false,
+  "next_step": "Audio confirmation received. No additional recording needed to analyze this checkpoint. Next implementation checkpoint is defensible Iteration 2 training-input/subset eligibility; do not retrain or lower thresholds merely to clear rep 2."
+}

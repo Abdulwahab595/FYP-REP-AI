@@ -1,0 +1,19 @@
+{
+  "id": "reference-free-side-view-thigh-rule-pilot-v1",
+  "feature": "median pixel-space thigh angle relative to horizontal within 200 ms of rep bottom",
+  "reached_max_degrees": 12,
+  "shallow_min_degrees": 18,
+  "rationale": "Ordinary parallel-depth target with tolerance for near-parallel and a six-degree uncertain band. Thresholds selected during development before inspecting reserved measurement values.",
+  "split_sha256": "214c34d1f3f8607aeae87a03556744b4fc27467574001fb08dca76f7d1a1deb6",
+  "script_sha256": "61ab69e9fa972e995c2dcda9900995a0f3db3b0654af2d2ffdd26abb98f0aaaf",
+  "feature_source_sha256": "611f4ae5fb1a6f8689ac06e53f49d93f7fc628a04a60ca060b252b19823a85de",
+  "scope": "fixed near-side view; projected angle; no subject calibration reps; offline pilot",
+  "development": {
+    "counted": 25,
+    "depth_reached": 14,
+    "shallow": 11,
+    "unassessed": 0,
+    "correct": 25,
+    "incorrect": 0
+  }
+}

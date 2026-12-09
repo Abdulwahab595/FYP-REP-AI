@@ -1,0 +1,1056 @@
+{
+  "checkpoint": "2: separate explicit-arm diagnostic Android app",
+  "date": "2026-09-30",
+  "original_files_verified_unchanged": 149,
+  "imported_working_files_intentionally_changed": [
+    "app/build.gradle.kts",
+    "app/src/main/AndroidManifest.xml",
+    "app/src/main/res/values/strings.xml"
+  ],
+  "new_source_hashes": {
+    "android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt": "d355892f732c26c2ccb38d96a0b927b8c5d750248ab9512031b80cf1382129fe",
+    "android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckCapture.kt": "2763aba5c1d483ff666d72759c1aee5afa2d2a029c3a32997dfe558ada179a58",
+    "android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckCore.kt": "6c5e7abfd3addb1670a9380faa6b7b89c5e01ed7d24730825c3297ae2b6c90bd",
+    "android\\app\\src\\test\\java\\com\\repai\\dataset\\armcheck\\ArmCheckCoreTest.kt": "d121cea2dc2910b41ec7202498adda0458f71337378051fac3672435d25247e4"
+  },
+  "apk": {
+    "file": "REP-AI-Arm-Check-v0.2.apk",
+    "bytes": 62573859,
+    "sha256": "c827e2a78606604b71d3a1e920c08919bb1275b9e2d747bca9e58c72b9e59f78",
+    "application_id": "com.repai.dataset.armcheck",
+    "version": "0.2-arm-check",
+    "minimum_sdk": 24,
+    "signature_verified": true
+  },
+  "android_assemble_debug": "PASS",
+  "jvm_suites": [
+    {
+      "name": "com.repai.dataset.armcheck.ArmCheckCoreTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "name": "com.repai.dataset.ExampleUnitTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "android_lint": {
+    "errors": 0,
+    "warnings": 84,
+    "issues": [
+      {
+        "id": "ObsoleteLintCustomCheck",
+        "severity": "Warning",
+        "message": "Library lint checks reference invalid APIs; these checks **will be skipped**!\n\nLint found an issue registry (`androidx.compose.runtime.lint.RuntimeIssueRegistry`)\nwhich contains some references to invalid API:\norg.jetbrains.kotlin.analysis.api.session.KtAnalysisSessionProvider: org.jetbrains.kotlin.analysis.api.lifetime.KtLifetimeTokenFactory getTokenFactory()\n(Referenced from androidx/compose/runtime/lint/AutoboxingStateCreationDetector.class)\n\nTherefore, this lint check library is **not** included\nin analysis. This affects the following lint checks:\n`AutoboxingStateValueProperty`\n`AutoboxingStateCreation`\n`CoroutineCreationDuringComposition`\n`FlowOperatorInvokedInComposition`\n`ComposableLambdaParameterNaming`\n`ComposableLambdaParameterPosition`\n`ComposableNaming`\n`StateFlowValueCalledInComposition`\n`CompositionLocalNaming`\n`MutableCollectionMutableState`\n`ProduceStateDoesNotAssignValue`\n`RememberReturnType`\n`OpaqueUnitKey`\n`UnrememberedMutableState`\n\nTo use this lint check, upgrade to a more recent version\nof the library.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\curl-gradle-home\\caches\\transforms-4\\e5415f84c0c0b53c0da9085126ed0e42\\transformed\\jetified-runtime-release\\jars\\lint.jar"
+          }
+        ]
+      },
+      {
+        "id": "OldTargetApi",
+        "severity": "Warning",
+        "message": "Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\build.gradle.kts",
+            "line": "13",
+            "column": "9"
+          }
+        ]
+      },
+      {
+        "id": "UnusedAttribute",
+        "severity": "Warning",
+        "message": "Attribute `dataExtractionRules` is only used in API level 31 and higher (current min is 24)",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\AndroidManifest.xml",
+            "line": "13",
+            "column": "9"
+          }
+        ]
+      },
+      {
+        "id": "RedundantLabel",
+        "severity": "Warning",
+        "message": "Redundant label can be removed",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\AndroidManifest.xml",
+            "line": "25",
+            "column": "13"
+          }
+        ]
+      },
+      {
+        "id": "GradleDependency",
+        "severity": "Warning",
+        "message": "A newer version of com.android.application than 8.2.2 is available: 9.4.1",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\gradle\\libs.versions.toml",
+            "line": "2",
+            "column": "7"
+          }
+        ]
+      },
+      {
+        "id": "GradleDependency",
+        "severity": "Warning",
+        "message": "A newer version of androidx.core:core-ktx than 1.12.0 is available: 1.19.1",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\gradle\\libs.versions.toml",
+            "line": "3",
+            "column": "11"
+          }
+        ]
+      },
+      {
+        "id": "GradleDependency",
+        "severity": "Warning",
+        "message": "A newer version of androidx.test.ext:junit than 1.1.5 is available: 1.3.0",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\gradle\\libs.versions.toml",
+            "line": "5",
+            "column": "16"
+          }
+        ]
+      },
+      {
+        "id": "GradleDependency",
+        "severity": "Warning",
+        "message": "A newer version of androidx.camera:camera-camera2 than 1.3.1 is available: 1.6.2",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\gradle\\libs.versions.toml",
+            "line": "11",
+            "column": "11"
+          }
+        ]
+      },
+      {
+        "id": "GradleDependency",
+        "severity": "Warning",
+        "message": "A newer version of androidx.camera:camera-core than 1.3.1 is available: 1.6.2",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\gradle\\libs.versions.toml",
+            "line": "11",
+            "column": "11"
+          }
+        ]
+      },
+      {
+        "id": "GradleDependency",
+        "severity": "Warning",
+        "message": "A newer version of androidx.camera:camera-lifecycle than 1.3.1 is available: 1.6.2",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\gradle\\libs.versions.toml",
+            "line": "11",
+            "column": "11"
+          }
+        ]
+      },
+      {
+        "id": "GradleDependency",
+        "severity": "Warning",
+        "message": "A newer version of androidx.camera:camera-view than 1.3.1 is available: 1.6.2",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\gradle\\libs.versions.toml",
+            "line": "11",
+            "column": "11"
+          }
+        ]
+      },
+      {
+        "id": "GradleDependency",
+        "severity": "Warning",
+        "message": "A newer version of com.google.mediapipe:tasks-vision than 0.10.14 is available: 1.0.0",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\gradle\\libs.versions.toml",
+            "line": "12",
+            "column": "13"
+          }
+        ]
+      },
+      {
+        "id": "LockedOrientationActivity",
+        "severity": "Warning",
+        "message": "Expecting `android:screenOrientation=\"unspecified\"` or `\"fullSensor\"` for this activity so the user can use the application in any orientation and provide a great experience on Chrome OS devices",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\AndroidManifest.xml",
+            "line": "24",
+            "column": "13"
+          }
+        ]
+      },
+      {
+        "id": "Overdraw",
+        "severity": "Warning",
+        "message": "Possible overdraw: Root element paints background `@color/rep_bg_dark` with a theme that also paints a background (inferred theme is `@style/Theme.RepAI_Dataset`)",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "5",
+            "column": "5"
+          }
+        ]
+      },
+      {
+        "id": "UnusedResources",
+        "severity": "Warning",
+        "message": "The resource `R.color.purple_200` appears to be unused",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\values\\colors.xml",
+            "line": "3",
+            "column": "12"
+          }
+        ]
+      },
+      {
+        "id": "UnusedResources",
+        "severity": "Warning",
+        "message": "The resource `R.color.purple_500` appears to be unused",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\values\\colors.xml",
+            "line": "4",
+            "column": "12"
+          }
+        ]
+      },
+      {
+        "id": "UnusedResources",
+        "severity": "Warning",
+        "message": "The resource `R.color.purple_700` appears to be unused",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\values\\colors.xml",
+            "line": "5",
+            "column": "12"
+          }
+        ]
+      },
+      {
+        "id": "UnusedResources",
+        "severity": "Warning",
+        "message": "The resource `R.color.teal_200` appears to be unused",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\values\\colors.xml",
+            "line": "6",
+            "column": "12"
+          }
+        ]
+      },
+      {
+        "id": "UnusedResources",
+        "severity": "Warning",
+        "message": "The resource `R.color.teal_700` appears to be unused",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\values\\colors.xml",
+            "line": "7",
+            "column": "12"
+          }
+        ]
+      },
+      {
+        "id": "UnusedResources",
+        "severity": "Warning",
+        "message": "The resource `R.color.black` appears to be unused",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\values\\colors.xml",
+            "line": "8",
+            "column": "12"
+          }
+        ]
+      },
+      {
+        "id": "UnusedResources",
+        "severity": "Warning",
+        "message": "The resource `R.drawable.ic_launcher_foreground` appears to be unused",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\drawable\\ic_launcher_foreground.xml",
+            "line": "1",
+            "column": "1"
+          }
+        ]
+      },
+      {
+        "id": "ButtonStyle",
+        "severity": "Warning",
+        "message": "Buttons in button bars should be borderless; use `style=\"?android:attr/buttonBarButtonStyle\"` (and `?android:attr/buttonBarStyle` on the parent)",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "201",
+            "column": "22"
+          }
+        ]
+      },
+      {
+        "id": "ButtonStyle",
+        "severity": "Warning",
+        "message": "Buttons in button bars should be borderless; use `style=\"?android:attr/buttonBarButtonStyle\"` (and `?android:attr/buttonBarStyle` on the parent)",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "216",
+            "column": "22"
+          }
+        ]
+      },
+      {
+        "id": "ButtonStyle",
+        "severity": "Warning",
+        "message": "Buttons in button bars should be borderless; use `style=\"?android:attr/buttonBarButtonStyle\"` (and `?android:attr/buttonBarStyle` on the parent)",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "231",
+            "column": "22"
+          }
+        ]
+      },
+      {
+        "id": "SmallSp",
+        "severity": "Warning",
+        "message": "Avoid using sizes smaller than `11sp`: `10sp`",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "44",
+            "column": "21"
+          }
+        ]
+      },
+      {
+        "id": "UseTomlInstead",
+        "severity": "Warning",
+        "message": "Use version catalog instead",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\build.gradle.kts",
+            "line": "73",
+            "column": "21"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "68",
+            "column": "64"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "71",
+            "column": "32"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "71",
+            "column": "33"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "71",
+            "column": "95"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "73",
+            "column": "36"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "73",
+            "column": "50"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "79",
+            "column": "32"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "79",
+            "column": "62"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "80",
+            "column": "30"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "80",
+            "column": "31"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "80",
+            "column": "63"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "80",
+            "column": "104"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "80",
+            "column": "141"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "81",
+            "column": "32"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "98",
+            "column": "61"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "100",
+            "column": "47"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "123",
+            "column": "91"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "124",
+            "column": "92"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "133",
+            "column": "46"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "134",
+            "column": "47"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "138",
+            "column": "47"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "160",
+            "column": "31"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "160",
+            "column": "84"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "160",
+            "column": "113"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "167",
+            "column": "82"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "167",
+            "column": "51"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "167",
+            "column": "83"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "167",
+            "column": "109"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "199",
+            "column": "52"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "199",
+            "column": "53"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "205",
+            "column": "55"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "225",
+            "column": "58"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "225",
+            "column": "59"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "225",
+            "column": "87"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "227",
+            "column": "59"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "227",
+            "column": "60"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "227",
+            "column": "95"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt",
+            "line": "237",
+            "column": "33"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\ui\\MainActivity.kt",
+            "line": "199",
+            "column": "33"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\ui\\MainActivity.kt",
+            "line": "199",
+            "column": "34"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\ui\\MainActivity.kt",
+            "line": "200",
+            "column": "30"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\ui\\MainActivity.kt",
+            "line": "200",
+            "column": "31"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\ui\\MainActivity.kt",
+            "line": "201",
+            "column": "30"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\ui\\MainActivity.kt",
+            "line": "201",
+            "column": "31"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\ui\\MainActivity.kt",
+            "line": "235",
+            "column": "17"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\ui\\MainActivity.kt",
+            "line": "235",
+            "column": "17"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\ui\\MainActivity.kt",
+            "line": "235",
+            "column": "17"
+          }
+        ]
+      },
+      {
+        "id": "SetTextI18n",
+        "severity": "Warning",
+        "message": "String literal in `setText` can not be translated. Use Android resources instead.",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\java\\com\\repai\\dataset\\ui\\MainActivity.kt",
+            "line": "235",
+            "column": "18"
+          }
+        ]
+      },
+      {
+        "id": "HardcodedText",
+        "severity": "Warning",
+        "message": "Hardcoded string \"Label 1\", should use `@string` resource",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "278",
+            "column": "25"
+          }
+        ]
+      },
+      {
+        "id": "HardcodedText",
+        "severity": "Warning",
+        "message": "Hardcoded string \"Label 2\", should use `@string` resource",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "290",
+            "column": "25"
+          }
+        ]
+      },
+      {
+        "id": "HardcodedText",
+        "severity": "Warning",
+        "message": "Hardcoded string \"Label 3\", should use `@string` resource",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "302",
+            "column": "25"
+          }
+        ]
+      },
+      {
+        "id": "HardcodedText",
+        "severity": "Warning",
+        "message": "Hardcoded string \"Label 4\", should use `@string` resource",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "314",
+            "column": "25"
+          }
+        ]
+      },
+      {
+        "id": "HardcodedText",
+        "severity": "Warning",
+        "message": "Hardcoded string \"Label 5\", should use `@string` resource",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "326",
+            "column": "25"
+          }
+        ]
+      },
+      {
+        "id": "RtlSymmetry",
+        "severity": "Warning",
+        "message": "When you define `paddingStart` you should probably also define `paddingEnd` for right-to-left symmetry",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "282",
+            "column": "25"
+          }
+        ]
+      },
+      {
+        "id": "RtlSymmetry",
+        "severity": "Warning",
+        "message": "When you define `paddingStart` you should probably also define `paddingEnd` for right-to-left symmetry",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "294",
+            "column": "25"
+          }
+        ]
+      },
+      {
+        "id": "RtlSymmetry",
+        "severity": "Warning",
+        "message": "When you define `paddingStart` you should probably also define `paddingEnd` for right-to-left symmetry",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "306",
+            "column": "25"
+          }
+        ]
+      },
+      {
+        "id": "RtlSymmetry",
+        "severity": "Warning",
+        "message": "When you define `paddingStart` you should probably also define `paddingEnd` for right-to-left symmetry",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "318",
+            "column": "25"
+          }
+        ]
+      },
+      {
+        "id": "RtlSymmetry",
+        "severity": "Warning",
+        "message": "When you define `paddingStart` you should probably also define `paddingEnd` for right-to-left symmetry",
+        "locations": [
+          {
+            "file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\src\\main\\res\\layout\\activity_main.xml",
+            "line": "330",
+            "column": "25"
+          }
+        ]
+      }
+    ]
+  },
+  "physical_phone_test_performed": false,
+  "emulator_test_performed": false,
+  "new_form_model_trained": false,
+  "next_step": "Owner records one left-only and one right-only check, with 8 intended physical reps each, and exports ZIP plus actual/detected counts."
+}

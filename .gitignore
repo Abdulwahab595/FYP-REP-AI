@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+android/.gradle/
+android/.kotlin/
+android/.idea/
+android/local.properties
+android/**/build/
+ml/data/raw/
+ml/data/prepared/
+ml/data/development/
+ml/artifacts/
+*.log
+
+# Video-derived datasets and cached frames stay in the local collection workspace.
+ml/data/
+*.mp4
+*.mov
+*.MOV
+*.mkv
+*.avi
+
+# Local credentials, signing keys and built application packages.
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pem
+*.apk
+*.aab
+*.apks

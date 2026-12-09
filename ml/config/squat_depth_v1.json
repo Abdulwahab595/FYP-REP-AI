@@ -1,0 +1,45 @@
+{
+  "schema_version": "squat-depth-experiment-v1",
+  "purpose": "Limited reference-depth versus shallow-depth classifier; not overall form assessment",
+  "random_seed": 20261206,
+  "participant": "trainer_01",
+  "source_root": "C:/Users/abdul/Downloads/Squats dataset",
+  "pose_model": "pose_landmarker_lite.task",
+  "sample_interval_ms": 125,
+  "maximum_image_dimension": 640,
+  "pose_detection_confidence": 0.5,
+  "pose_presence_confidence": 0.5,
+  "pose_tracking_confidence": 0.5,
+  "development_pilots_excluded_from_test": ["Correct/i2.mov", "ShallowSquat/S2.MOV"],
+  "exact_duplicate_exclusion": "ShallowSquat/S4.MOV",
+  "split_recordings_per_class": {"train": 9, "validation": 2, "test": 3},
+  "feature": "selected_leg_pixel_knee_p10_over_complete_rep",
+  "segmentation": {
+    "minimum_prominence_degrees": 15,
+    "minimum_bottom_interval_ms": 800,
+    "minimum_cycle_ms": 700,
+    "maximum_cycle_ms": 8000,
+    "minimum_standing_gate_degrees": 150,
+    "maximum_standing_gate_degrees": 170,
+    "standing_baseline_margin_degrees": 10
+  },
+  "quality": {
+    "minimum_joint_confidence": 0.8,
+    "minimum_reliable_fraction": 0.9,
+    "minimum_reliable_samples": 8,
+    "maximum_reliable_gap_ms": 400,
+    "bottom_neighbourhood_ms": 200,
+    "minimum_reliable_bottom_samples": 3
+  },
+  "model": {"C": 1.0, "class_weight": "balanced", "max_iter": 2000},
+  "policy_score_margin": 0.8,
+  "score_is_calibrated_confidence": false,
+  "test_rule": "Freeze configuration, model and policy before evaluating reserved whole recordings. No tuning against the final test.",
+  "limitations": [
+    "One participant; no unseen-person generalization claim.",
+    "Labels originate from exercise folders and owner statement; audit individual physical repetitions.",
+    "Camera angles/backgrounds/facing directions differ. Pixel-angle geometry reduces but does not eliminate projection confounding.",
+    "No forced eight-rep segmentation; partial or uncertain movements may be excluded.",
+    "App deployment requires streaming-counter/feature parity and a fixed-view phone check."
+  ]
+}

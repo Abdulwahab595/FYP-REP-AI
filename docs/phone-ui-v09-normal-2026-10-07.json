@@ -1,0 +1,40 @@
+{
+  "source": "User-supplied screenshot following the requested v0.9 right-normal test",
+  "screenshot": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\phone-ui-v09-2026-10-07\\right-normal-results.png",
+  "sha256": "b6bb0ebe4e5f0c13bf7ba230df02795911e1615f3f933a697a14b70098825104",
+  "dimensions": [
+    330,
+    746
+  ],
+  "visible": {
+    "count": 8,
+    "target": 8,
+    "active_arm": "right",
+    "recorded_time": "00:40",
+    "target_reached": true,
+    "arm_straightening": {
+      "checked": 8,
+      "unassessed": 0,
+      "display": "No issue found in checked reps"
+    },
+    "upper_arm_steadiness": {
+      "checked": 8,
+      "unassessed": 0,
+      "display": "No issue found in checked reps"
+    },
+    "next_set_tip": "Keep the same controlled pace and fixed side view.",
+    "saved_on_phone": true,
+    "close_and_next_set_buttons_visible": true
+  },
+  "visual_result": "Count, both result cards, next-set tip, scope notice, save notice and buttons readable without clipping in the submitted image.",
+  "not_established": [
+    "Physical rep count independently of screen",
+    "Spoken corrections or absence of them",
+    "Next set button actually navigated",
+    "Setup sample playback explicitly confirmed",
+    "Large-font or other-screen-size layout",
+    "Raw record replay/model parity for this new set",
+    "APK version not displayed in screenshot"
+  ],
+  "next_step": "One intended right incomplete-range set through Next set, preserve its shortened return at the end, then screenshot and physical count/audio report. Right elbow-moving remains after that."
+}

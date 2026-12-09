@@ -1,0 +1,27 @@
+{
+  "scope": "Presentation-only internal build, not a delivered phone update. Version remains 0.8 until the next delivery is prepared.",
+  "changed_existing_main_files": [
+    "android\\app\\src\\main\\java\\com\\repai\\dataset\\armcheck\\ArmCheckActivity.kt"
+  ],
+  "new_main_file": "android/app/src/main/java/com/repai/dataset/armcheck/CurlSetReview.kt",
+  "all_other_existing_main_files_unchanged": true,
+  "gradle_jvm": {
+    "tests": 130,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "Warning": 77
+  },
+  "saved_phone_summary_checks": 5,
+  "phone_reps_represented": 41,
+  "independent_summary_issue_tally_checks": 10,
+  "no_record_mutation": true,
+  "model_and_delivered_apk_unchanged": true,
+  "internal_apk": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\set-results-2026-10-07\\REP-AI-set-results-internal.apk",
+  "internal_apk_sha256": "1c23b05c1fde346f855b92bcafc6bbb17b95d69aa4b52881c860a2012f94fb50",
+  "internal_apk_bytes": 62796213,
+  "visual_checks": "Not rendered on device: adb has no devices and emulator has no configured AVDs. Physical layout, scrolling and dialog navigation need a later phone check.",
+  "remaining_phone_validation": "Two v0.8 right-error recordings unavailable; no six-condition-complete claim."
+}

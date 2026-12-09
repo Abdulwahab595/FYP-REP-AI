@@ -1,0 +1,34 @@
+{
+  "checkpoint": "learned-math-port",
+  "date": "2026-10-06",
+  "tests": 96,
+  "failures": 0,
+  "numeric_comparisons": 2062,
+  "scope": "Already preprocessed normalized-angle sequences only; no raw observation adapter, live quality handling or device execution",
+  "original_files_verified_unchanged": 149,
+  "training_artifacts_unchanged": true,
+  "apk_sha256": "03161da1ab4a86dc77ab6da04f6ac4886e68d532204998efa5abef5ee7a1e742",
+  "apk_unchanged": true,
+  "mobile_deployment_approved": false,
+  "payload_hashes": {
+    "README.md": "081d464738c32c3ef7970e166271e4e34aa0b1bc9f959b3640066fc13eb1ea12",
+    "docs/WORK_CHECKPOINT.md": "7d600a27752f9240d45ed6f5c7aa6aee400aa9371126765d013b9498e1847192",
+    "docs/learned-math-port-checkpoint-2026-10-06.md": "408b6d4ab52e24c88040532560168c2c7d482392cbb1baedc84f978fe9788987",
+    "docs/curl-learned-math-parity-tests-2026-10-06.json": "cf8b9aac0c70ade597b1f0f3f6aa4d32b392e82805476b101e0df8a44ff1ae06",
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlLearnedMath.kt": "eb139e22fab1def48943ddea2dce14921551e0fdbc351d31b5cbe9e59d081775",
+    "android/app/src/test/java/com/repai/dataset/armcheck/CurlLearnedMathTest.kt": "0bccbc3f162db5a0c9e21e581b1c54131b1d24597ba1188435393fd2c2c666a4",
+    "android/app/src/test/resources/curl_learned_math_parity.json": "dfff0a440e2c82c66cd1bc0b02b0415530680e22ee8235982d9f27fb89ce55f0",
+    "android/tools/run_kotlin_checks.ps1": "8c8d2541962adf0026bc3b23b0c2f14459055f81b2344d759ec7d206c1b2607a",
+    "ml/tools/export_learned_math_fixtures.py": "258292d89262e8a9964f30eb81261d0135b1234cd2064aba434f0ecd2fe9e352",
+    "ml/src/repai_curl/issue_features.py": "bdfe1444af226799bdb7e2c82f2f7283b3a1620329dccf5e75b5e4f8fcd7a4f7",
+    "ml/config/issue_feature_probe_v1.json": "7de2c971cfd06982156c54d9835f9c1e76d0df06af49c9070dec0dca79942fee",
+    "ml/data/development/issue-feature-probe-v1/incomplete_extension.json": "1900673957fbb67626280f95214b38b1b5d2338a254efd6b6d85a6e475502fc3",
+    "ml/data/development/issue-feature-probe-v1/upper_arm_movement.json": "fe0ecd555392660fd0e6fcb9662ba0695ad5537562d75b047d7e7a75c439e6b7",
+    "validation/run-manifest.json": "cde2b7342d836752b7535f8407a6c7c36b786c41bb4e9d39d2d3dcbed25945e5"
+  },
+  "snapshot": {
+    "path": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\learned-math-port-checkpoint.zip",
+    "sha256": "f5b24ce5573787189dbd48778a7aefaeebb8fbc97ffc5e94761f594bbc211e7a",
+    "verified": true
+  }
+}

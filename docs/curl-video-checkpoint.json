@@ -1,0 +1,229 @@
+{
+  "date": "2026-10-04",
+  "status": "measurement_and_replay_checkpoint_complete",
+  "tests": 53,
+  "failed_tests": 0,
+  "observation_count": 1292,
+  "role": "development_only",
+  "model": "Existing app PoseLandmarker Lite, MediaPipe0.10.14; no new form model",
+  "physical_arm_and_true_counts": "pending_owner_confirmation",
+  "videos": [
+    {
+      "file": "AbdulCorrectCurl595.mp4",
+      "source_sha256": "ccecb91cf9d44a4770c90d137342ceed3b92990e0bed8946c29cfb034f2e14da",
+      "original_unchanged": true,
+      "frames": 458,
+      "median_interval_ms": 100,
+      "maximum_interval_ms": 100,
+      "sides": {
+        "left": {
+          "quality_pass_frames": 0,
+          "legacy_counter": 0,
+          "observer_cycles": 0,
+          "interrupted_cycles": 0,
+          "incomplete_cycles": 0,
+          "median_cycle_minimum_elbow_degrees": null,
+          "median_cycle_maximum_elbow_degrees": null,
+          "median_cycle_shoulder_robust_span_degrees": null,
+          "median_cycle_elbow_perpendicular_robust_span_torso_lengths": null,
+          "cycle_intervals_seconds": []
+        },
+        "right": {
+          "quality_pass_frames": 458,
+          "legacy_counter": 8,
+          "observer_cycles": 8,
+          "interrupted_cycles": 0,
+          "incomplete_cycles": 0,
+          "median_cycle_minimum_elbow_degrees": 40.77977913495066,
+          "median_cycle_maximum_elbow_degrees": 174.85525868916295,
+          "median_cycle_shoulder_robust_span_degrees": 2.7711158601656747,
+          "median_cycle_elbow_perpendicular_robust_span_torso_lengths": 0.04452266064642088,
+          "cycle_intervals_seconds": [
+            [
+              0.5,
+              7.4
+            ],
+            [
+              7.4,
+              12.8
+            ],
+            [
+              12.8,
+              18.099
+            ],
+            [
+              18.499,
+              23.199
+            ],
+            [
+              23.199,
+              27.999
+            ],
+            [
+              27.999,
+              32.399
+            ],
+            [
+              32.399,
+              37.599
+            ],
+            [
+              38.599,
+              42.699
+            ]
+          ]
+        }
+      },
+      "raw_file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\ml\\data\\development\\videos\\AbdulCorrectCurl595.landmarks.json",
+      "replay_file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\ml\\data\\development\\video-replays\\AbdulCorrectCurl595.replay.json",
+      "model_sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+    },
+    {
+      "file": "AbdulIncompleteRangeCurl.mp4",
+      "source_sha256": "0daf569dd892480184a9f32647da49f299dd1550f3c55ab9f21684fb6e8d24ae",
+      "original_unchanged": true,
+      "frames": 423,
+      "median_interval_ms": 100.0,
+      "maximum_interval_ms": 100,
+      "sides": {
+        "left": {
+          "quality_pass_frames": 0,
+          "legacy_counter": 0,
+          "observer_cycles": 0,
+          "interrupted_cycles": 0,
+          "incomplete_cycles": 0,
+          "median_cycle_minimum_elbow_degrees": null,
+          "median_cycle_maximum_elbow_degrees": null,
+          "median_cycle_shoulder_robust_span_degrees": null,
+          "median_cycle_elbow_perpendicular_robust_span_torso_lengths": null,
+          "cycle_intervals_seconds": []
+        },
+        "right": {
+          "quality_pass_frames": 423,
+          "legacy_counter": 6,
+          "observer_cycles": 8,
+          "interrupted_cycles": 0,
+          "incomplete_cycles": 0,
+          "median_cycle_minimum_elbow_degrees": 42.015139334270806,
+          "median_cycle_maximum_elbow_degrees": 136.3636362927578,
+          "median_cycle_shoulder_robust_span_degrees": 3.113735495646087,
+          "median_cycle_elbow_perpendicular_robust_span_torso_lengths": 0.053574064868063376,
+          "cycle_intervals_seconds": [
+            [
+              1.0,
+              7.7
+            ],
+            [
+              7.7,
+              12.4
+            ],
+            [
+              13.1,
+              17.6
+            ],
+            [
+              17.6,
+              21.899
+            ],
+            [
+              22.999,
+              27.199
+            ],
+            [
+              27.199,
+              31.699
+            ],
+            [
+              31.699,
+              36.099
+            ],
+            [
+              36.099,
+              41.099
+            ]
+          ]
+        }
+      },
+      "raw_file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\ml\\data\\development\\videos\\AbdulIncompleteRangeCurl.landmarks.json",
+      "replay_file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\ml\\data\\development\\video-replays\\AbdulIncompleteRangeCurl.replay.json",
+      "model_sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+    },
+    {
+      "file": "AbdulElbowMovingCurl.mp4",
+      "source_sha256": "daea6c1fc6afb1237f2665f3b2df336a717da8822a5585af186d1512d3803f9d",
+      "original_unchanged": true,
+      "frames": 411,
+      "median_interval_ms": 100.0,
+      "maximum_interval_ms": 100,
+      "sides": {
+        "left": {
+          "quality_pass_frames": 0,
+          "legacy_counter": 0,
+          "observer_cycles": 0,
+          "interrupted_cycles": 0,
+          "incomplete_cycles": 0,
+          "median_cycle_minimum_elbow_degrees": null,
+          "median_cycle_maximum_elbow_degrees": null,
+          "median_cycle_shoulder_robust_span_degrees": null,
+          "median_cycle_elbow_perpendicular_robust_span_torso_lengths": null,
+          "cycle_intervals_seconds": []
+        },
+        "right": {
+          "quality_pass_frames": 411,
+          "legacy_counter": 8,
+          "observer_cycles": 8,
+          "interrupted_cycles": 0,
+          "incomplete_cycles": 0,
+          "median_cycle_minimum_elbow_degrees": 35.34960141077375,
+          "median_cycle_maximum_elbow_degrees": 174.52567782742847,
+          "median_cycle_shoulder_robust_span_degrees": 43.54509073816255,
+          "median_cycle_elbow_perpendicular_robust_span_torso_lengths": 0.39761290647962755,
+          "cycle_intervals_seconds": [
+            [
+              1.2,
+              8.6
+            ],
+            [
+              8.6,
+              13.4
+            ],
+            [
+              13.4,
+              17.799
+            ],
+            [
+              17.799,
+              23.099
+            ],
+            [
+              23.099,
+              27.799
+            ],
+            [
+              27.799,
+              31.699
+            ],
+            [
+              32.199,
+              36.099
+            ],
+            [
+              36.099,
+              40.099
+            ]
+          ]
+        }
+      },
+      "raw_file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\ml\\data\\development\\videos\\AbdulElbowMovingCurl.landmarks.json",
+      "replay_file": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\ml\\data\\development\\video-replays\\AbdulElbowMovingCurl.replay.json",
+      "model_sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+    }
+  ],
+  "limitations": [
+    "Only three clips of one person; filenames are intended conditions, not reviewed per-rep ground truth.",
+    "Offline Python pose extraction is not an Android camera/inference performance or parity test.",
+    "Observer cycles are provisional detected movements, not confirmed actual reps or correctness verdicts.",
+    "Legacy counter replays the full clip here; app eight-rep auto-stop is not applied.",
+    "No new classifier, coaching threshold, APK, or live feedback was released by this checkpoint."
+  ]
+}

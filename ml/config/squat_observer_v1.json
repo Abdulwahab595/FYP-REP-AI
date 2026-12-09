@@ -1,0 +1,19 @@
+{
+  "schema_version": "squat-motion-observer-v1",
+  "plan_addendum": "Before fitting: use the existing causal motion observer with squat-specific settings for training windows and future Android parity. Original whole-recording split remains frozen. Offline peak finding is only an independent audit aid.",
+  "minimumFlexionTravelDegrees": 20.0,
+  "minimumExtensionTravelDegrees": 15.0,
+  "reversalHysteresisDegrees": 6.0,
+  "directionConfirmationMs": 150,
+  "endpointStableMs": 300,
+  "endpointToleranceDegrees": 3.0,
+  "minimumCycleDurationMs": 700,
+  "maximumCycleDurationMs": 8000,
+  "maximumFrameGapMs": 400,
+  "smoothingTimeConstantMs": 100.0,
+  "maximumAngularSpeedDegreesPerSecond": 600.0,
+  "input": "raw selected-leg pixel-scaled knee angle; confidence >=0.5 for counting",
+  "boundary": "COMPLETED observation startMs through endMs; do not include later confirmation frames in the learned feature",
+  "finish": "never manufactures a complete repetition",
+  "clinical_threshold": false
+}

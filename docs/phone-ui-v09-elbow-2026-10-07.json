@@ -1,0 +1,26 @@
+{
+  "image": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\phone-ui-v09-2026-10-07\\right-elbow-results.png",
+  "sha256": "c3bb97fbbef2ae2b848e465c6d0eb68f91bfcaf1cd260d3deeee3cad4d533352",
+  "evidence_type": "screenshot_only",
+  "display": {
+    "arm": "right",
+    "duration": "00:51",
+    "count": 8,
+    "target": 8,
+    "incomplete_extension": {
+      "flagged": 0,
+      "checked": 3,
+      "unknown": 5
+    },
+    "elbow_movement": {
+      "flagged": 7,
+      "checked": 7,
+      "unknown": 1
+    },
+    "tip": "Keep your upper arm steady by your side."
+  },
+  "uncertain_rep_identity_and_cause": "Not established; latest JSON stream incomplete.",
+  "physical_count_explicitly_confirmed_for_this_set": false,
+  "audible_playback_explicitly_confirmed_for_this_set": false,
+  "manual_followup": "Deferred under explicit owner instruction before mock demo."
+}

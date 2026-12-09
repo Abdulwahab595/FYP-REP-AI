@@ -1,0 +1,2627 @@
+{
+  "schema_version": "curl-right-cycle-numeric-audit-v1",
+  "scope": "Read-only audit of saved Kotlin replay and original raw observations; no inference, model fitting, threshold changes, code changes, or APK build.",
+  "owner_confirmation": {
+    "active_arm": "right_for_all_three_videos",
+    "incomplete_range_meaning": "not_fully_straightening_the_arm",
+    "elbow_moving_meaning": "elbow_moved_from_its_position",
+    "exact_physical_rep_counts": "not_explicitly_reconfirmed"
+  },
+  "cycle_count": 24,
+  "methods": {
+    "counter_pairing": "A completion is provisionally associated with the most recent observer flexion peak at or before it, bounded above by the next observed flexion peak. This permits delayed completion after an observer endpoint without assigning it to the next cycle. Active-episode overlap is retained and can reveal merged attempts; association is not ground truth.",
+    "endpoint_measurements": "Report observer EMA endpoint, raw angle at its timestamp, and raw return-phase maximum from flexion_peak_ms through end_ms. Whole-cycle maximum is retained separately and can reflect initial extension rather than achieved return.",
+    "between_cycles": "For gaps between observed end and next start, report the largest later raw elbow angle and its timestamp. This exposes extension after a prematurely or ambiguously segmented plateau; no new cutoff is used.",
+    "local_geometry": "With processed pixel vectors u=elbow-shoulder and t=hip-shoulder on right landmarks 12/14/24, local coordinates are dot(u,t)/|t|^2 and (ux*ty-uy*tx)/|t|^2. Maximum pairwise local separation is the largest Euclidean separation between observed local positions, not path length or 3D anatomical travel.",
+    "torso_geometry": "Torso tilt is atan2(tx,ty), unwrapped within each cycle. Shoulder image displacement is global image motion and cannot distinguish camera motion from body translation.",
+    "confidence": "Visibility and presence are model outputs for right shoulder/elbow/wrist/hip, not probabilities of correct form. Existing Kotlin tracking/gap checks are reported without new cutoffs."
+  },
+  "cautions": [
+    "The owner confirms side and intended conditions, not per-repetition ground truth or exact physical counts. Eight observer cycles per clip are signal observations, not an independently validated count.",
+    "The initial legacy active interval in the incomplete-extension clip spans observer cycles 1-3; its first count aligns with cycle 3. Cycles 1 and 2 have no separate count, but a strict physical identity for the merged event is unresolved.",
+    "Incomplete-extension cycle 4 ends at a short lower plateau, followed by additional extension before cycle 5 starts. Its endpoint alone understates the later extension.",
+    "All values are 2D projections from one person and one clip per condition. Camera/view changes, depth motion, landmark noise, and body motion can alter them; torso-relative coordinates remove common image translation but do not establish anatomical stationarity.",
+    "Stable-endpoint and sustained-reversal boundaries are provisional, with confirmation delays; sampled-frame visual review is performed separately by root.",
+    "No three-class form accuracy, threshold, calibrated confidence, or population generalization is claimed.",
+    "Torso-relative projected coordinates are invariant to common in-plane translation, not to body/camera yaw. Root visual review reports view changes in range cycles 4/5/8 and the elbow-moving clip; that review is separate from this numeric audit."
+  ],
+  "clips": [
+    {
+      "clip": "AbdulCorrectCurl595",
+      "owner_intended_condition": "owner_intended_correct",
+      "replay_file": "ml\\data\\development\\video-replays\\AbdulCorrectCurl595.replay.json",
+      "replay_sha256": "301c8c5da3c3bceda85d92cef8038b4a6850402c405923422857630fb9c252fb",
+      "raw_observations_file": "ml\\data\\development\\videos\\AbdulCorrectCurl595.landmarks.json",
+      "raw_observations_sha256": "84decabdba87b362e962c395e43c3f9d3055e318c92076d6f97a1ff384e7b411",
+      "raw_sha_matches_replay_reference": true,
+      "summary": {
+        "counter_completed_count": 8,
+        "observer_completed_count": 8,
+        "observer_cycles_without_separate_legacy_completion": [],
+        "counter_completion_pairing": [
+          {
+            "counter_total": 1,
+            "completion_ms": 6900,
+            "most_recent_observed_peak_cycle": 1,
+            "lag_from_observer_end_ms": -500,
+            "lag_from_observer_confirmation_ms": -500,
+            "counter_active_start_ms": 2700,
+            "active_episode_overlaps_observer_cycles": [
+              1
+            ]
+          },
+          {
+            "counter_total": 2,
+            "completion_ms": 12600,
+            "most_recent_observed_peak_cycle": 2,
+            "lag_from_observer_end_ms": -200,
+            "lag_from_observer_confirmation_ms": -400,
+            "counter_active_start_ms": 8800,
+            "active_episode_overlaps_observer_cycles": [
+              2
+            ]
+          },
+          {
+            "counter_total": 3,
+            "completion_ms": 17899,
+            "most_recent_observed_peak_cycle": 3,
+            "lag_from_observer_end_ms": -200,
+            "lag_from_observer_confirmation_ms": -400,
+            "counter_active_start_ms": 14100,
+            "active_episode_overlaps_observer_cycles": [
+              3
+            ]
+          },
+          {
+            "counter_total": 4,
+            "completion_ms": 23099,
+            "most_recent_observed_peak_cycle": 4,
+            "lag_from_observer_end_ms": -100,
+            "lag_from_observer_confirmation_ms": -400,
+            "counter_active_start_ms": 19399,
+            "active_episode_overlaps_observer_cycles": [
+              4
+            ]
+          },
+          {
+            "counter_total": 5,
+            "completion_ms": 27499,
+            "most_recent_observed_peak_cycle": 5,
+            "lag_from_observer_end_ms": -500,
+            "lag_from_observer_confirmation_ms": -600,
+            "counter_active_start_ms": 24299,
+            "active_episode_overlaps_observer_cycles": [
+              5
+            ]
+          },
+          {
+            "counter_total": 6,
+            "completion_ms": 32099,
+            "most_recent_observed_peak_cycle": 6,
+            "lag_from_observer_end_ms": -300,
+            "lag_from_observer_confirmation_ms": -500,
+            "counter_active_start_ms": 28799,
+            "active_episode_overlaps_observer_cycles": [
+              6
+            ]
+          },
+          {
+            "counter_total": 7,
+            "completion_ms": 37399,
+            "most_recent_observed_peak_cycle": 7,
+            "lag_from_observer_end_ms": -200,
+            "lag_from_observer_confirmation_ms": -200,
+            "counter_active_start_ms": 33499,
+            "active_episode_overlaps_observer_cycles": [
+              7
+            ]
+          },
+          {
+            "counter_total": 8,
+            "completion_ms": 42599,
+            "most_recent_observed_peak_cycle": 8,
+            "lag_from_observer_end_ms": -100,
+            "lag_from_observer_confirmation_ms": -300,
+            "counter_active_start_ms": 39299,
+            "active_episode_overlaps_observer_cycles": [
+              8
+            ]
+          }
+        ],
+        "end_extension_filtered_degrees": {
+          "n": 8,
+          "minimum": 169.611275,
+          "median": 172.18836,
+          "maximum": 175.090653
+        },
+        "end_extension_raw_degrees": {
+          "n": 8,
+          "minimum": 169.663254,
+          "median": 172.520354,
+          "maximum": 175.62427
+        },
+        "return_phase_raw_maximum_degrees": {
+          "n": 8,
+          "minimum": 169.917785,
+          "median": 173.841886,
+          "maximum": 176.369833
+        },
+        "minimum_filtered_degrees": {
+          "n": 8,
+          "minimum": 39.127542,
+          "median": 41.081128,
+          "maximum": 42.93087
+        },
+        "shoulder_angle_range_degrees": {
+          "n": 8,
+          "minimum": 3.365211,
+          "median": 3.942046,
+          "maximum": 8.638833
+        },
+        "shoulder_angle_robust_range_degrees": {
+          "n": 8,
+          "minimum": 2.043167,
+          "median": 2.771116,
+          "maximum": 5.215448
+        },
+        "elbow_local_perpendicular_range": {
+          "n": 8,
+          "minimum": 0.056749,
+          "median": 0.075292,
+          "maximum": 0.099596
+        },
+        "elbow_local_perpendicular_robust_range": {
+          "n": 8,
+          "minimum": 0.034678,
+          "median": 0.044523,
+          "maximum": 0.058481
+        },
+        "elbow_local_maximum_pairwise_separation": {
+          "n": 8,
+          "minimum": 0.075379,
+          "median": 0.091191,
+          "maximum": 0.112418
+        },
+        "torso_tilt_range_degrees": {
+          "n": 8,
+          "minimum": 3.228407,
+          "median": 4.128931,
+          "maximum": 6.014212
+        },
+        "minimum_selected_joint_visibility": 0.931553,
+        "minimum_selected_joint_presence": 0.995054,
+        "all_cycle_tracking_fraction_one": true,
+        "all_cycle_gap_counts_zero": true
+      },
+      "cycles": [
+        {
+          "index": 1,
+          "start_ms": 500,
+          "flexion_peak_ms": 4400,
+          "end_ms": 7400,
+          "confirmed_at_ms": 7400,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 70,
+          "duration_ms": 6900,
+          "elbow_degrees": {
+            "start_filtered": 166.176988,
+            "minimum_filtered": 39.127542,
+            "end_filtered": 169.611275,
+            "raw_at_observed_end": 169.917785,
+            "return_phase_raw_maximum": 169.917785,
+            "whole_cycle_raw_maximum": 169.917785,
+            "whole_cycle_raw_minimum": 38.964442
+          },
+          "between_cycles": {
+            "next_start_ms": 7400,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 8.638833,
+            "shoulder_angle_robust_range_degrees": 5.215448,
+            "elbow_along_torso_range": 0.074068,
+            "elbow_along_torso_robust_range": 0.051699,
+            "elbow_perpendicular_to_torso_range": 0.099596,
+            "elbow_perpendicular_to_torso_robust_range": 0.057476,
+            "maximum_pairwise_local_elbow_separation": 0.112418,
+            "torso_axis_tilt_range_degrees": 6.014212,
+            "torso_axis_tilt_robust_range_degrees": 3.730704,
+            "torso_length_pixels": {
+              "minimum": 159.384013,
+              "median": 168.042082,
+              "maximum": 179.535838
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 27.926883
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.935356,
+              "p10": 0.944611,
+              "median": 0.993662
+            },
+            "presence": {
+              "minimum": 0.99657,
+              "p10": 0.998562,
+              "median": 0.999778
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999942,
+                "presence": 0.999823
+              },
+              "14": {
+                "visibility": 0.980498,
+                "presence": 0.99657
+              },
+              "16": {
+                "visibility": 0.935356,
+                "presence": 0.997632
+              },
+              "24": {
+                "visibility": 0.999783,
+                "presence": 0.999647
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            1
+          ],
+          "legacy_completion_ms": [
+            6900
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -500
+          ]
+        },
+        {
+          "index": 2,
+          "start_ms": 7400,
+          "flexion_peak_ms": 10400,
+          "end_ms": 12800,
+          "confirmed_at_ms": 13000,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 55,
+          "duration_ms": 5400,
+          "elbow_degrees": {
+            "start_filtered": 169.611275,
+            "minimum_filtered": 39.463455,
+            "end_filtered": 172.765213,
+            "raw_at_observed_end": 172.773529,
+            "return_phase_raw_maximum": 175.5323,
+            "whole_cycle_raw_maximum": 175.5323,
+            "whole_cycle_raw_minimum": 39.089829
+          },
+          "between_cycles": {
+            "next_start_ms": 12800,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 4.940978,
+            "shoulder_angle_robust_range_degrees": 3.767417,
+            "elbow_along_torso_range": 0.078634,
+            "elbow_along_torso_robust_range": 0.051413,
+            "elbow_perpendicular_to_torso_range": 0.065347,
+            "elbow_perpendicular_to_torso_robust_range": 0.045776,
+            "maximum_pairwise_local_elbow_separation": 0.081191,
+            "torso_axis_tilt_range_degrees": 4.292622,
+            "torso_axis_tilt_robust_range_degrees": 1.856966,
+            "torso_length_pixels": {
+              "minimum": 158.706087,
+              "median": 166.151801,
+              "maximum": 171.29472
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 17.034491
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.945786,
+              "p10": 0.950315,
+              "median": 0.994553
+            },
+            "presence": {
+              "minimum": 0.997031,
+              "p10": 0.998606,
+              "median": 0.999738
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999977,
+                "presence": 0.999889
+              },
+              "14": {
+                "visibility": 0.983479,
+                "presence": 0.997031
+              },
+              "16": {
+                "visibility": 0.945786,
+                "presence": 0.997697
+              },
+              "24": {
+                "visibility": 0.999786,
+                "presence": 0.999682
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            2
+          ],
+          "legacy_completion_ms": [
+            12600
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -200
+          ]
+        },
+        {
+          "index": 3,
+          "start_ms": 12800,
+          "flexion_peak_ms": 15700,
+          "end_ms": 18099,
+          "confirmed_at_ms": 18299,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 54,
+          "duration_ms": 5299,
+          "elbow_degrees": {
+            "start_filtered": 172.765213,
+            "minimum_filtered": 40.410683,
+            "end_filtered": 171.611507,
+            "raw_at_observed_end": 172.267179,
+            "return_phase_raw_maximum": 172.267179,
+            "whole_cycle_raw_maximum": 172.773529,
+            "whole_cycle_raw_minimum": 40.235169
+          },
+          "between_cycles": {
+            "next_start_ms": 18499,
+            "unassigned_interval_ms": 400,
+            "post_end_maximum_raw_elbow_degrees": 172.209221,
+            "post_end_maximum_at_ms": 18499,
+            "post_end_change_from_raw_endpoint_degrees": -0.057958
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 4.084941,
+            "shoulder_angle_robust_range_degrees": 3.222771,
+            "elbow_along_torso_range": 0.082913,
+            "elbow_along_torso_robust_range": 0.060867,
+            "elbow_perpendicular_to_torso_range": 0.056749,
+            "elbow_perpendicular_to_torso_robust_range": 0.045732,
+            "maximum_pairwise_local_elbow_separation": 0.089307,
+            "torso_axis_tilt_range_degrees": 4.317185,
+            "torso_axis_tilt_robust_range_degrees": 2.065427,
+            "torso_length_pixels": {
+              "minimum": 160.100714,
+              "median": 165.704955,
+              "maximum": 171.805188
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 22.466397
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.942146,
+              "p10": 0.9521,
+              "median": 0.994044
+            },
+            "presence": {
+              "minimum": 0.996293,
+              "p10": 0.998246,
+              "median": 0.999635
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999966,
+                "presence": 0.999786
+              },
+              "14": {
+                "visibility": 0.983682,
+                "presence": 0.996652
+              },
+              "16": {
+                "visibility": 0.942146,
+                "presence": 0.996293
+              },
+              "24": {
+                "visibility": 0.999672,
+                "presence": 0.999406
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            3
+          ],
+          "legacy_completion_ms": [
+            17899
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -200
+          ]
+        },
+        {
+          "index": 4,
+          "start_ms": 18499,
+          "flexion_peak_ms": 20899,
+          "end_ms": 23199,
+          "confirmed_at_ms": 23499,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 48,
+          "duration_ms": 4700,
+          "elbow_degrees": {
+            "start_filtered": 171.830908,
+            "minimum_filtered": 39.678128,
+            "end_filtered": 174.514763,
+            "raw_at_observed_end": 175.62427,
+            "return_phase_raw_maximum": 175.62427,
+            "whole_cycle_raw_maximum": 175.62427,
+            "whole_cycle_raw_minimum": 39.397165
+          },
+          "between_cycles": {
+            "next_start_ms": 23199,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 3.963943,
+            "shoulder_angle_robust_range_degrees": 2.747547,
+            "elbow_along_torso_range": 0.071311,
+            "elbow_along_torso_robust_range": 0.0514,
+            "elbow_perpendicular_to_torso_range": 0.05971,
+            "elbow_perpendicular_to_torso_robust_range": 0.034678,
+            "maximum_pairwise_local_elbow_separation": 0.075379,
+            "torso_axis_tilt_range_degrees": 3.96524,
+            "torso_axis_tilt_robust_range_degrees": 2.328491,
+            "torso_length_pixels": {
+              "minimum": 158.269421,
+              "median": 164.20023,
+              "maximum": 169.280583
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 22.282107
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.94283,
+              "p10": 0.948027,
+              "median": 0.994057
+            },
+            "presence": {
+              "minimum": 0.995687,
+              "p10": 0.997953,
+              "median": 0.99966
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999962,
+                "presence": 0.999777
+              },
+              "14": {
+                "visibility": 0.983087,
+                "presence": 0.996685
+              },
+              "16": {
+                "visibility": 0.94283,
+                "presence": 0.995687
+              },
+              "24": {
+                "visibility": 0.99963,
+                "presence": 0.999452
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            4
+          ],
+          "legacy_completion_ms": [
+            23099
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -100
+          ]
+        },
+        {
+          "index": 5,
+          "start_ms": 23199,
+          "flexion_peak_ms": 25599,
+          "end_ms": 27999,
+          "confirmed_at_ms": 28099,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 49,
+          "duration_ms": 4800,
+          "elbow_degrees": {
+            "start_filtered": 174.514763,
+            "minimum_filtered": 41.751572,
+            "end_filtered": 175.090653,
+            "raw_at_observed_end": 175.416594,
+            "return_phase_raw_maximum": 175.416594,
+            "whole_cycle_raw_maximum": 175.62427,
+            "whole_cycle_raw_minimum": 41.324389
+          },
+          "between_cycles": {
+            "next_start_ms": 27999,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 3.920149,
+            "shoulder_angle_robust_range_degrees": 2.336115,
+            "elbow_along_torso_range": 0.064179,
+            "elbow_along_torso_robust_range": 0.04562,
+            "elbow_perpendicular_to_torso_range": 0.080262,
+            "elbow_perpendicular_to_torso_robust_range": 0.035277,
+            "maximum_pairwise_local_elbow_separation": 0.083006,
+            "torso_axis_tilt_range_degrees": 3.228407,
+            "torso_axis_tilt_robust_range_degrees": 2.117921,
+            "torso_length_pixels": {
+              "minimum": 160.647215,
+              "median": 164.897268,
+              "maximum": 169.776535
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 22.89316
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.936713,
+              "p10": 0.949895,
+              "median": 0.994445
+            },
+            "presence": {
+              "minimum": 0.995054,
+              "p10": 0.998173,
+              "median": 0.999629
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999957,
+                "presence": 0.999452
+              },
+              "14": {
+                "visibility": 0.983207,
+                "presence": 0.995054
+              },
+              "16": {
+                "visibility": 0.936713,
+                "presence": 0.997022
+              },
+              "24": {
+                "visibility": 0.999574,
+                "presence": 0.998878
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            5
+          ],
+          "legacy_completion_ms": [
+            27499
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -500
+          ]
+        },
+        {
+          "index": 6,
+          "start_ms": 27999,
+          "flexion_peak_ms": 30099,
+          "end_ms": 32399,
+          "confirmed_at_ms": 32599,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 45,
+          "duration_ms": 4400,
+          "elbow_degrees": {
+            "start_filtered": 175.090653,
+            "minimum_filtered": 42.678965,
+            "end_filtered": 173.965494,
+            "raw_at_observed_end": 174.178217,
+            "return_phase_raw_maximum": 176.369833,
+            "whole_cycle_raw_maximum": 176.369833,
+            "whole_cycle_raw_minimum": 42.13099
+          },
+          "between_cycles": {
+            "next_start_ms": 32399,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 3.86223,
+            "shoulder_angle_robust_range_degrees": 2.043167,
+            "elbow_along_torso_range": 0.090941,
+            "elbow_along_torso_robust_range": 0.065163,
+            "elbow_perpendicular_to_torso_range": 0.074791,
+            "elbow_perpendicular_to_torso_robust_range": 0.037532,
+            "maximum_pairwise_local_elbow_separation": 0.093074,
+            "torso_axis_tilt_range_degrees": 3.486109,
+            "torso_axis_tilt_robust_range_degrees": 2.361561,
+            "torso_length_pixels": {
+              "minimum": 160.938479,
+              "median": 165.801942,
+              "maximum": 171.480228
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 16.974024
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.93949,
+              "p10": 0.945322,
+              "median": 0.993763
+            },
+            "presence": {
+              "minimum": 0.996,
+              "p10": 0.998071,
+              "median": 0.999482
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.99996,
+                "presence": 0.99978
+              },
+              "14": {
+                "visibility": 0.983922,
+                "presence": 0.996801
+              },
+              "16": {
+                "visibility": 0.93949,
+                "presence": 0.996
+              },
+              "24": {
+                "visibility": 0.999611,
+                "presence": 0.999279
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            6
+          ],
+          "legacy_completion_ms": [
+            32099
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -300
+          ]
+        },
+        {
+          "index": 7,
+          "start_ms": 32399,
+          "flexion_peak_ms": 34999,
+          "end_ms": 37599,
+          "confirmed_at_ms": 37599,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 53,
+          "duration_ms": 5200,
+          "elbow_degrees": {
+            "start_filtered": 173.965494,
+            "minimum_filtered": 42.93087,
+            "end_filtered": 170.406861,
+            "raw_at_observed_end": 170.519041,
+            "return_phase_raw_maximum": 170.768591,
+            "whole_cycle_raw_maximum": 174.178217,
+            "whole_cycle_raw_minimum": 42.67502
+          },
+          "between_cycles": {
+            "next_start_ms": 38599,
+            "unassigned_interval_ms": 1000,
+            "post_end_maximum_raw_elbow_degrees": 174.022459,
+            "post_end_maximum_at_ms": 38399,
+            "post_end_change_from_raw_endpoint_degrees": 3.503418
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 3.365211,
+            "shoulder_angle_robust_range_degrees": 2.794685,
+            "elbow_along_torso_range": 0.092578,
+            "elbow_along_torso_robust_range": 0.05898,
+            "elbow_perpendicular_to_torso_range": 0.075794,
+            "elbow_perpendicular_to_torso_robust_range": 0.043313,
+            "maximum_pairwise_local_elbow_separation": 0.101728,
+            "torso_axis_tilt_range_degrees": 3.348432,
+            "torso_axis_tilt_robust_range_degrees": 1.954523,
+            "torso_length_pixels": {
+              "minimum": 160.637501,
+              "median": 165.570239,
+              "maximum": 173.012392
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 19.968801
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.935115,
+              "p10": 0.941388,
+              "median": 0.993131
+            },
+            "presence": {
+              "minimum": 0.995812,
+              "p10": 0.998043,
+              "median": 0.999568
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999949,
+                "presence": 0.99961
+              },
+              "14": {
+                "visibility": 0.979335,
+                "presence": 0.995812
+              },
+              "16": {
+                "visibility": 0.935115,
+                "presence": 0.996985
+              },
+              "24": {
+                "visibility": 0.999624,
+                "presence": 0.999294
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            7
+          ],
+          "legacy_completion_ms": [
+            37399
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -200
+          ]
+        },
+        {
+          "index": 8,
+          "start_ms": 38599,
+          "flexion_peak_ms": 40599,
+          "end_ms": 42699,
+          "confirmed_at_ms": 42899,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 42,
+          "duration_ms": 4100,
+          "elbow_degrees": {
+            "start_filtered": 173.550589,
+            "minimum_filtered": 42.447707,
+            "end_filtered": 169.628737,
+            "raw_at_observed_end": 169.663254,
+            "return_phase_raw_maximum": 170.647473,
+            "whole_cycle_raw_maximum": 173.745904,
+            "whole_cycle_raw_minimum": 42.086244
+          },
+          "between_cycles": {
+            "next_start_ms": null,
+            "unassigned_interval_ms": null,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 3.797001,
+            "shoulder_angle_robust_range_degrees": 2.590763,
+            "elbow_along_torso_range": 0.080009,
+            "elbow_along_torso_robust_range": 0.046102,
+            "elbow_perpendicular_to_torso_range": 0.076874,
+            "elbow_perpendicular_to_torso_robust_range": 0.058481,
+            "maximum_pairwise_local_elbow_separation": 0.094818,
+            "torso_axis_tilt_range_degrees": 5.682014,
+            "torso_axis_tilt_robust_range_degrees": 3.359626,
+            "torso_length_pixels": {
+              "minimum": 160.694786,
+              "median": 167.978725,
+              "maximum": 172.325137
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 20.599606
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.931553,
+              "p10": 0.936904,
+              "median": 0.992442
+            },
+            "presence": {
+              "minimum": 0.996835,
+              "p10": 0.998167,
+              "median": 0.999663
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999951,
+                "presence": 0.999826
+              },
+              "14": {
+                "visibility": 0.977633,
+                "presence": 0.996835
+              },
+              "16": {
+                "visibility": 0.931553,
+                "presence": 0.997445
+              },
+              "24": {
+                "visibility": 0.999762,
+                "presence": 0.999737
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            8
+          ],
+          "legacy_completion_ms": [
+            42599
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -100
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "AbdulElbowMovingCurl",
+      "owner_intended_condition": "owner_intended_elbow_moved_from_position",
+      "replay_file": "ml\\data\\development\\video-replays\\AbdulElbowMovingCurl.replay.json",
+      "replay_sha256": "45c2e82c61ce7059e45f5d30d1517d6aa721dd86611bf300c165bbb8272283f2",
+      "raw_observations_file": "ml\\data\\development\\videos\\AbdulElbowMovingCurl.landmarks.json",
+      "raw_observations_sha256": "6c04bde63fe022cc126c7bdd6c5abf869844172046801fb2a4f0d49333c95ca0",
+      "raw_sha_matches_replay_reference": true,
+      "summary": {
+        "counter_completed_count": 8,
+        "observer_completed_count": 8,
+        "observer_cycles_without_separate_legacy_completion": [],
+        "counter_completion_pairing": [
+          {
+            "counter_total": 1,
+            "completion_ms": 8300,
+            "most_recent_observed_peak_cycle": 1,
+            "lag_from_observer_end_ms": -300,
+            "lag_from_observer_confirmation_ms": -400,
+            "counter_active_start_ms": 2800,
+            "active_episode_overlaps_observer_cycles": [
+              1
+            ]
+          },
+          {
+            "counter_total": 2,
+            "completion_ms": 13100,
+            "most_recent_observed_peak_cycle": 2,
+            "lag_from_observer_end_ms": -300,
+            "lag_from_observer_confirmation_ms": -400,
+            "counter_active_start_ms": 9700,
+            "active_episode_overlaps_observer_cycles": [
+              2
+            ]
+          },
+          {
+            "counter_total": 3,
+            "completion_ms": 17500,
+            "most_recent_observed_peak_cycle": 3,
+            "lag_from_observer_end_ms": -299,
+            "lag_from_observer_confirmation_ms": -399,
+            "counter_active_start_ms": 14100,
+            "active_episode_overlaps_observer_cycles": [
+              3
+            ]
+          },
+          {
+            "counter_total": 4,
+            "completion_ms": 22899,
+            "most_recent_observed_peak_cycle": 4,
+            "lag_from_observer_end_ms": -200,
+            "lag_from_observer_confirmation_ms": -800,
+            "counter_active_start_ms": 18899,
+            "active_episode_overlaps_observer_cycles": [
+              4
+            ]
+          },
+          {
+            "counter_total": 5,
+            "completion_ms": 27699,
+            "most_recent_observed_peak_cycle": 5,
+            "lag_from_observer_end_ms": -100,
+            "lag_from_observer_confirmation_ms": -400,
+            "counter_active_start_ms": 24399,
+            "active_episode_overlaps_observer_cycles": [
+              5
+            ]
+          },
+          {
+            "counter_total": 6,
+            "completion_ms": 31899,
+            "most_recent_observed_peak_cycle": 6,
+            "lag_from_observer_end_ms": 200,
+            "lag_from_observer_confirmation_ms": -200,
+            "counter_active_start_ms": 28699,
+            "active_episode_overlaps_observer_cycles": [
+              6
+            ]
+          },
+          {
+            "counter_total": 7,
+            "completion_ms": 35999,
+            "most_recent_observed_peak_cycle": 7,
+            "lag_from_observer_end_ms": -100,
+            "lag_from_observer_confirmation_ms": -300,
+            "counter_active_start_ms": 32799,
+            "active_episode_overlaps_observer_cycles": [
+              7
+            ]
+          },
+          {
+            "counter_total": 8,
+            "completion_ms": 40199,
+            "most_recent_observed_peak_cycle": 8,
+            "lag_from_observer_end_ms": 100,
+            "lag_from_observer_confirmation_ms": -100,
+            "counter_active_start_ms": 36999,
+            "active_episode_overlaps_observer_cycles": [
+              8
+            ]
+          }
+        ],
+        "end_extension_filtered_degrees": {
+          "n": 8,
+          "minimum": 166.95526,
+          "median": 173.109212,
+          "maximum": 174.674054
+        },
+        "end_extension_raw_degrees": {
+          "n": 8,
+          "minimum": 168.179424,
+          "median": 173.54182,
+          "maximum": 175.671147
+        },
+        "return_phase_raw_maximum_degrees": {
+          "n": 8,
+          "minimum": 169.295299,
+          "median": 174.131234,
+          "maximum": 176.367439
+        },
+        "minimum_filtered_degrees": {
+          "n": 8,
+          "minimum": 31.668531,
+          "median": 35.70562,
+          "maximum": 42.147726
+        },
+        "shoulder_angle_range_degrees": {
+          "n": 8,
+          "minimum": 42.937107,
+          "median": 48.264828,
+          "maximum": 64.759516
+        },
+        "shoulder_angle_robust_range_degrees": {
+          "n": 8,
+          "minimum": 40.519722,
+          "median": 43.545091,
+          "maximum": 58.611828
+        },
+        "elbow_local_perpendicular_range": {
+          "n": 8,
+          "minimum": 0.381911,
+          "median": 0.422243,
+          "maximum": 0.528129
+        },
+        "elbow_local_perpendicular_robust_range": {
+          "n": 8,
+          "minimum": 0.359261,
+          "median": 0.397613,
+          "maximum": 0.469543
+        },
+        "elbow_local_maximum_pairwise_separation": {
+          "n": 8,
+          "minimum": 0.439014,
+          "median": 0.493058,
+          "maximum": 0.624996
+        },
+        "torso_tilt_range_degrees": {
+          "n": 8,
+          "minimum": 2.918889,
+          "median": 4.516132,
+          "maximum": 8.045275
+        },
+        "minimum_selected_joint_visibility": 0.851291,
+        "minimum_selected_joint_presence": 0.992864,
+        "all_cycle_tracking_fraction_one": true,
+        "all_cycle_gap_counts_zero": true
+      },
+      "cycles": [
+        {
+          "index": 1,
+          "start_ms": 1200,
+          "flexion_peak_ms": 4000,
+          "end_ms": 8600,
+          "confirmed_at_ms": 8700,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 75,
+          "duration_ms": 7400,
+          "elbow_degrees": {
+            "start_filtered": 162.86382,
+            "minimum_filtered": 35.548954,
+            "end_filtered": 169.790452,
+            "raw_at_observed_end": 170.579421,
+            "return_phase_raw_maximum": 170.579421,
+            "whole_cycle_raw_maximum": 170.579421,
+            "whole_cycle_raw_minimum": 35.285775
+          },
+          "between_cycles": {
+            "next_start_ms": 8600,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 52.740026,
+            "shoulder_angle_robust_range_degrees": 45.106441,
+            "elbow_along_torso_range": 0.341552,
+            "elbow_along_torso_robust_range": 0.309886,
+            "elbow_perpendicular_to_torso_range": 0.528129,
+            "elbow_perpendicular_to_torso_robust_range": 0.469543,
+            "maximum_pairwise_local_elbow_separation": 0.595653,
+            "torso_axis_tilt_range_degrees": 8.045275,
+            "torso_axis_tilt_robust_range_degrees": 6.639792,
+            "torso_length_pixels": {
+              "minimum": 152.494782,
+              "median": 158.712818,
+              "maximum": 167.51045
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 24.057274
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.857709,
+              "p10": 0.888822,
+              "median": 0.993261
+            },
+            "presence": {
+              "minimum": 0.996287,
+              "p10": 0.998146,
+              "median": 0.999761
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999852,
+                "presence": 0.999676
+              },
+              "14": {
+                "visibility": 0.966568,
+                "presence": 0.996287
+              },
+              "16": {
+                "visibility": 0.857709,
+                "presence": 0.99701
+              },
+              "24": {
+                "visibility": 0.99986,
+                "presence": 0.999892
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            1
+          ],
+          "legacy_completion_ms": [
+            8300
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -300
+          ]
+        },
+        {
+          "index": 2,
+          "start_ms": 8600,
+          "flexion_peak_ms": 10700,
+          "end_ms": 13400,
+          "confirmed_at_ms": 13500,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 49,
+          "duration_ms": 4800,
+          "elbow_degrees": {
+            "start_filtered": 169.790452,
+            "minimum_filtered": 35.723785,
+            "end_filtered": 173.842149,
+            "raw_at_observed_end": 174.514672,
+            "return_phase_raw_maximum": 174.514672,
+            "whole_cycle_raw_maximum": 174.514672,
+            "whole_cycle_raw_minimum": 34.115144
+          },
+          "between_cycles": {
+            "next_start_ms": 13400,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 64.759516,
+            "shoulder_angle_robust_range_degrees": 58.611828,
+            "elbow_along_torso_range": 0.404699,
+            "elbow_along_torso_robust_range": 0.359064,
+            "elbow_perpendicular_to_torso_range": 0.517861,
+            "elbow_perpendicular_to_torso_robust_range": 0.433722,
+            "maximum_pairwise_local_elbow_separation": 0.624996,
+            "torso_axis_tilt_range_degrees": 5.69117,
+            "torso_axis_tilt_robust_range_degrees": 5.256172,
+            "torso_length_pixels": {
+              "minimum": 154.220174,
+              "median": 160.634298,
+              "maximum": 165.02632
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 16.005342
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.871706,
+              "p10": 0.921032,
+              "median": 0.993857
+            },
+            "presence": {
+              "minimum": 0.993439,
+              "p10": 0.997881,
+              "median": 0.999712
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999866,
+                "presence": 0.999177
+              },
+              "14": {
+                "visibility": 0.970454,
+                "presence": 0.994134
+              },
+              "16": {
+                "visibility": 0.871706,
+                "presence": 0.993439
+              },
+              "24": {
+                "visibility": 0.999844,
+                "presence": 0.999661
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            2
+          ],
+          "legacy_completion_ms": [
+            13100
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -300
+          ]
+        },
+        {
+          "index": 3,
+          "start_ms": 13400,
+          "flexion_peak_ms": 15600,
+          "end_ms": 17799,
+          "confirmed_at_ms": 17899,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 45,
+          "duration_ms": 4399,
+          "elbow_degrees": {
+            "start_filtered": 173.842149,
+            "minimum_filtered": 36.672579,
+            "end_filtered": 174.228639,
+            "raw_at_observed_end": 174.476643,
+            "return_phase_raw_maximum": 174.536684,
+            "whole_cycle_raw_maximum": 174.536684,
+            "whole_cycle_raw_minimum": 35.806886
+          },
+          "between_cycles": {
+            "next_start_ms": 17799,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 48.474244,
+            "shoulder_angle_robust_range_degrees": 43.973393,
+            "elbow_along_torso_range": 0.301373,
+            "elbow_along_torso_robust_range": 0.277439,
+            "elbow_perpendicular_to_torso_range": 0.417325,
+            "elbow_perpendicular_to_torso_robust_range": 0.359261,
+            "maximum_pairwise_local_elbow_separation": 0.49858,
+            "torso_axis_tilt_range_degrees": 4.836258,
+            "torso_axis_tilt_robust_range_degrees": 3.340725,
+            "torso_length_pixels": {
+              "minimum": 154.986152,
+              "median": 162.683756,
+              "maximum": 166.82847
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 27.615082
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.885597,
+              "p10": 0.918253,
+              "median": 0.993086
+            },
+            "presence": {
+              "minimum": 0.992864,
+              "p10": 0.998481,
+              "median": 0.999744
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.99993,
+                "presence": 0.999555
+              },
+              "14": {
+                "visibility": 0.97114,
+                "presence": 0.996538
+              },
+              "16": {
+                "visibility": 0.885597,
+                "presence": 0.992864
+              },
+              "24": {
+                "visibility": 0.999819,
+                "presence": 0.999717
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            3
+          ],
+          "legacy_completion_ms": [
+            17500
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -299
+          ]
+        },
+        {
+          "index": 4,
+          "start_ms": 17799,
+          "flexion_peak_ms": 20799,
+          "end_ms": 23099,
+          "confirmed_at_ms": 23699,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 54,
+          "duration_ms": 5300,
+          "elbow_degrees": {
+            "start_filtered": 174.228639,
+            "minimum_filtered": 39.579112,
+            "end_filtered": 173.798151,
+            "raw_at_observed_end": 173.878652,
+            "return_phase_raw_maximum": 176.367439,
+            "whole_cycle_raw_maximum": 176.367439,
+            "whole_cycle_raw_minimum": 39.160803
+          },
+          "between_cycles": {
+            "next_start_ms": 23099,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 42.937107,
+            "shoulder_angle_robust_range_degrees": 41.555926,
+            "elbow_along_torso_range": 0.257871,
+            "elbow_along_torso_robust_range": 0.230091,
+            "elbow_perpendicular_to_torso_range": 0.381911,
+            "elbow_perpendicular_to_torso_robust_range": 0.360779,
+            "maximum_pairwise_local_elbow_separation": 0.439014,
+            "torso_axis_tilt_range_degrees": 3.849423,
+            "torso_axis_tilt_robust_range_degrees": 2.597292,
+            "torso_length_pixels": {
+              "minimum": 154.612393,
+              "median": 162.717643,
+              "maximum": 166.216336
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 13.338236
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.892989,
+              "p10": 0.918209,
+              "median": 0.992157
+            },
+            "presence": {
+              "minimum": 0.9947,
+              "p10": 0.997928,
+              "median": 0.999798
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999915,
+                "presence": 0.999675
+              },
+              "14": {
+                "visibility": 0.970726,
+                "presence": 0.996331
+              },
+              "16": {
+                "visibility": 0.892989,
+                "presence": 0.9947
+              },
+              "24": {
+                "visibility": 0.999813,
+                "presence": 0.999842
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            4
+          ],
+          "legacy_completion_ms": [
+            22899
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -200
+          ]
+        },
+        {
+          "index": 5,
+          "start_ms": 23099,
+          "flexion_peak_ms": 26099,
+          "end_ms": 27799,
+          "confirmed_at_ms": 28099,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 48,
+          "duration_ms": 4700,
+          "elbow_degrees": {
+            "start_filtered": 173.798151,
+            "minimum_filtered": 35.687455,
+            "end_filtered": 174.674054,
+            "raw_at_observed_end": 175.671147,
+            "return_phase_raw_maximum": 175.801453,
+            "whole_cycle_raw_maximum": 175.801453,
+            "whole_cycle_raw_minimum": 35.413428
+          },
+          "between_cycles": {
+            "next_start_ms": 27799,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 44.07082,
+            "shoulder_angle_robust_range_degrees": 42.845263,
+            "elbow_along_torso_range": 0.218781,
+            "elbow_along_torso_robust_range": 0.201428,
+            "elbow_perpendicular_to_torso_range": 0.418739,
+            "elbow_perpendicular_to_torso_robust_range": 0.406607,
+            "maximum_pairwise_local_elbow_separation": 0.467253,
+            "torso_axis_tilt_range_degrees": 4.91447,
+            "torso_axis_tilt_robust_range_degrees": 3.655058,
+            "torso_length_pixels": {
+              "minimum": 160.672021,
+              "median": 164.488104,
+              "maximum": 168.420377
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 24.863548
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.899976,
+              "p10": 0.924655,
+              "median": 0.990749
+            },
+            "presence": {
+              "minimum": 0.996303,
+              "p10": 0.998581,
+              "median": 0.999773
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999902,
+                "presence": 0.999739
+              },
+              "14": {
+                "visibility": 0.967855,
+                "presence": 0.996303
+              },
+              "16": {
+                "visibility": 0.899976,
+                "presence": 0.997163
+              },
+              "24": {
+                "visibility": 0.999888,
+                "presence": 0.999916
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            5
+          ],
+          "legacy_completion_ms": [
+            27699
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -100
+          ]
+        },
+        {
+          "index": 6,
+          "start_ms": 27799,
+          "flexion_peak_ms": 30199,
+          "end_ms": 31699,
+          "confirmed_at_ms": 32099,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 40,
+          "duration_ms": 3900,
+          "elbow_degrees": {
+            "start_filtered": 174.674054,
+            "minimum_filtered": 32.954299,
+            "end_filtered": 169.312961,
+            "raw_at_observed_end": 172.390164,
+            "return_phase_raw_maximum": 172.390164,
+            "whole_cycle_raw_maximum": 175.671147,
+            "whole_cycle_raw_minimum": 32.284505
+          },
+          "between_cycles": {
+            "next_start_ms": 32199,
+            "unassigned_interval_ms": 500,
+            "post_end_maximum_raw_elbow_degrees": 170.395994,
+            "post_end_maximum_at_ms": 32199,
+            "post_end_change_from_raw_endpoint_degrees": -1.99417
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 44.815574,
+            "shoulder_angle_robust_range_degrees": 40.519722,
+            "elbow_along_torso_range": 0.250563,
+            "elbow_along_torso_robust_range": 0.209288,
+            "elbow_perpendicular_to_torso_range": 0.396058,
+            "elbow_perpendicular_to_torso_robust_range": 0.36342,
+            "maximum_pairwise_local_elbow_separation": 0.459079,
+            "torso_axis_tilt_range_degrees": 3.509838,
+            "torso_axis_tilt_robust_range_degrees": 2.373687,
+            "torso_length_pixels": {
+              "minimum": 159.607197,
+              "median": 164.546966,
+              "maximum": 168.831486
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 15.714579
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.901103,
+              "p10": 0.92159,
+              "median": 0.992336
+            },
+            "presence": {
+              "minimum": 0.996782,
+              "p10": 0.998808,
+              "median": 0.999838
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999922,
+                "presence": 0.999708
+              },
+              "14": {
+                "visibility": 0.973837,
+                "presence": 0.996999
+              },
+              "16": {
+                "visibility": 0.901103,
+                "presence": 0.996782
+              },
+              "24": {
+                "visibility": 0.999881,
+                "presence": 0.999884
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            6
+          ],
+          "legacy_completion_ms": [
+            31899
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            200
+          ]
+        },
+        {
+          "index": 7,
+          "start_ms": 32199,
+          "flexion_peak_ms": 34299,
+          "end_ms": 36099,
+          "confirmed_at_ms": 36299,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 40,
+          "duration_ms": 3900,
+          "elbow_degrees": {
+            "start_filtered": 169.469527,
+            "minimum_filtered": 31.668531,
+            "end_filtered": 172.420273,
+            "raw_at_observed_end": 173.204987,
+            "return_phase_raw_maximum": 173.747796,
+            "whole_cycle_raw_maximum": 173.747796,
+            "whole_cycle_raw_minimum": 30.529572
+          },
+          "between_cycles": {
+            "next_start_ms": 36099,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 62.569149,
+            "shoulder_angle_robust_range_degrees": 55.695873,
+            "elbow_along_torso_range": 0.362734,
+            "elbow_along_torso_robust_range": 0.32842,
+            "elbow_perpendicular_to_torso_range": 0.518126,
+            "elbow_perpendicular_to_torso_robust_range": 0.457927,
+            "maximum_pairwise_local_elbow_separation": 0.620715,
+            "torso_axis_tilt_range_degrees": 4.196006,
+            "torso_axis_tilt_robust_range_degrees": 2.555876,
+            "torso_length_pixels": {
+              "minimum": 163.636103,
+              "median": 167.609986,
+              "maximum": 172.910654
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 16.993326
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.851291,
+              "p10": 0.907681,
+              "median": 0.992614
+            },
+            "presence": {
+              "minimum": 0.995718,
+              "p10": 0.998313,
+              "median": 0.999826
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999777,
+                "presence": 0.999134
+              },
+              "14": {
+                "visibility": 0.959424,
+                "presence": 0.995718
+              },
+              "16": {
+                "visibility": 0.851291,
+                "presence": 0.997145
+              },
+              "24": {
+                "visibility": 0.99989,
+                "presence": 0.999876
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            7
+          ],
+          "legacy_completion_ms": [
+            35999
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -100
+          ]
+        },
+        {
+          "index": 8,
+          "start_ms": 36099,
+          "flexion_peak_ms": 38599,
+          "end_ms": 40099,
+          "confirmed_at_ms": 40299,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 41,
+          "duration_ms": 4000,
+          "elbow_degrees": {
+            "start_filtered": 172.420273,
+            "minimum_filtered": 42.147726,
+            "end_filtered": 166.95526,
+            "raw_at_observed_end": 168.179424,
+            "return_phase_raw_maximum": 169.295299,
+            "whole_cycle_raw_maximum": 173.204987,
+            "whole_cycle_raw_minimum": 40.73142
+          },
+          "between_cycles": {
+            "next_start_ms": null,
+            "unassigned_interval_ms": null,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 48.055411,
+            "shoulder_angle_robust_range_degrees": 43.116789,
+            "elbow_along_torso_range": 0.26146,
+            "elbow_along_torso_robust_range": 0.215496,
+            "elbow_perpendicular_to_torso_range": 0.425747,
+            "elbow_perpendicular_to_torso_robust_range": 0.388619,
+            "maximum_pairwise_local_elbow_separation": 0.487537,
+            "torso_axis_tilt_range_degrees": 2.918889,
+            "torso_axis_tilt_robust_range_degrees": 2.117709,
+            "torso_length_pixels": {
+              "minimum": 158.72171,
+              "median": 166.578136,
+              "maximum": 169.900318
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 16.194374
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.919011,
+              "p10": 0.926656,
+              "median": 0.993505
+            },
+            "presence": {
+              "minimum": 0.996863,
+              "p10": 0.998669,
+              "median": 0.99985
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.99994,
+                "presence": 0.99979
+              },
+              "14": {
+                "visibility": 0.97932,
+                "presence": 0.996863
+              },
+              "16": {
+                "visibility": 0.919011,
+                "presence": 0.997461
+              },
+              "24": {
+                "visibility": 0.999876,
+                "presence": 0.999879
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            8
+          ],
+          "legacy_completion_ms": [
+            40199
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "AbdulIncompleteRangeCurl",
+      "owner_intended_condition": "owner_intended_not_fully_straightening_arm",
+      "replay_file": "ml\\data\\development\\video-replays\\AbdulIncompleteRangeCurl.replay.json",
+      "replay_sha256": "bb1f58620b8ef0f96bedc3526d4010c3145d86785470fa5f18deebef82521bb0",
+      "raw_observations_file": "ml\\data\\development\\videos\\AbdulIncompleteRangeCurl.landmarks.json",
+      "raw_observations_sha256": "18a7748f59f6f3a38277949ac8a03e6005a4059b088a45ff9cf3c21f0893246a",
+      "raw_sha_matches_replay_reference": true,
+      "summary": {
+        "counter_completed_count": 6,
+        "observer_completed_count": 8,
+        "observer_cycles_without_separate_legacy_completion": [
+          1,
+          2
+        ],
+        "counter_completion_pairing": [
+          {
+            "counter_total": 1,
+            "completion_ms": 17899,
+            "most_recent_observed_peak_cycle": 3,
+            "lag_from_observer_end_ms": 299,
+            "lag_from_observer_confirmation_ms": 0,
+            "counter_active_start_ms": 3800,
+            "active_episode_overlaps_observer_cycles": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "counter_total": 2,
+            "completion_ms": 22699,
+            "most_recent_observed_peak_cycle": 4,
+            "lag_from_observer_end_ms": 800,
+            "lag_from_observer_confirmation_ms": 800,
+            "counter_active_start_ms": 18399,
+            "active_episode_overlaps_observer_cycles": [
+              4
+            ]
+          },
+          {
+            "counter_total": 3,
+            "completion_ms": 27099,
+            "most_recent_observed_peak_cycle": 5,
+            "lag_from_observer_end_ms": -100,
+            "lag_from_observer_confirmation_ms": -300,
+            "counter_active_start_ms": 23699,
+            "active_episode_overlaps_observer_cycles": [
+              5
+            ]
+          },
+          {
+            "counter_total": 4,
+            "completion_ms": 31199,
+            "most_recent_observed_peak_cycle": 6,
+            "lag_from_observer_end_ms": -500,
+            "lag_from_observer_confirmation_ms": -600,
+            "counter_active_start_ms": 27999,
+            "active_episode_overlaps_observer_cycles": [
+              6
+            ]
+          },
+          {
+            "counter_total": 5,
+            "completion_ms": 35599,
+            "most_recent_observed_peak_cycle": 7,
+            "lag_from_observer_end_ms": -500,
+            "lag_from_observer_confirmation_ms": -1100,
+            "counter_active_start_ms": 32499,
+            "active_episode_overlaps_observer_cycles": [
+              7
+            ]
+          },
+          {
+            "counter_total": 6,
+            "completion_ms": 40599,
+            "most_recent_observed_peak_cycle": 8,
+            "lag_from_observer_end_ms": -500,
+            "lag_from_observer_confirmation_ms": -700,
+            "counter_active_start_ms": 36999,
+            "active_episode_overlaps_observer_cycles": [
+              8
+            ]
+          }
+        ],
+        "end_extension_filtered_degrees": {
+          "n": 8,
+          "minimum": 115.640514,
+          "median": 130.465916,
+          "maximum": 140.72998
+        },
+        "end_extension_raw_degrees": {
+          "n": 8,
+          "minimum": 116.395618,
+          "median": 131.780533,
+          "maximum": 141.438454
+        },
+        "return_phase_raw_maximum_degrees": {
+          "n": 8,
+          "minimum": 116.395618,
+          "median": 131.780533,
+          "maximum": 141.438454
+        },
+        "minimum_filtered_degrees": {
+          "n": 8,
+          "minimum": 41.869273,
+          "median": 42.452821,
+          "maximum": 45.436308
+        },
+        "shoulder_angle_range_degrees": {
+          "n": 8,
+          "minimum": 3.297202,
+          "median": 4.438035,
+          "maximum": 8.784176
+        },
+        "shoulder_angle_robust_range_degrees": {
+          "n": 8,
+          "minimum": 2.580732,
+          "median": 3.113735,
+          "maximum": 6.97585
+        },
+        "elbow_local_perpendicular_range": {
+          "n": 8,
+          "minimum": 0.051806,
+          "median": 0.085768,
+          "maximum": 0.09779
+        },
+        "elbow_local_perpendicular_robust_range": {
+          "n": 8,
+          "minimum": 0.036066,
+          "median": 0.053574,
+          "maximum": 0.076583
+        },
+        "elbow_local_maximum_pairwise_separation": {
+          "n": 8,
+          "minimum": 0.059126,
+          "median": 0.092704,
+          "maximum": 0.105453
+        },
+        "torso_tilt_range_degrees": {
+          "n": 8,
+          "minimum": 2.34562,
+          "median": 3.136368,
+          "maximum": 5.199912
+        },
+        "minimum_selected_joint_visibility": 0.923233,
+        "minimum_selected_joint_presence": 0.997364,
+        "all_cycle_tracking_fraction_one": true,
+        "all_cycle_gap_counts_zero": true
+      },
+      "cycles": [
+        {
+          "index": 1,
+          "start_ms": 1000,
+          "flexion_peak_ms": 5400,
+          "end_ms": 7700,
+          "confirmed_at_ms": 8100,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 68,
+          "duration_ms": 6700,
+          "elbow_degrees": {
+            "start_filtered": 161.95375,
+            "minimum_filtered": 42.185752,
+            "end_filtered": 130.252737,
+            "raw_at_observed_end": 132.00823,
+            "return_phase_raw_maximum": 132.00823,
+            "whole_cycle_raw_maximum": 162.536207,
+            "whole_cycle_raw_minimum": 41.815182
+          },
+          "between_cycles": {
+            "next_start_ms": 7700,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 8.784176,
+            "shoulder_angle_robust_range_degrees": 6.97585,
+            "elbow_along_torso_range": 0.055935,
+            "elbow_along_torso_robust_range": 0.037218,
+            "elbow_perpendicular_to_torso_range": 0.090593,
+            "elbow_perpendicular_to_torso_robust_range": 0.073444,
+            "maximum_pairwise_local_elbow_separation": 0.090605,
+            "torso_axis_tilt_range_degrees": 5.199912,
+            "torso_axis_tilt_robust_range_degrees": 3.819249,
+            "torso_length_pixels": {
+              "minimum": 155.785733,
+              "median": 160.690464,
+              "maximum": 168.677115
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 24.553698
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.926633,
+              "p10": 0.952118,
+              "median": 0.994931
+            },
+            "presence": {
+              "minimum": 0.997703,
+              "p10": 0.998918,
+              "median": 0.999824
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999948,
+                "presence": 0.999912
+              },
+              "14": {
+                "visibility": 0.970787,
+                "presence": 0.997703
+              },
+              "16": {
+                "visibility": 0.926633,
+                "presence": 0.998522
+              },
+              "24": {
+                "visibility": 0.999836,
+                "presence": 0.999821
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [],
+          "legacy_completion_ms": [],
+          "legacy_completion_lag_from_observer_end_ms": [],
+          "boundary_note": "Initial extension supplies whole-cycle maximum; use the achieved return endpoint/return-phase maximum when auditing incomplete extension."
+        },
+        {
+          "index": 2,
+          "start_ms": 7700,
+          "flexion_peak_ms": 10000,
+          "end_ms": 12400,
+          "confirmed_at_ms": 12700,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 48,
+          "duration_ms": 4700,
+          "elbow_degrees": {
+            "start_filtered": 130.252737,
+            "minimum_filtered": 41.869273,
+            "end_filtered": 130.679095,
+            "raw_at_observed_end": 131.552836,
+            "return_phase_raw_maximum": 131.552836,
+            "whole_cycle_raw_maximum": 132.00823,
+            "whole_cycle_raw_minimum": 40.975766
+          },
+          "between_cycles": {
+            "next_start_ms": 13100,
+            "unassigned_interval_ms": 700,
+            "post_end_maximum_raw_elbow_degrees": 134.30276,
+            "post_end_maximum_at_ms": 13100,
+            "post_end_change_from_raw_endpoint_degrees": 2.749924
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 4.24603,
+            "shoulder_angle_robust_range_degrees": 3.005689,
+            "elbow_along_torso_range": 0.056386,
+            "elbow_along_torso_robust_range": 0.047136,
+            "elbow_perpendicular_to_torso_range": 0.080944,
+            "elbow_perpendicular_to_torso_robust_range": 0.056733,
+            "maximum_pairwise_local_elbow_separation": 0.094476,
+            "torso_axis_tilt_range_degrees": 3.701187,
+            "torso_axis_tilt_robust_range_degrees": 2.555048,
+            "torso_length_pixels": {
+              "minimum": 152.919721,
+              "median": 157.749375,
+              "maximum": 162.199966
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 10.858352
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.946245,
+              "p10": 0.951503,
+              "median": 0.995667
+            },
+            "presence": {
+              "minimum": 0.997601,
+              "p10": 0.998765,
+              "median": 0.999776
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999978,
+                "presence": 0.99989
+              },
+              "14": {
+                "visibility": 0.989667,
+                "presence": 0.997601
+              },
+              "16": {
+                "visibility": 0.946245,
+                "presence": 0.998108
+              },
+              "24": {
+                "visibility": 0.999809,
+                "presence": 0.999773
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [],
+          "legacy_completion_ms": [],
+          "legacy_completion_lag_from_observer_end_ms": []
+        },
+        {
+          "index": 3,
+          "start_ms": 13100,
+          "flexion_peak_ms": 15200,
+          "end_ms": 17600,
+          "confirmed_at_ms": 17899,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 46,
+          "duration_ms": 4500,
+          "elbow_degrees": {
+            "start_filtered": 133.923458,
+            "minimum_filtered": 44.107064,
+            "end_filtered": 135.920737,
+            "raw_at_observed_end": 136.274542,
+            "return_phase_raw_maximum": 136.452731,
+            "whole_cycle_raw_maximum": 136.452731,
+            "whole_cycle_raw_minimum": 43.783345
+          },
+          "between_cycles": {
+            "next_start_ms": 17600,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 3.386125,
+            "shoulder_angle_robust_range_degrees": 2.717213,
+            "elbow_along_torso_range": 0.087575,
+            "elbow_along_torso_robust_range": 0.056208,
+            "elbow_perpendicular_to_torso_range": 0.072542,
+            "elbow_perpendicular_to_torso_robust_range": 0.047636,
+            "maximum_pairwise_local_elbow_separation": 0.093854,
+            "torso_axis_tilt_range_degrees": 3.874692,
+            "torso_axis_tilt_robust_range_degrees": 2.426278,
+            "torso_length_pixels": {
+              "minimum": 152.483364,
+              "median": 155.034305,
+              "maximum": 159.428715
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 22.953176
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.943976,
+              "p10": 0.950793,
+              "median": 0.996009
+            },
+            "presence": {
+              "minimum": 0.997696,
+              "p10": 0.998606,
+              "median": 0.999799
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999977,
+                "presence": 0.999906
+              },
+              "14": {
+                "visibility": 0.989304,
+                "presence": 0.997853
+              },
+              "16": {
+                "visibility": 0.943976,
+                "presence": 0.997696
+              },
+              "24": {
+                "visibility": 0.999773,
+                "presence": 0.99971
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            1
+          ],
+          "legacy_completion_ms": [
+            17899
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            299
+          ]
+        },
+        {
+          "index": 4,
+          "start_ms": 17600,
+          "flexion_peak_ms": 19799,
+          "end_ms": 21899,
+          "confirmed_at_ms": 21899,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 44,
+          "duration_ms": 4299,
+          "elbow_degrees": {
+            "start_filtered": 135.920737,
+            "minimum_filtered": 45.436308,
+            "end_filtered": 115.640514,
+            "raw_at_observed_end": 116.395618,
+            "return_phase_raw_maximum": 116.395618,
+            "whole_cycle_raw_maximum": 136.274542,
+            "whole_cycle_raw_minimum": 45.002142
+          },
+          "between_cycles": {
+            "next_start_ms": 22999,
+            "unassigned_interval_ms": 1100,
+            "post_end_maximum_raw_elbow_degrees": 135.815933,
+            "post_end_maximum_at_ms": 22999,
+            "post_end_change_from_raw_endpoint_degrees": 19.420315
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 5.084174,
+            "shoulder_angle_robust_range_degrees": 3.743981,
+            "elbow_along_torso_range": 0.079489,
+            "elbow_along_torso_robust_range": 0.059641,
+            "elbow_perpendicular_to_torso_range": 0.09779,
+            "elbow_perpendicular_to_torso_robust_range": 0.076583,
+            "maximum_pairwise_local_elbow_separation": 0.105453,
+            "torso_axis_tilt_range_degrees": 2.748774,
+            "torso_axis_tilt_robust_range_degrees": 2.101159,
+            "torso_length_pixels": {
+              "minimum": 150.112261,
+              "median": 152.523734,
+              "maximum": 160.075603
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 15.078938
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.93274,
+              "p10": 0.944732,
+              "median": 0.995421
+            },
+            "presence": {
+              "minimum": 0.997495,
+              "p10": 0.998492,
+              "median": 0.999716
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999956,
+                "presence": 0.999707
+              },
+              "14": {
+                "visibility": 0.984762,
+                "presence": 0.997495
+              },
+              "16": {
+                "visibility": 0.93274,
+                "presence": 0.997696
+              },
+              "24": {
+                "visibility": 0.999753,
+                "presence": 0.99971
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            2
+          ],
+          "legacy_completion_ms": [
+            22699
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            800
+          ],
+          "boundary_note": "Observer ended at a low stable plateau. Additional extension continued to the next start: raw elbow angle rose 19.420315 degrees between 21899 and 22999 ms. Treat this return boundary as provisional."
+        },
+        {
+          "index": 5,
+          "start_ms": 22999,
+          "flexion_peak_ms": 25099,
+          "end_ms": 27199,
+          "confirmed_at_ms": 27399,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 43,
+          "duration_ms": 4200,
+          "elbow_degrees": {
+            "start_filtered": 135.669513,
+            "minimum_filtered": 42.195172,
+            "end_filtered": 129.786902,
+            "raw_at_observed_end": 130.025965,
+            "return_phase_raw_maximum": 130.477184,
+            "whole_cycle_raw_maximum": 135.815933,
+            "whole_cycle_raw_minimum": 41.860416
+          },
+          "between_cycles": {
+            "next_start_ms": 27199,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 4.502546,
+            "shoulder_angle_robust_range_degrees": 3.187778,
+            "elbow_along_torso_range": 0.048715,
+            "elbow_along_torso_robust_range": 0.03472,
+            "elbow_perpendicular_to_torso_range": 0.076061,
+            "elbow_perpendicular_to_torso_robust_range": 0.047682,
+            "maximum_pairwise_local_elbow_separation": 0.078186,
+            "torso_axis_tilt_range_degrees": 2.34562,
+            "torso_axis_tilt_robust_range_degrees": 1.845752,
+            "torso_length_pixels": {
+              "minimum": 150.345536,
+              "median": 153.433044,
+              "maximum": 158.251149
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 8.441197
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.923233,
+              "p10": 0.93263,
+              "median": 0.992111
+            },
+            "presence": {
+              "minimum": 0.997364,
+              "p10": 0.998773,
+              "median": 0.999786
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999918,
+                "presence": 0.999666
+              },
+              "14": {
+                "visibility": 0.97459,
+                "presence": 0.997364
+              },
+              "16": {
+                "visibility": 0.923233,
+                "presence": 0.998064
+              },
+              "24": {
+                "visibility": 0.999807,
+                "presence": 0.999783
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            3
+          ],
+          "legacy_completion_ms": [
+            27099
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -100
+          ]
+        },
+        {
+          "index": 6,
+          "start_ms": 27199,
+          "flexion_peak_ms": 29199,
+          "end_ms": 31699,
+          "confirmed_at_ms": 31799,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 46,
+          "duration_ms": 4500,
+          "elbow_degrees": {
+            "start_filtered": 129.786902,
+            "minimum_filtered": 42.340074,
+            "end_filtered": 133.293238,
+            "raw_at_observed_end": 133.371078,
+            "return_phase_raw_maximum": 133.447641,
+            "whole_cycle_raw_maximum": 133.447641,
+            "whole_cycle_raw_minimum": 41.793477
+          },
+          "between_cycles": {
+            "next_start_ms": 31699,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 3.297202,
+            "shoulder_angle_robust_range_degrees": 2.580732,
+            "elbow_along_torso_range": 0.041576,
+            "elbow_along_torso_robust_range": 0.033395,
+            "elbow_perpendicular_to_torso_range": 0.051806,
+            "elbow_perpendicular_to_torso_robust_range": 0.036066,
+            "maximum_pairwise_local_elbow_separation": 0.059126,
+            "torso_axis_tilt_range_degrees": 2.779781,
+            "torso_axis_tilt_robust_range_degrees": 1.544044,
+            "torso_length_pixels": {
+              "minimum": 148.972896,
+              "median": 152.039131,
+              "maximum": 155.634712
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 8.76961
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.926552,
+              "p10": 0.944366,
+              "median": 0.993948
+            },
+            "presence": {
+              "minimum": 0.998162,
+              "p10": 0.998758,
+              "median": 0.999821
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999948,
+                "presence": 0.999826
+              },
+              "14": {
+                "visibility": 0.979962,
+                "presence": 0.998162
+              },
+              "16": {
+                "visibility": 0.926552,
+                "presence": 0.998267
+              },
+              "24": {
+                "visibility": 0.999828,
+                "presence": 0.999798
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            4
+          ],
+          "legacy_completion_ms": [
+            31199
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -500
+          ]
+        },
+        {
+          "index": 7,
+          "start_ms": 31699,
+          "flexion_peak_ms": 33699,
+          "end_ms": 36099,
+          "confirmed_at_ms": 36699,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "SUSTAINED_REVERSAL",
+          "sample_count": 45,
+          "duration_ms": 4400,
+          "elbow_degrees": {
+            "start_filtered": 133.293238,
+            "minimum_filtered": 43.265227,
+            "end_filtered": 140.72998,
+            "raw_at_observed_end": 141.438454,
+            "return_phase_raw_maximum": 141.438454,
+            "whole_cycle_raw_maximum": 141.438454,
+            "whole_cycle_raw_minimum": 42.816002
+          },
+          "between_cycles": {
+            "next_start_ms": 36099,
+            "unassigned_interval_ms": 0,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 4.373525,
+            "shoulder_angle_robust_range_degrees": 3.039693,
+            "elbow_along_torso_range": 0.069996,
+            "elbow_along_torso_robust_range": 0.037168,
+            "elbow_perpendicular_to_torso_range": 0.091395,
+            "elbow_perpendicular_to_torso_robust_range": 0.050415,
+            "maximum_pairwise_local_elbow_separation": 0.091554,
+            "torso_axis_tilt_range_degrees": 3.492955,
+            "torso_axis_tilt_robust_range_degrees": 2.473823,
+            "torso_length_pixels": {
+              "minimum": 147.083089,
+              "median": 153.029388,
+              "maximum": 156.992769
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 13.743463
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.935226,
+              "p10": 0.939815,
+              "median": 0.993576
+            },
+            "presence": {
+              "minimum": 0.998144,
+              "p10": 0.998804,
+              "median": 0.999832
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.999957,
+                "presence": 0.999866
+              },
+              "14": {
+                "visibility": 0.983036,
+                "presence": 0.998144
+              },
+              "16": {
+                "visibility": 0.935226,
+                "presence": 0.998357
+              },
+              "24": {
+                "visibility": 0.999855,
+                "presence": 0.999851
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            5
+          ],
+          "legacy_completion_ms": [
+            35599
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -500
+          ],
+          "boundary_note": "Only SUSTAINED_REVERSAL endpoint in these 24 cycles. It has the highest filtered return angle in the incomplete-extension clip (140.72998 degrees), consistent with comparatively more extension; this is not a categorical form verdict."
+        },
+        {
+          "index": 8,
+          "start_ms": 36099,
+          "flexion_peak_ms": 38199,
+          "end_ms": 41099,
+          "confirmed_at_ms": 41299,
+          "start_evidence": "SUSTAINED_REVERSAL",
+          "end_evidence": "STABLE_ENDPOINT",
+          "sample_count": 51,
+          "duration_ms": 5000,
+          "elbow_degrees": {
+            "start_filtered": 140.72998,
+            "minimum_filtered": 42.565569,
+            "end_filtered": 124.033742,
+            "raw_at_observed_end": 124.250442,
+            "return_phase_raw_maximum": 124.734197,
+            "whole_cycle_raw_maximum": 141.438454,
+            "whole_cycle_raw_minimum": 42.169862
+          },
+          "between_cycles": {
+            "next_start_ms": null,
+            "unassigned_interval_ms": null,
+            "post_end_maximum_raw_elbow_degrees": null,
+            "post_end_maximum_at_ms": null,
+            "post_end_change_from_raw_endpoint_degrees": null
+          },
+          "upper_arm_motion": {
+            "shoulder_angle_range_degrees": 6.011732,
+            "shoulder_angle_robust_range_degrees": 4.480766,
+            "elbow_along_torso_range": 0.05195,
+            "elbow_along_torso_robust_range": 0.035557,
+            "elbow_perpendicular_to_torso_range": 0.096048,
+            "elbow_perpendicular_to_torso_robust_range": 0.066724,
+            "maximum_pairwise_local_elbow_separation": 0.09812,
+            "torso_axis_tilt_range_degrees": 2.773996,
+            "torso_axis_tilt_robust_range_degrees": 1.9145,
+            "torso_length_pixels": {
+              "minimum": 148.122478,
+              "median": 151.738476,
+              "maximum": 155.595089
+            },
+            "shoulder_image_position_max_pairwise_displacement_pixels": 13.495946
+          },
+          "tracking": {
+            "tracking_quality_fraction": 1.0,
+            "usable_measurement_fraction": 1.0,
+            "lost_samples": 0,
+            "gap_count": 0,
+            "insufficiencies": [],
+            "visibility": {
+              "minimum": 0.927415,
+              "p10": 0.937527,
+              "median": 0.993831
+            },
+            "presence": {
+              "minimum": 0.997735,
+              "p10": 0.998632,
+              "median": 0.999799
+            },
+            "per_joint_minimum": {
+              "12": {
+                "visibility": 0.99994,
+                "presence": 0.999795
+              },
+              "14": {
+                "visibility": 0.979854,
+                "presence": 0.997735
+              },
+              "16": {
+                "visibility": 0.927415,
+                "presence": 0.998438
+              },
+              "24": {
+                "visibility": 0.999827,
+                "presence": 0.999849
+              }
+            }
+          },
+          "legacy_candidate_counter_totals": [
+            6
+          ],
+          "legacy_completion_ms": [
+            40599
+          ],
+          "legacy_completion_lag_from_observer_end_ms": [
+            -500
+          ]
+        }
+      ]
+    }
+  ]
+}

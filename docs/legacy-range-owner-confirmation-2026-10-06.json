@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-06",
+  "source": "Direct owner answer in this conversation",
+  "question_scope": "Original Iteration 2 bicep-curl recordings labelled partial_range in the incomplete_extension folder",
+  "owner_answer": "Did not lower/straighten the arm fully",
+  "intended_condition": "incomplete_extension",
+  "legacy_label": "partial_range",
+  "interpretation": "Use incomplete extension as the owner-confirmed intended collection condition. This clarification supersedes the old specification's conflicting flexion wording for intent only.",
+  "not_established": ["physical active arm of individual old sessions", "correct execution of intended error on every rep", "reliability of saved pose estimates", "exact old-to-live feature compatibility"],
+  "raw_labels_and_frozen_manifests_modified": false,
+  "mobile_training_contract_approved": false
+}

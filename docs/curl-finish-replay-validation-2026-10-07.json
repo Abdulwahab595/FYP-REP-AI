@@ -1,0 +1,268 @@
+{
+  "schema_version": "finish-replay-validation-v1",
+  "sessions": [
+    {
+      "session_id": "coach_left_1791305766587_8e7c1aa6-e803-470e-b65e-fd749c0f120d",
+      "count": 5,
+      "source_sha256": "e971283532fadd3b378b2ef2cbb7fc5ea77727e42e0046149a2aceef1d173c51",
+      "unresolved": []
+    },
+    {
+      "session_id": "coach_left_1791306782031_9ad1d4a7-989c-4a1c-9008-685c41087cd4",
+      "count": 0,
+      "source_sha256": "ce6526f5a4cf5e278c032348a98479624e43f4c1d0a20d725dbf9703d54555f6",
+      "unresolved": []
+    },
+    {
+      "session_id": "coach_left_1791306811223_2fad42db-db7d-4fe3-957d-a3a30aa61683",
+      "count": 7,
+      "source_sha256": "2b0c8ef2917cc7caa03a39ea5464475ccc2b5d5850a000a7d7a96928b1b93e0a",
+      "unresolved": []
+    },
+    {
+      "session_id": "coach_left_1791306904675_17ee2b0f-864a-4f62-be97-e8b32e5175ad",
+      "count": 7,
+      "source_sha256": "0a8e2a6454468a73d202febdadd95ae70b814754e7352dde20119546de942943",
+      "unresolved": []
+    },
+    {
+      "session_id": "coach_left_1791306986944_9044e9f3-9246-4f56-9858-866feb16f4b5",
+      "count": 6,
+      "source_sha256": "eb57d60ff7b4ad357df62e1da48552558016839a4677b4ea294a550d4bac5460",
+      "unresolved": []
+    },
+    {
+      "session_id": "coach_left_1791307819944_45e3e9ca-1aac-4b21-91e6-5d948abb01cb",
+      "count": 5,
+      "source_sha256": "89bc2161792efd466f0fe7ddb65e7983bb4bd44b31ab696548df2eb9e1d8e360",
+      "unresolved": []
+    },
+    {
+      "session_id": "coach_right_1791272678891_f1bc992e-8d4e-470a-88f6-6ef8694a41d0",
+      "count": 8,
+      "source_sha256": "395b015bd751f4d965bbca0ec87642c42db9e97727d762abcb464a9c24bd791f",
+      "unresolved": []
+    },
+    {
+      "session_id": "coach_right_1791272769468_7ba58244-f81c-4115-9b23-34cbc7ec9075",
+      "count": 8,
+      "source_sha256": "eea3a91eef8364cedd9e0ac2810b6419d57af363ac32ecab9ebfc203c731fbc9",
+      "unresolved": [
+        8
+      ]
+    },
+    {
+      "session_id": "coach_right_1791288367037_f5ce364a-eb35-4101-9122-4bc620f7e9af",
+      "count": 6,
+      "source_sha256": "c761fbc679f810a3b329899ba9dcbbe5cfe3e4a84a8267144151a783a3cc31d6",
+      "unresolved": []
+    },
+    {
+      "session_id": "coach_right_1791289674207_8824feba-2cb8-4e27-8360-25fdc9baa498",
+      "count": 5,
+      "source_sha256": "7d86d9cb584e5007f0969e2bbfbd608204549432e49fd1deed1e069c201ce6c9",
+      "unresolved": []
+    }
+  ],
+  "total_v06_reps": 57,
+  "total_v06_frames": 3060,
+  "changed_v06_reps": [
+    {
+      "session_id": "coach_left_1791307819944_45e3e9ca-1aac-4b21-91e6-5d948abb01cb",
+      "cycle_id": 5,
+      "old_status": "UNKNOWN",
+      "new_status": "RESOLVED",
+      "rules": {
+        "cycle_id": 5,
+        "profile": {
+          "id": "development-margins-v2-per-issue-quality",
+          "extension_issue_at_or_below": 150.0,
+          "extension_clear_at_or_above": 160.0,
+          "shoulder_motion_clear_at_or_below": 8.0,
+          "shoulder_motion_issue_at_or_above": 20.0,
+          "elbow_spread_clear_at_or_below": 0.1,
+          "elbow_spread_issue_at_or_above": 0.18,
+          "minimum_joint_visibility": 0.8,
+          "minimum_joint_presence": 0.8,
+          "minimum_samples": 10,
+          "minimum_duration_ms": 700,
+          "maximum_gap_ms": 500
+        },
+        "incomplete_extension": {
+          "state": "NOT_OBSERVED",
+          "reason": "no_clear_extension_shortfall"
+        },
+        "elbow_movement": {
+          "state": "PRESENT",
+          "reason": "upper_arm_movement_observed"
+        }
+      },
+      "learned": {
+        "session_id": "coach_left_1791307819944_45e3e9ca-1aac-4b21-91e6-5d948abb01cb",
+        "active_arm": "left",
+        "cycle_id": 5,
+        "model_id": "iteration2-issue-models-v1",
+        "incomplete_extension": {
+          "input": {
+            "cycle_id": 5,
+            "issue": "INCOMPLETE_EXTENSION",
+            "active_arm": "left",
+            "feature": 164.67817077636718,
+            "quality_screen_passes": true,
+            "reasons": [],
+            "samples": 40,
+            "maximum_gap_ms": 150,
+            "feature_version": "normalized-fiveframe-time32-issue-summary-v1"
+          },
+          "logit": -5.3117027261580265,
+          "forced_positive_for_audit": false,
+          "decision": "NEGATIVE",
+          "reasons": []
+        },
+        "upper_arm_movement": {
+          "input": {
+            "cycle_id": 5,
+            "issue": "UPPER_ARM_MOVEMENT",
+            "active_arm": "left",
+            "feature": 38.095451593399055,
+            "quality_screen_passes": true,
+            "reasons": [],
+            "samples": 40,
+            "maximum_gap_ms": 150,
+            "feature_version": "normalized-fiveframe-time32-issue-summary-v1"
+          },
+          "logit": 4.782634866989289,
+          "forced_positive_for_audit": true,
+          "decision": "POSITIVE",
+          "reasons": []
+        },
+        "controls_spoken_feedback": false
+      }
+    }
+  ],
+  "independent_issue_comparisons": 246,
+  "maximum_logit_error": 2.220446049250313e-16,
+  "endings": {
+    "legacy-elbow_movement": {
+      "recent_span_degrees": 2.856813131223163,
+      "recent_duration_ms": 421,
+      "age_at_finish_ms": 93,
+      "last_return": {
+        "cycle_id": 5,
+        "observed_cycle": {
+          "status": "COMPLETED",
+          "reason": null,
+          "start_ms": 69170400,
+          "flexion_peak_ms": 69173524,
+          "end_ms": 69176108,
+          "confirmed_at_ms": 69176408,
+          "start_extension_degrees": 171.99096134536762,
+          "minimum_elbow_degrees": 29.786955195363028,
+          "end_extension_degrees": 170.7154553596145,
+          "flexion_travel_degrees": 142.2040061500046,
+          "extension_travel_degrees": 140.9285001642515,
+          "sample_count": 56,
+          "maximum_sample_gap_ms": 160,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT"
+        },
+        "status": "RESOLVED",
+        "reason": "explicit_set_end_with_stable_return",
+        "return_angle_degrees": 170.7154553596145,
+        "return_timestamp_ms": 69176108,
+        "finalized_at_ms": 69179085
+      }
+    },
+    "older-AbdulIncompleteRangeCurl.mp4": {
+      "recent_span_degrees": 2.285041067005821,
+      "recent_duration_ms": 400,
+      "age_at_finish_ms": 0,
+      "last_return": {
+        "cycle_id": 8,
+        "observed_cycle": {
+          "status": "COMPLETED",
+          "reason": null,
+          "start_ms": 36099,
+          "flexion_peak_ms": 38199,
+          "end_ms": 41099,
+          "confirmed_at_ms": 41299,
+          "start_extension_degrees": 140.7299802959301,
+          "minimum_elbow_degrees": 42.565568987161754,
+          "end_extension_degrees": 124.0337416078179,
+          "flexion_travel_degrees": 98.16441130876834,
+          "extension_travel_degrees": 81.46817262065615,
+          "sample_count": 53,
+          "maximum_sample_gap_ms": 100,
+          "start_evidence": "SUSTAINED_REVERSAL",
+          "end_evidence": "STABLE_ENDPOINT"
+        },
+        "status": "RESOLVED",
+        "reason": "explicit_set_end_with_stable_return",
+        "return_angle_degrees": 124.0337416078179,
+        "return_timestamp_ms": 41099,
+        "finalized_at_ms": 42199
+      }
+    },
+    "coach_left_1791307819944_45e3e9ca-1aac-4b21-91e6-5d948abb01cb.learned": {
+      "recent_span_degrees": 0.767764703077745,
+      "recent_duration_ms": 401,
+      "age_at_finish_ms": 121,
+      "last_return": {
+        "cycle_id": 5,
+        "observed_cycle": {
+          "status": "COMPLETED",
+          "reason": null,
+          "start_ms": 70193845,
+          "flexion_peak_ms": 70196495,
+          "end_ms": 70198145,
+          "confirmed_at_ms": 70198245,
+          "start_extension_degrees": 170.24253304792174,
+          "minimum_elbow_degrees": 51.3196094800868,
+          "end_extension_degrees": 172.28722511210984,
+          "flexion_travel_degrees": 118.92292356783494,
+          "extension_travel_degrees": 120.96761563202304,
+          "sample_count": 41,
+          "maximum_sample_gap_ms": 150,
+          "start_evidence": "SUSTAINED_REVERSAL",
+          "end_evidence": "STABLE_ENDPOINT"
+        },
+        "status": "RESOLVED",
+        "reason": "explicit_set_end_with_stable_return",
+        "return_angle_degrees": 172.28722511210984,
+        "return_timestamp_ms": 70198145,
+        "finalized_at_ms": 70202522
+      }
+    },
+    "coach_right_1791272769468_7ba58244-f81c-4115-9b23-34cbc7ec9075.learned": {
+      "recent_span_degrees": 4.752371458230243,
+      "recent_duration_ms": 400,
+      "age_at_finish_ms": 101,
+      "last_return": {
+        "cycle_id": 8,
+        "observed_cycle": {
+          "status": "COMPLETED",
+          "reason": null,
+          "start_ms": 35162623,
+          "flexion_peak_ms": 35164723,
+          "end_ms": 35166973,
+          "confirmed_at_ms": 35167073,
+          "start_extension_degrees": 169.75206541833737,
+          "minimum_elbow_degrees": 35.572081894903704,
+          "end_extension_degrees": 169.70194322788615,
+          "flexion_travel_degrees": 134.17998352343366,
+          "extension_travel_degrees": 134.12986133298244,
+          "sample_count": 43,
+          "maximum_sample_gap_ms": 150,
+          "start_evidence": "STABLE_ENDPOINT",
+          "end_evidence": "STABLE_ENDPOINT"
+        },
+        "status": "UNKNOWN",
+        "reason": "return_not_settled",
+        "return_angle_degrees": null,
+        "return_timestamp_ms": null,
+        "finalized_at_ms": 35174374
+      }
+    }
+  },
+  "limits": "Development replay, not new physical truth, live UI validation, audio playback or direction-general accuracy."
+}

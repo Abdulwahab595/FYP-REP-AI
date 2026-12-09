@@ -1,0 +1,212 @@
+{
+  "status": "Built preview and checked prerecorded native replay; physical-phone test pending.",
+  "apk": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\REP-AI-v0.19-Direct-Squat-Preview.apk",
+  "apk_bytes": 62883033,
+  "apk_sha256": "b8da2a05e8bb1e8e50b20d098f90c7f6f7784eb6481ccf09e1f0edaab012fd25",
+  "package": "com.repai.dataset.armcheck",
+  "version_code": 19,
+  "version_name": "0.19-direct-squat-preview",
+  "signer_certificate_sha256": "c4604fc0115e32ebfbe76d443f2f1eb87699452e676b16f9573556206c082ebc",
+  "signature_matches_previous": true,
+  "tests": {
+    "tests": 222,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "test_suites": 24,
+  "lint": {
+    "Warning": 127
+  },
+  "frozen_inputs": 146,
+  "android_input_manifest_sha256": "fa74e1037916a431bd84fa9d9526aae3c92ee17268e479ae014f27105d80160f",
+  "direct_preview_entry": "Curl screen > More > Squat depth \u00b7 direct preview",
+  "live_setup_reps": 0,
+  "assessment_method": "Frozen projected-thigh geometric rule, not a retrained classifier",
+  "rule": {
+    "id": "reference-free-side-view-thigh-rule-pilot-v1",
+    "reached_max_degrees": 12,
+    "shallow_min_degrees": 18
+  },
+  "native_replay": {
+    "recordings": [
+      {
+        "clip": "clip_33",
+        "source_sha256": "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "source_file": "WhatsApp Video 2026-12-08 at 4.57.33 PM.mp4",
+        "reps": 8,
+        "depth_reached": 8,
+        "shallow": 0,
+        "unknown": 0,
+        "setup_reps": 0,
+        "correction_intents": 0,
+        "correction_reps": [],
+        "target_announcements": 1,
+        "review_reps": 8
+      },
+      {
+        "clip": "clip_34",
+        "source_sha256": "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "source_file": "WhatsApp Video 2026-12-08 at 4.57.34 PM.mp4",
+        "reps": 8,
+        "depth_reached": 0,
+        "shallow": 8,
+        "unknown": 0,
+        "setup_reps": 0,
+        "correction_intents": 4,
+        "correction_reps": [
+          1,
+          4,
+          7,
+          8
+        ],
+        "target_announcements": 1,
+        "review_reps": 8
+      },
+      {
+        "clip": "clip_36",
+        "source_sha256": "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "source_file": "WhatsApp Video 2026-12-08 at 4.57.36 PM.mp4",
+        "reps": 8,
+        "depth_reached": 8,
+        "shallow": 0,
+        "unknown": 0,
+        "setup_reps": 0,
+        "correction_intents": 0,
+        "correction_reps": [],
+        "target_announcements": 1,
+        "review_reps": 8
+      },
+      {
+        "clip": "clip_38",
+        "source_sha256": "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "source_file": "WhatsApp Video 2026-12-08 at 4.57.38 PM.mp4",
+        "reps": 8,
+        "depth_reached": 0,
+        "shallow": 8,
+        "unknown": 0,
+        "setup_reps": 0,
+        "correction_intents": 4,
+        "correction_reps": [
+          1,
+          4,
+          7,
+          8
+        ],
+        "target_announcements": 1,
+        "review_reps": 8
+      }
+    ],
+    "total_reps": 32,
+    "scope": "Native replay parity using the actual Android session, speech policy and review adapter. TTS intents checked; no device camera, video encoder or audible speech execution."
+  },
+  "implementation_parity": {
+    "clips": [
+      {
+        "clip": "clip_33",
+        "reps": 8,
+        "all_cycle_times_and_depths_matched": true
+      },
+      {
+        "clip": "clip_34",
+        "reps": 8,
+        "all_cycle_times_and_depths_matched": true
+      },
+      {
+        "clip": "clip_36",
+        "reps": 8,
+        "all_cycle_times_and_depths_matched": true
+      },
+      {
+        "clip": "clip_38",
+        "reps": 8,
+        "all_cycle_times_and_depths_matched": true
+      }
+    ],
+    "max_projected_angle_difference_degrees": 3.552713678800501e-15,
+    "matched_reps": 32,
+    "scope": "Implementation parity on already inspected recordings. No new accuracy experiment."
+  },
+  "review_playback": {
+    "checks": [
+      {
+        "clip": "clip_33",
+        "repPicker": 8,
+        "expectedFeedback": true,
+        "videoPlays": true,
+        "videoWidth": 576,
+        "videoHeight": 1024,
+        "poseOverlay": true,
+        "halfSpeed": true,
+        "widths": [
+          320,
+          360,
+          720
+        ]
+      },
+      {
+        "clip": "clip_34",
+        "repPicker": 8,
+        "expectedFeedback": true,
+        "videoPlays": true,
+        "videoWidth": 576,
+        "videoHeight": 1024,
+        "poseOverlay": true,
+        "halfSpeed": true,
+        "widths": [
+          320,
+          360,
+          720
+        ]
+      },
+      {
+        "clip": "clip_36",
+        "repPicker": 8,
+        "expectedFeedback": true,
+        "videoPlays": true,
+        "videoWidth": 576,
+        "videoHeight": 1024,
+        "poseOverlay": true,
+        "halfSpeed": true,
+        "widths": [
+          320,
+          360,
+          720
+        ]
+      },
+      {
+        "clip": "clip_38",
+        "repPicker": 8,
+        "expectedFeedback": true,
+        "videoPlays": true,
+        "videoWidth": 576,
+        "videoHeight": 1024,
+        "poseOverlay": true,
+        "halfSpeed": true,
+        "widths": [
+          320,
+          360,
+          720
+        ]
+      }
+    ],
+    "errors": [],
+    "scope": "Desktop browser checks of actual native review payloads and the four submitted MP4s. Android WebView device execution pending."
+  },
+  "software_checks_scope": "JVM tests and compiled instrumentation APK; no physical-device instrumentation execution.",
+  "device_pending": [
+    "camera sampling and framing",
+    "audible TextToSpeech cues",
+    "saving new MP4 and JSON",
+    "Android WebView comparison playback"
+  ],
+  "legacy_curl_and_shoulder_sources_verified": 50,
+  "legacy_models_and_pose_assets_verified": [
+    "pose_landmarker_lite.task",
+    "curl_issue_models_v1.json",
+    "squat_depth_preview_v1.json",
+    "squat_reference_depth_v1.json",
+    "shoulder_extension_model_v1.json"
+  ],
+  "model_evaluation_scope": "Two submitted performers. Person A development, B reserved for the geometric pilot. Native replays verify implementation parity on those already inspected clips."
+}

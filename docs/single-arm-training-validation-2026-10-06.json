@@ -1,0 +1,61 @@
+{
+  "checkpoint": "single-arm-stored-channel-ablation-v1",
+  "created_at_utc": "2026-10-05T20:51:33.569847+00:00",
+  "tests": {
+    "tests": 53,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "test_xml_sha256": "589c5bd84eef6052afb164b162387d27de4a851eb24b529658dfa5408c49e251",
+  "report_sha256": "29ae76bb1154842c6c7463cc69f45b1ec1e35a8f332e24e66bb5ebe7f8f1adb7",
+  "source_fingerprint": "02bb357f3e9b72738b6a633a42232672978b20c1c13fb50995145387c44d67c4",
+  "original_files_verified_unchanged": 149,
+  "android_files_identical_to_verified_v05_source_snapshot": 93,
+  "apk": {
+    "path": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\REP-AI-Curl-Coach-v0.5.apk",
+    "sha256": "03161da1ab4a86dc77ab6da04f6ac4886e68d532204998efa5abef5ee7a1e742",
+    "unchanged": true
+  },
+  "frozen_preparation_and_prior_baseline_unchanged": true,
+  "numeric_export_parity_predictions_per_model": 231,
+  "parity_scope": "192 old saved-channel views plus 39 resolved development cycles; not independent accuracy or Android parity",
+  "owner_intent": "incomplete_extension",
+  "old_active_arms_established": false,
+  "new_phone_recording_needed_for_next_diagnostic": false,
+  "mobile_deployment_approved": false,
+  "snapshot_payload_hashes": {
+    "README.md": "b45aa6c27fe08ebbf2f04d36f8f17d2d2f9bc79153a93106bbe421ad673b551e",
+    "docs/WORK_CHECKPOINT.md": "60c54807e512a84cd8aa2b2b3ee7217d320aa6bc3aea9fae7c4e328250bc479e",
+    "docs/single-arm-training-checkpoint-2026-10-06.md": "801bcde4309f677a6ca62bbcdc7c074b78053b57e6ba4389b69db95aead268ec",
+    "docs/legacy-range-owner-confirmation-2026-10-06.json": "1e13753e023fe2afc0c131e99e5fcd15c593bb4926b531fe2f49a87142665690",
+    "ml/config/single_arm_probe_v1.json": "408c52ca09acbd24a8ccf9228b1f4547e636280f930cd3d4d1f9052c7cd618dc",
+    "ml/config/legacy_transfer_probe_v1.json": "9142a5daa9266183fc38a5cf476347b6d576a68a463dc4cee821bf2881fcc8a3",
+    "ml/tools/probe_single_arm.py": "407af1a1b4c729b2fa089ef574deeaab2d24a782c7bb996394e23e292a82983a",
+    "ml/tools/ExportResearchReturns.kt": "dbb254810cb6cc16d11f73fa8246364fdf936f5dc070a25b1e9a515a0cb91ca7",
+    "ml/tools/export_research_returns.ps1": "c6a4fa16eabeb2c5b01b6e02da3efee38cb9b914e868a8254dfc96bf58e7d7d0",
+    "ml/src/repai_curl/__init__.py": "44b81775bf5c4758d694529fd465c2f6f6bafd9ffd3418860d8ead672d302e89",
+    "ml/src/repai_curl/single_arm_probe.py": "8862a5d43bc62cb1a18d1b0e713940c37a902f6a2c338c55408c46a0a994658d",
+    "ml/src/repai_curl/preprocessing.py": "75c25d81bb001c8543615a232c777fe87ab1c7616fca9356659fd4f15ad84cfd",
+    "ml/src/repai_curl/dataset.py": "13be57f1c9e34555d2f91ca7f03d0b021e0164cc2094b24d299d4dcea27d12ac",
+    "ml/tests/test_single_arm_probe.py": "9fb1c5e9f18bc7a7dfe9278b3a0b0a4f0f691c9bac4ab317b0c3f7b3640595f9",
+    "ml/pyproject.toml": "a34906d004f5af356a78431a41a040e6eb6edc7d80b1591a605ba83db08b07ed",
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlCycleObserver.kt": "4eeca369bf60b0e297bb22edf650c1d9ed0d82fc5e80fd68812bd7785a130890",
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlPendingReturn.kt": "96c9ec4b0143bb0589163dea3eadeaf0933cafd8e2d225327e8ae250a43b85dd",
+    "ml/data/development/single-arm-probe-v1/pooled_saved_views.npz": "4b0ca113ef4f8106c1ae04547f27e0bbf0bb5f42aff7adbfb23ffd9d4ed19697",
+    "ml/data/development/single-arm-probe-v1/report.json": "29ae76bb1154842c6c7463cc69f45b1ec1e35a8f332e24e66bb5ebe7f8f1adb7",
+    "ml/data/development/single-arm-probe-v1/saved_left.npz": "f327cff91b0a09d468d88c5517d65a1319652da9925c2a7beeed013caae161a8",
+    "ml/data/development/single-arm-probe-v1/saved_right.npz": "280694782eac4acd9b6692a0f2f551c4cd1c3e7391e861ca2f9e5fb7829cb4a3",
+    "ml/data/development/single-arm-probe-v1/video-windows/AbdulCorrectCurl595.windows.json": "5d9f20be263c7923a8bf266064b80eff40216c240d89e25dc5d7b35300747a3f",
+    "ml/data/development/single-arm-probe-v1/video-windows/AbdulElbowMovingCurl.windows.json": "48dd13efbfe80acd6e559cedfdff5f9361a695ce25a45205ca787954fa0d03fb",
+    "ml/data/development/single-arm-probe-v1/video-windows/AbdulIncompleteRangeCurl.windows.json": "aadd04e432084a7ac9dd5c98f98fea8671fdeb0b854eacf55d38fd910ed86d6c",
+    "ml/data/development/single-arm-probe-v1/video-windows/export-provenance.json": "5c192405656f66a9def14e31927b48295980d51181b914cdd4a0873b07251a7f",
+    "validation/python-tests.xml": "589c5bd84eef6052afb164b162387d27de4a851eb24b529658dfa5408c49e251",
+    "work/verify_single_arm_checkpoint.py": "a31e60ce69c407fcdf0b46434d568082d76e8f8826a46268d4c2ce3e5e7bc0cf"
+  },
+  "snapshot": {
+    "path": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\single-arm-probe-v1-checkpoint.zip",
+    "sha256": "24b73551aa6894574f1fe54f630900c021d5753b2605dd141086234d84c3846e",
+    "all_payload_hashes_verified": true
+  }
+}

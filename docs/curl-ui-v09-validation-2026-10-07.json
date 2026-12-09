@@ -1,0 +1,39 @@
+{
+  "schema": "curl-ui-v09-validation-v1",
+  "version": "0.9-curl-coach-ui",
+  "version_code": 9,
+  "apk": {
+    "path": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\REP-AI-Curl-Coach-v0.9.apk",
+    "bytes": 62673297,
+    "sha256": "acec631c22bda233214266fc0397a8721ae9fec79e64c450301a6162e9487de8",
+    "signature_verified": true,
+    "same_update_signer": true,
+    "signer_sha256": "c4604fc0115e32ebfbe76d443f2f1eb87699452e676b16f9573556206c082ebc"
+  },
+  "gradle_tests": {
+    "tests": 136,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "direct_test_report": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\docs\\curl-ui-v09-tests-2026-10-07.json",
+  "lint": {
+    "Warning": 81
+  },
+  "build_log_sha256": "844c41a4205799c345fcf36af491117b64dc130d94b310e818ef910acb5c157f",
+  "v08_core_source_hashes_verified": 31,
+  "fresh_test_runtime_source_hashes_verified": 35,
+  "changed_existing_main_files": [
+    "android/app/src/main/java/com/repai/dataset/armcheck/ArmCheckActivity.kt",
+    "android/app/src/main/java/com/repai/dataset/armcheck/ArmCheckCapture.kt"
+  ],
+  "capture_only_version_string_changed": true,
+  "new_main_file": "android/app/src/main/java/com/repai/dataset/armcheck/CurlCoachGuidance.kt",
+  "model_asset_sha256": "a7f25ab79bae3f040440043f7145e5b131f18aae21c0ba2fa97be8975435630e",
+  "model_and_v08_delivery_unchanged": true,
+  "phone_or_emulator_rendering_verified": false,
+  "physical_voice_check_verified": false,
+  "missing_v08_right_error_conditions_still_unverified": true,
+  "export_data_logic_changed": false,
+  "next_step": "Install as an update. Select Right arm, open Set up, check scrolling/buttons and Test voice; Cancel without starting a recording. Then one short set to check results/Next set."
+}

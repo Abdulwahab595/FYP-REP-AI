@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.RepAI_Dataset" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/rep_bg_dark</item>
+        <item name="android:statusBarColor">@color/rep_bg_dark</item>
+        <item name="android:navigationBarColor">@color/rep_bg_dark</item>
+        <item name="android:colorAccent">@color/rep_accent</item>
+    </style>
+</resources>

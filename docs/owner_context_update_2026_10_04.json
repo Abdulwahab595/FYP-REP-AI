@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-04",
+  "source": "Direct owner statement in this conversation",
+  "legacy_original_videos_available": false,
+  "legacy_capture_method": "Dataset collection app saved JSON after recording movement; owner has only JSON files.",
+  "previously_confirmed_camera_view": "side view for the legacy bicep-curl recordings",
+  "legacy_active_arm_per_session": "still unknown; no new evidence assigning sides",
+  "requested_feasibility_horizon": "one week",
+  "new_video_collection": "Owner clarified that a large replacement custom dataset is not feasible within one week; short testing videos and live phone checks are allowed.",
+  "additional_json_only_phone_tests": "Allowed as needed for testing; no large new training collection assumed.",
+  "development_videos_supplied": ["AbdulCorrectCurl595.mp4", "AbdulIncompleteRangeCurl.mp4", "AbdulElbowMovingCurl.mp4"],
+  "development_video_location": "C:\\Users\\abdul\\Downloads",
+  "development_video_status": "Owner confirmed all three use the right arm. Incomplete range means not fully straightening the arm; elbow moving means elbow moved from its position. See development_video_owner_confirmation.json. Numeric physical counts were not separately explicit. These are development/regression evidence, not independent held-out accuracy evidence.",
+  "scope_status": "One-week range-focused prototype discussed as a possible narrower milestone; original trained form-coach objective is not marked complete or replaced.",
+  "data_status": "Legacy recordings remain provisional for training. Absence of video does not prohibit angle-based learning, but it prevents retrospective visual verification of side and form labels.",
+  "preservation": "Historical provenance, frozen manifests, raw files and feature contracts are unchanged. This note records later owner clarification."
+}

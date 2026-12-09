@@ -1,0 +1,150 @@
+{
+  "schema_version": "curl-phone-coach-followup-audit-v1",
+  "created_at_utc": "2026-10-05T13:26:00.660135+00:00",
+  "source_zip": "C:\\Users\\abdul\\Downloads\\5-10.2.zip",
+  "source_zip_sha256": "21690586f4d136de625e4ba2d6ffab2e57548f5e1c8e9ed09494381198623a27",
+  "unchanged_prior_entries": 8,
+  "new_recordings": [
+    {
+      "entry": "coach_right_1791198801185_e390ed0c-fd3e-4e84-8564-3bb3e331523e.json",
+      "sha256": "3c6e2a4568ce5290478549acf3f554e9ace948684cdee63b2216178d881e0599",
+      "session_id": "coach_right_1791198801185_e390ed0c-fd3e-4e84-8564-3bb3e331523e",
+      "started_at_epoch_ms": 1791198801185,
+      "local_start": "2026-10-05T16:13:21.185000+05:00",
+      "device": {
+        "manufacturer": "vivo",
+        "model": "V2438",
+        "android_sdk": "35",
+        "app_version": "0.4-curl-coach-preview",
+        "camera": "rear",
+        "orientation": "portrait",
+        "pose_running_mode": "VIDEO_on_camera_worker",
+        "landmark_coordinate_space": "normalized_upright_rotated_bitmap",
+        "counting_geometry": "upright_pixel_scaled_angles"
+      },
+      "selected_arm": "right",
+      "setup": "USER_CONFIRMED_SIDE_VIEW",
+      "detected_reps": 8,
+      "duration_s": 45.501,
+      "frames": 416,
+      "quality_issues": {
+        "none": 416
+      },
+      "sample_gap_min_median_max_ms": [
+        50,
+        100,
+        151
+      ],
+      "bad_frames_before_or_at_eighth": 0,
+      "bad_frames_after_eighth": 0,
+      "first_bad_after_eighth_s": null,
+      "finish_after_eighth_s": 1.678,
+      "last_frame_age_ms": 128,
+      "outcomes": {
+        "incomplete_extension": {
+          "NOT_OBSERVED": 7,
+          "UNKNOWN": 1
+        },
+        "elbow_movement": {
+          "NOT_OBSERVED": 7,
+          "UNKNOWN": 1
+        }
+      },
+      "last_return": {
+        "cycle_id": 8,
+        "finalized_at_ms": 56725736,
+        "reason": "return_not_settled",
+        "return_angle_degrees": null,
+        "return_timestamp_ms": null,
+        "status": "UNKNOWN"
+      },
+      "ending_numeric_audit": {
+        "window_span_ms": 400,
+        "window_range_degrees": 1.7072560762355522,
+        "peak_degrees": 178.49679282305536,
+        "final_degrees": 173.85201482908428,
+        "peak_minus_final_degrees": 4.644777993971076,
+        "tolerance_degrees": 3.0,
+        "conclusion": "Recent window stable; distance from previous peak exceeds ending tolerance. Fresh frames, no tracking loss."
+      }
+    },
+    {
+      "entry": "coach_right_1791198987608_dc8dead1-0ddd-4107-8f04-f34f3b83892e.json",
+      "sha256": "969ccf29fe9565600c3a1b23e82a275699075833d08a752ccd09f91d32348c5a",
+      "session_id": "coach_right_1791198987608_dc8dead1-0ddd-4107-8f04-f34f3b83892e",
+      "started_at_epoch_ms": 1791198987608,
+      "local_start": "2026-10-05T16:16:27.608000+05:00",
+      "device": {
+        "manufacturer": "vivo",
+        "model": "V2438",
+        "android_sdk": "35",
+        "app_version": "0.4-curl-coach-preview",
+        "camera": "rear",
+        "orientation": "portrait",
+        "pose_running_mode": "VIDEO_on_camera_worker",
+        "landmark_coordinate_space": "normalized_upright_rotated_bitmap",
+        "counting_geometry": "upright_pixel_scaled_angles"
+      },
+      "selected_arm": "right",
+      "setup": "USER_CONFIRMED_SIDE_VIEW",
+      "detected_reps": 8,
+      "duration_s": 45.767,
+      "frames": 426,
+      "quality_issues": {
+        "none": 376,
+        "selected_arm_not_visible": 43,
+        "selected_arm_out_of_frame": 1,
+        "selected_arm_presence_low": 3,
+        "selected_arm_visibility_low": 3
+      },
+      "sample_gap_min_median_max_ms": [
+        50,
+        100,
+        250
+      ],
+      "bad_frames_before_or_at_eighth": 0,
+      "bad_frames_after_eighth": 50,
+      "first_bad_after_eighth_s": 1.1,
+      "finish_after_eighth_s": 8.571,
+      "last_frame_age_ms": 112,
+      "outcomes": {
+        "incomplete_extension": {
+          "NOT_OBSERVED": 7,
+          "UNKNOWN": 1
+        },
+        "elbow_movement": {
+          "NOT_OBSERVED": 7,
+          "UNKNOWN": 1
+        }
+      },
+      "last_return": {
+        "cycle_id": 8,
+        "finalized_at_ms": 56904964,
+        "reason": "selected_arm_not_visible",
+        "return_angle_degrees": null,
+        "return_timestamp_ms": null,
+        "status": "UNKNOWN"
+      }
+    }
+  ],
+  "latest_session_id": "coach_right_1791198987608_dc8dead1-0ddd-4107-8f04-f34f3b83892e",
+  "owner_update": {
+    "tripod_currently_available": false,
+    "heard_voice_message": "8 reps completed or reached",
+    "interpretation": "User confirms target announcement; no fault-correction utterance confirmed.",
+    "newest_set_physical_reps": 8,
+    "newest_set_intended_form": "normal",
+    "newest_finish_action": "Finish was pressed after the short audio announcement",
+    "earlier_new_set_physical_count_and_intent": "not separately confirmed",
+    "newest_movement_or_phone_handoff_before_finish": "not explicitly established",
+    "new_sets_camera_support": "not established beyond no tripod available"
+  },
+  "conclusions": [
+    "Both new recordings contain eight observed cycles; first seven assessed with no targeted errors and eighth unknown.",
+    "Latest set has no recorded quality failures through the eighth count; first tracking failure1.100s later invalidates its pending return.",
+    "Earlier new set has a stable recent window but final angle is4.645degrees below pending peak; ending gate remains conservative.",
+    "No raw video to independently confirm view/body motion; no independent error-detection accuracy claim.",
+    "A tripod is not essential equipment; a securely fixed phone support can supply the stationary camera requirement."
+  ],
+  "source_or_apk_changed": false
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": "agreement-replay-validation-v1",
+  "sessions": [
+    {
+      "session_id": "coach_left_1791305766587_8e7c1aa6-e803-470e-b65e-fd749c0f120d",
+      "count": 5,
+      "outcomes": {
+        "incomplete_extension": {
+          "NOT_OBSERVED": 5
+        },
+        "elbow_movement": {
+          "NOT_OBSERVED": 5
+        }
+      },
+      "nominal_form_cues": [],
+      "target_cues": 0
+    },
+    {
+      "session_id": "coach_left_1791306782031_9ad1d4a7-989c-4a1c-9008-685c41087cd4",
+      "count": 0,
+      "outcomes": {
+        "incomplete_extension": {},
+        "elbow_movement": {}
+      },
+      "nominal_form_cues": [],
+      "target_cues": 0
+    },
+    {
+      "session_id": "coach_left_1791306811223_2fad42db-db7d-4fe3-957d-a3a30aa61683",
+      "count": 7,
+      "outcomes": {
+        "incomplete_extension": {
+          "PRESENT": 6,
+          "NOT_OBSERVED": 1
+        },
+        "elbow_movement": {
+          "NOT_OBSERVED": 7
+        }
+      },
+      "nominal_form_cues": [
+        1,
+        3,
+        6
+      ],
+      "target_cues": 0
+    },
+    {
+      "session_id": "coach_left_1791306904675_17ee2b0f-864a-4f62-be97-e8b32e5175ad",
+      "count": 7,
+      "outcomes": {
+        "incomplete_extension": {
+          "PRESENT": 7
+        },
+        "elbow_movement": {
+          "NOT_OBSERVED": 7
+        }
+      },
+      "nominal_form_cues": [
+        1,
+        3,
+        5
+      ],
+      "target_cues": 0
+    },
+    {
+      "session_id": "coach_left_1791306986944_9044e9f3-9246-4f56-9858-866feb16f4b5",
+      "count": 6,
+      "outcomes": {
+        "incomplete_extension": {
+          "PRESENT": 6
+        },
+        "elbow_movement": {
+          "NOT_OBSERVED": 6
+        }
+      },
+      "nominal_form_cues": [
+        1,
+        4
+      ],
+      "target_cues": 0
+    },
+    {
+      "session_id": "coach_left_1791307819944_45e3e9ca-1aac-4b21-91e6-5d948abb01cb",
+      "count": 5,
+      "outcomes": {
+        "incomplete_extension": {
+          "NOT_OBSERVED": 5
+        },
+        "elbow_movement": {
+          "PRESENT": 5
+        }
+      },
+      "nominal_form_cues": [
+        1,
+        3
+      ],
+      "target_cues": 0
+    },
+    {
+      "session_id": "coach_right_1791272678891_f1bc992e-8d4e-470a-88f6-6ef8694a41d0",
+      "count": 8,
+      "outcomes": {
+        "incomplete_extension": {
+          "NOT_OBSERVED": 8
+        },
+        "elbow_movement": {
+          "NOT_OBSERVED": 7,
+          "UNKNOWN": 1
+        }
+      },
+      "nominal_form_cues": [],
+      "target_cues": 1
+    },
+    {
+      "session_id": "coach_right_1791272769468_7ba58244-f81c-4115-9b23-34cbc7ec9075",
+      "count": 8,
+      "outcomes": {
+        "incomplete_extension": {
+          "NOT_OBSERVED": 7,
+          "UNKNOWN": 1
+        },
+        "elbow_movement": {
+          "NOT_OBSERVED": 7,
+          "UNKNOWN": 1
+        }
+      },
+      "nominal_form_cues": [],
+      "target_cues": 1
+    },
+    {
+      "session_id": "coach_right_1791288367037_f5ce364a-eb35-4101-9122-4bc620f7e9af",
+      "count": 6,
+      "outcomes": {
+        "incomplete_extension": {
+          "PRESENT": 6
+        },
+        "elbow_movement": {
+          "NOT_OBSERVED": 6
+        }
+      },
+      "nominal_form_cues": [
+        1,
+        3,
+        5
+      ],
+      "target_cues": 0
+    },
+    {
+      "session_id": "coach_right_1791289674207_8824feba-2cb8-4e27-8360-25fdc9baa498",
+      "count": 5,
+      "outcomes": {
+        "incomplete_extension": {
+          "UNKNOWN": 3,
+          "NOT_OBSERVED": 2
+        },
+        "elbow_movement": {
+          "PRESENT": 5
+        }
+      },
+      "nominal_form_cues": [
+        1,
+        3,
+        5
+      ],
+      "target_cues": 0
+    }
+  ],
+  "recorded_count_total": 57,
+  "original_frames": 3060,
+  "issue_comparisons": 114,
+  "outcome_totals": {
+    "incomplete_extension": {
+      "NOT_OBSERVED": 28,
+      "PRESENT": 25,
+      "UNKNOWN": 4
+    },
+    "elbow_movement": {
+      "NOT_OBSERVED": 45,
+      "PRESENT": 10,
+      "UNKNOWN": 2
+    }
+  },
+  "changed_final_states_vs_rules_on_these_sessions": 0,
+  "original_source_files_unchanged": 149,
+  "old_apks_and_finish_checkpoint_unchanged": true,
+  "missing_model_all_form_outcomes_unknown": true,
+  "model_parameters_unchanged": true,
+  "limits": "Development regression, not accuracy. Three earlier attempts lack confirmed physical counts. Cue timing is nominal frame-receipt timing; no playback simulated or confirmed. No gain in accuracy inferred from agreement."
+}

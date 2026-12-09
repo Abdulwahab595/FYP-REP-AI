@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-01",
+  "apk": "REP-AI-Curl-Demo-v0.3.apk",
+  "sha256": "aae7aef3c72cf0f9138ae015db3d99943b84dd088be76fa5ba7b3e761d3320fa",
+  "bytes": 62577955,
+  "application_id": "com.repai.dataset.armcheck",
+  "version": "0.3-curl-demo",
+  "same_signing_certificate_as_v02": true,
+  "original_files_verified_unchanged": 149,
+  "tests": [
+    {
+      "name": "com.repai.dataset.armcheck.ArmCheckCoreTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlDemoTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "name": "com.repai.dataset.ExampleUnitTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "real_phone_replay": {
+    "sessions": 4,
+    "frames": 1356,
+    "expected_counts": {
+      "arm_left_1790856428745_d609f968-f2d6-426a-9037-dac3196406c9": 8,
+      "arm_right_1790855244855_df9558e3-309b-43d6-bd7d-84bf9835ecdd": 5,
+      "arm_right_1790855575389_e243cbce-841a-4bd5-bebe-cec8251bcc45": 8,
+      "arm_right_1790856363582_977d198e-f74a-4187-a113-8efc94f162ae": 0
+    },
+    "assertions": "Every frame count, completion flag, active state and selected-arm smoothing matches the v0.2 recordings."
+  },
+  "lint_errors": 0,
+  "lint_warnings": 77,
+  "new_ui_physical_phone_test_performed": false,
+  "custom_form_classifier_running": false,
+  "changes": [
+    "Large live counter and set progress",
+    "Per-rep tone",
+    "Selected angle and timer",
+    "Wrong-selection/tracking guidance",
+    "Recorded-set summary",
+    "Export retained under More options",
+    "Truthful prototype scope in About"
+  ],
+  "required_next_step": "Install update on the tested phone and rehearse one set to verify UI, sound and live camera behaviour."
+}

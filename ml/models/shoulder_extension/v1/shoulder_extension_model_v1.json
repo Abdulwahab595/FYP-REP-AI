@@ -1,0 +1,102 @@
+{
+  "model_type": "standardized_binary_logistic_regression",
+  "feature_names": [
+    "avg_elbow_p90_deg"
+  ],
+  "means": [
+    124.056069785204
+  ],
+  "scales": [
+    21.15386801501421
+  ],
+  "coefficients": [
+    -4.10846776033612
+  ],
+  "intercept": 0.23910027668040548,
+  "classes": [
+    "correct_extension",
+    "incomplete_overhead_extension"
+  ],
+  "positive_class": "incomplete_overhead_extension",
+  "score_interpretation": "uncalibrated_error_score; not a calibrated confidence probability",
+  "formula": "sigmoid(intercept + sum(coefficients[i] * ((x[i] - means[i]) / scales[i])))",
+  "schema_version": "repai-shoulder-extension-model-v1",
+  "model_id": "shoulder-incomplete-extension-v1",
+  "selected_candidate": {
+    "id": "lr_avg_extension",
+    "kind": "logistic_regression",
+    "features": [
+      "avg_elbow_p90_deg"
+    ],
+    "C": 1.0
+  },
+  "positive_label_id": 1,
+  "binary_score_threshold": 0.5,
+  "uncertainty_band": {
+    "lower": 0.2,
+    "upper": 0.8,
+    "interpretation": "fixed development policy; not calibrated probabilities"
+  },
+  "fit_recordings": [
+    "correct__10",
+    "correct__11",
+    "correct__12",
+    "correct__14",
+    "correct__16",
+    "correct__17",
+    "correct__3",
+    "correct__4",
+    "correct__6",
+    "correct__7",
+    "correct__8",
+    "correct__9",
+    "incomplete_range__18",
+    "incomplete_range__19",
+    "incomplete_range__20",
+    "incomplete_range__21",
+    "incomplete_range__24",
+    "incomplete_range__26",
+    "incomplete_range__27",
+    "incomplete_range__28",
+    "incomplete_range__29",
+    "incomplete_range__31"
+  ],
+  "fit_examples": 178,
+  "fit_class_support": {
+    "correct_extension": 98,
+    "incomplete_overhead_extension": 80
+  },
+  "weighting": "equal total weight per class; equal source-recording weight within each class",
+  "scaling": "fit weighted StandardScaler on fitting rows only",
+  "feature_definition": {
+    "source": "complete observed press cycle",
+    "geometry": "pixel-aspect-correct image-plane joint angles",
+    "percentile_method": "linear",
+    "frame_quality_minimum_confidence": 0.6,
+    "angle_unit": "degrees",
+    "sample_clock": "original video timestamps",
+    "rep_count_does_not_require_full_extension": true
+  },
+  "evaluation_scope": "recording-disjoint development holdout from one participant; all videos previously quality-reviewed; fresh live-phone transfer evaluation pending",
+  "independent_live_phone_evaluation_pending": true,
+  "on_device_integration_completed": false,
+  "uneven_press_validated": false,
+  "sklearn_version": "1.6.1",
+  "numpy_version": "2.1.3",
+  "estimator_iterations": [
+    11
+  ],
+  "export_verification": {
+    "domain_probe_rows": 1801,
+    "max_logit_delta": 0.0,
+    "max_uncalibrated_score_delta": 2.220446049250313e-16,
+    "fitting_predictions_identical": true
+  },
+  "provenance": {
+    "dataset_manifest_sha256": "15128f1d98aa6b111c407442484a9ec69dfe845c9954f4e844499b26effd6d03",
+    "feature_table_sha256": "1ea0c8bb2c89c32c97ade16e6e7bdaa48f648ce53dab17f25d6df82e41749d2a",
+    "experiment_config_sha256": "4a9b669da7b46d70002df5466f2fc8890a473f21ecb578991a12514c37445c29"
+  },
+  "diagnostic_zero_logit_feature": 125.2871603012549,
+  "diagnostic_boundary_is_universal_anatomical_threshold": false
+}

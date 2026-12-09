@@ -1,0 +1,54 @@
+{
+  "status": "trained_evaluated_verified_and_visually_reviewed",
+  "model_sha256": "c37f88616f9a84eb360fa50b889da567c209d6611d3f26890ee3820698184e09",
+  "selected_candidate": "lr_avg_extension",
+  "software_test_counts": {
+    "tests": 22,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "independent_scalar_maximum_score_delta": 0.0,
+  "estimator_export_verification": {
+    "domain_probe_rows": 1801,
+    "max_logit_delta": 0.0,
+    "max_uncalibrated_score_delta": 2.220446049250313e-16,
+    "fitting_predictions_identical": true
+  },
+  "reserved_test_raw_confusion_matrix": [
+    [
+      25,
+      0
+    ],
+    [
+      0,
+      23
+    ]
+  ],
+  "reserved_test_eligible_reps": 48,
+  "reserved_test_observed_candidates": 49,
+  "scope": "recording-disjoint development holdout from one participant; all videos previously quality-reviewed; fresh live-phone transfer evaluation pending",
+  "mobile_integration_pending": true,
+  "report_pdf_unchanged": true,
+  "report_changed": false,
+  "files": {
+    "shoulder_extension_model_v1.json": "c37f88616f9a84eb360fa50b889da567c209d6611d3f26890ee3820698184e09",
+    "comparison.json": "9c5db5ea986f5f3930afeeca1ca006ac123b579aad21b171c1e3f271d4e88df7",
+    "comparison.csv": "f54ab514650918df07a0a3bc50a548aa368c314d5ee70d098948b0a84f8870cd",
+    "selection-seal.json": "d08dc4c35d13142590e7956fd36343f6bb6675346833787a7c31e36deccd9637",
+    "test-evaluation.json": "bb7d863348d73985495e437d357159aebb1859e8daa6deba8ea9e9b5b4b2dfb6",
+    "test-predictions.csv": "4e1fecca44ade9481492e0020ff0f97e8a428d62cad89c7bd8f408d562fc80da",
+    "confusion-matrix.png": "7da681be99decd64eb433ac8812be2a47b7fc1be97a1e9196c11640344a7d5f0",
+    "model-response.png": "e2456cfd43caec287f22b1152915669987e0aa7386597cf64b0c82ac7ce2e8e7",
+    "portable-scoring-fixtures.json": "91d071ee2bec774a021ff60725c4b1147bb1de4c2f1dc10097cece247a0febc0",
+    "README.txt": "ac8dc73a79bad7324fc61e25ee58885d48e0232ac6223ff0591ce863ee1d0fd3"
+  },
+  "verification_script_sha256": "c7421734f035e97fa5f90fe0bf966ab8ed7ed37a07d6b3bde86719aa5017471a",
+  "visual_review": "Confusion matrix and learned response plot inspected; labels, counts and single-performer/eligibility/live-phone limits visible.",
+  "new_training_source_files": [
+    "config/shoulder_training_v1.json",
+    "src/repai_press/training.py",
+    "tools/train_shoulder_extension.py",
+    "tests/test_press_training.py"
+  ]
+}

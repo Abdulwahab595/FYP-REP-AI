@@ -1,0 +1,202 @@
+{
+  "status": "verified_for_delivery_phone_validation_pending",
+  "apk": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\REP-AI-v0.16-Reference-Depth-Coach.apk",
+  "bytes": 62809164,
+  "sha256": "dd16036d56e1265b68c6d72523a34713f80e7146b7993a9da1ec286409188665",
+  "version_code": 16,
+  "version_name": "0.16-reference-depth-coach",
+  "package": "com.repai.dataset.armcheck",
+  "signer_sha256": "c4604fc0115e32ebfbe76d443f2f1eb87699452e676b16f9573556206c082ebc",
+  "unit_tests": {
+    "tests": 177,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "test_suites": [
+    {
+      "name": "com.repai.dataset.armcheck.ArmCheckCoreTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlCoachGuidanceTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlCoachingPolicyTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlCoachPhoneRegressionTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlCoachSessionTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlCycleObserverTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlDemoTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlFormAssessmentTest",
+      "tests": 18,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlLearnedInputTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlLearnedMathTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlLearnedModelsTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlPendingReturnTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlRepMeasurementsTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlSetReviewTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlSpeechPolicyTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlVideoTimingTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.SquatCoachTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.SquatDepthMathTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.armcheck.SquatReferenceTest",
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.repai.dataset.ExampleUnitTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "lint": {
+    "Fatal": 0,
+    "Error": 0,
+    "Warning": 108,
+    "Information": 0
+  },
+  "android_instrumentation": "compiled_only_not_executed_no_connected_phone",
+  "source_freeze_files": 129,
+  "pre_reference_sources_unchanged": 115,
+  "pre_reference_sources_changed": [
+    "app/src/main/java/com/repai/dataset/armcheck/ArmCheckCapture.kt",
+    "app/src/main/java/com/repai/dataset/armcheck/SquatCoachActivity.kt",
+    "app/src/main/java/com/repai/dataset/armcheck/SquatCoachCapture.kt",
+    "app/src/main/java/com/repai/dataset/armcheck/SquatCoachCore.kt",
+    "app/src/main/java/com/repai/dataset/armcheck/SquatCoachPresentation.kt",
+    "app/build.gradle.kts"
+  ],
+  "new_files": [
+    "app/src/main/assets/squat_reference_depth_v1.json",
+    "app/src/main/java/com/repai/dataset/armcheck/SquatReferenceModel.kt",
+    "app/src/main/java/com/repai/dataset/armcheck/SquatReferencePresentation.kt",
+    "app/src/main/java/com/repai/dataset/armcheck/SquatReferenceSession.kt",
+    "app/src/test/java/com/repai/dataset/armcheck/SquatReferenceTest.kt",
+    "app/src/test/resources/squat-reference-explored-phone-fixture.json",
+    "app/src/test/resources/squat-reference-python-parity.json",
+    "app/src/test/resources/squat_reference_depth_v1.json"
+  ],
+  "assets_sha256": {
+    "curl_issue_models_v1.json": "a7f25ab79bae3f040440043f7145e5b131f18aae21c0ba2fa97be8975435630e",
+    "pose_landmarker_lite.task": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+    "squat_depth_preview_v1.json": "f93e049c908f5251e480c218743151e72be9bb3515c3a9af48b781fd5d0cb308",
+    "squat_reference_depth_v1.json": "95c92bda4c5af3505bfd81eb18ad7454f48625f9a4b97b887c06a3472f10c72e"
+  },
+  "training_feature_parity": {
+    "status": "passed",
+    "fitting_windows": 91,
+    "fitting_recordings": 17,
+    "maximum_thigh_feature_error": 1.1102230246251565e-16,
+    "maximum_knee_feature_error": 2.842170943040401e-14,
+    "reference_asset_sha256": "95c92bda4c5af3505bfd81eb18ad7454f48625f9a4b97b887c06a3472f10c72e",
+    "claim": "implementation parity on original fitting windows, not new-person accuracy"
+  },
+  "next_acceptance": "2 complete setup references, then 4 working reps: normal, partial, normal, partial; Finish/export",
+  "accuracy_claim": "None for new people or current phone protocol; explored phone regression is not independent evaluation"
+}

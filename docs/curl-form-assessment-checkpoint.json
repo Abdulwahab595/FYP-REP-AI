@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-05",
+  "status": "core_assessment_complete_not_mobile_integrated",
+  "tests": 79,
+  "failures": 0,
+  "rule_based": true,
+  "custom_form_classifier_trained": false,
+  "accuracy_claim": false,
+  "new_apk_built": false,
+  "fixture_sha256": "78891d67e31e5febee4b32078debd8d96b737833154550164838567fb0a6bf5d",
+  "fixture_frames": 1292,
+  "test_report": "curl-form-assessment-test-report.json",
+  "run_manifest": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\curl-kotlin-checks\\20261005-013230-067-c5f1bf9d\\run-manifest.json",
+  "source_hashes_match_tested_code": true,
+  "development_log_lines": [
+    "DEVELOPMENT_ONLY AbdulCorrectCurl595.replay conditional_extension=0 conditional_movement=0 review_gated_unknown=0",
+    "DEVELOPMENT_ONLY AbdulElbowMovingCurl.replay conditional_extension=0 conditional_movement=8 review_gated_unknown=8",
+    "DEVELOPMENT_ONLY AbdulIncompleteRangeCurl.replay conditional_extension=7 conditional_movement=0 review_gated_unknown=4"
+  ],
+  "view_limit": "Conditional results assume supported view; default unverified view always produces UNKNOWN; sampled review caution gates are not automated view verification."
+}

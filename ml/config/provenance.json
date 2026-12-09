@@ -1,0 +1,14 @@
+{
+  "version": "owner-confirmation-2026-09-30",
+  "applies_to": "existing bicep_curl recordings in the supplied DATASET_COLLECTION snapshot",
+  "participant_count": 1,
+  "participant_id": "participant_001",
+  "evidence": "Owner confirmed that he personally recorded single-arm curls, some using his right arm and others his left.",
+  "curl_style": "single_arm",
+  "active_arm_per_session": "unknown",
+  "camera_position": "unknown",
+  "recording_phone": "unknown",
+  "demo_phone": "not selected; user prefers Android compatibility",
+  "fabricated_opposite_arm_data_allowed": false,
+  "work_preference": "Small audited implementation steps; avoid nontechnical polishing."
+}

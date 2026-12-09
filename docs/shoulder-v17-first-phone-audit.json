@@ -1,0 +1,216 @@
+{
+  "archive_sha256": "054e442e39496abafa552aea530a006f698aa612f3094ad93cebac2c8ddef092",
+  "session": "press_1796722755287_c2ec3db5-7191-4133-a796-060d14ebc826",
+  "app_version": "0.17-shoulder-press-coach",
+  "phone": "vivo V2438",
+  "recorded_count": 8,
+  "per_rep": [
+    {
+      "rep": 1,
+      "state": "REFERENCE_EXTENSION",
+      "feature_deg": 161.2355108497722,
+      "error_score": 0.0009277439163560345,
+      "samples": 30,
+      "minimum_joint_confidence": 0.9698495268821716,
+      "max_gap_ms": 150,
+      "peak_left_elbow_deg": 157.91938591864965,
+      "peak_right_elbow_deg": 166.8211255594898,
+      "peak_video_ms": 7200
+    },
+    {
+      "rep": 2,
+      "state": "REFERENCE_EXTENSION",
+      "feature_deg": 158.94896435993485,
+      "error_score": 0.0014456673375142415,
+      "samples": 19,
+      "minimum_joint_confidence": 0.9763036370277405,
+      "max_gap_ms": 150,
+      "peak_left_elbow_deg": 157.1839924028675,
+      "peak_right_elbow_deg": 163.06896534460165,
+      "peak_video_ms": 11200
+    },
+    {
+      "rep": 3,
+      "state": "REFERENCE_EXTENSION",
+      "feature_deg": 163.3467076085391,
+      "error_score": 0.0006158693610298322,
+      "samples": 22,
+      "minimum_joint_confidence": 0.9747416973114014,
+      "max_gap_ms": 151,
+      "peak_left_elbow_deg": 159.39258089966182,
+      "peak_right_elbow_deg": 168.24824998568548,
+      "peak_video_ms": 15550
+    },
+    {
+      "rep": 4,
+      "state": "REFERENCE_EXTENSION",
+      "feature_deg": 159.93552218338192,
+      "error_score": 0.0011938884593188602,
+      "samples": 20,
+      "minimum_joint_confidence": 0.9782339334487915,
+      "max_gap_ms": 150,
+      "peak_left_elbow_deg": 156.43434730686516,
+      "peak_right_elbow_deg": 165.84025069478955,
+      "peak_video_ms": 19600
+    },
+    {
+      "rep": 5,
+      "state": "INCOMPLETE_EXTENSION",
+      "feature_deg": 104.24280059120683,
+      "error_score": 0.9834909422983397,
+      "samples": 20,
+      "minimum_joint_confidence": 0.978592574596405,
+      "max_gap_ms": 150,
+      "peak_left_elbow_deg": 108.25965095270752,
+      "peak_right_elbow_deg": 109.13223356244822,
+      "peak_video_ms": 24851
+    },
+    {
+      "rep": 6,
+      "state": "INCOMPLETE_EXTENSION",
+      "feature_deg": 108.98673072732167,
+      "error_score": 0.9595283960069708,
+      "samples": 23,
+      "minimum_joint_confidence": 0.9706751108169556,
+      "max_gap_ms": 150,
+      "peak_left_elbow_deg": 111.82069531481432,
+      "peak_right_elbow_deg": 110.51565292674721,
+      "peak_video_ms": 28201
+    },
+    {
+      "rep": 7,
+      "state": "INCOMPLETE_EXTENSION",
+      "feature_deg": 113.90032710480175,
+      "error_score": 0.9012802392310392,
+      "samples": 20,
+      "minimum_joint_confidence": 0.9754071831703186,
+      "max_gap_ms": 150,
+      "peak_left_elbow_deg": 114.15305019394806,
+      "peak_right_elbow_deg": 116.99792124768659,
+      "peak_video_ms": 32101
+    },
+    {
+      "rep": 8,
+      "state": "UNKNOWN",
+      "feature_deg": 118.78465026171133,
+      "error_score": 0.7795260027493826,
+      "samples": 17,
+      "minimum_joint_confidence": 0.977410078048706,
+      "max_gap_ms": 150,
+      "peak_left_elbow_deg": 118.86020524325703,
+      "peak_right_elbow_deg": 120.11170189481814,
+      "peak_video_ms": 36001
+    }
+  ],
+  "independent_python_geometry_feature_score_parity": true,
+  "frames": 259,
+  "pose_frames_valid_for_training_geometry": 259,
+  "observed_interval_median_ms": 150.0,
+  "maximum_interval_ms": 250,
+  "video": {
+    "decoded_frames": 128,
+    "dimensions": [
+      480,
+      640
+    ],
+    "first_pts_ms": 0.0,
+    "last_pts_ms": 38851.0,
+    "metadata_last_ms": 38851,
+    "frames_dropped_while_encoder_busy": 4,
+    "failure": null,
+    "issue": null,
+    "all_eight_rep_windows_within_video": true
+  },
+  "speech_requests": [
+    {
+      "elapsed_realtime_ms": 4572488,
+      "kind": "incomplete_overhead_extension",
+      "outcome": "queued_by_tts",
+      "rep_number": 5,
+      "session_id": "press_1796722755287_c2ec3db5-7191-4133-a796-060d14ebc826",
+      "text": "Press a little higher with control."
+    },
+    {
+      "elapsed_realtime_ms": 4580183,
+      "kind": "incomplete_overhead_extension",
+      "outcome": "queued_by_tts",
+      "rep_number": 7,
+      "session_id": "press_1796722755287_c2ec3db5-7191-4133-a796-060d14ebc826",
+      "text": "Press a little higher with control."
+    },
+    {
+      "elapsed_realtime_ms": 4583772,
+      "kind": "target_reached",
+      "outcome": "queued_by_tts",
+      "rep_number": 8,
+      "session_id": "press_1796722755287_c2ec3db5-7191-4133-a796-060d14ebc826",
+      "text": "Eight reps reached. Tap Finish."
+    }
+  ],
+  "user_confirmed_correction_heard": true,
+  "user_confirmed_actual_video_and_reference_played_on_phone": true,
+  "visually_reviewed": true,
+  "selected_video_frames": [
+    {
+      "rep": 1,
+      "target_peak_ms": 7200,
+      "decoded_frame_ms": 7200.0,
+      "difference_ms": 0.0
+    },
+    {
+      "rep": 2,
+      "target_peak_ms": 11200,
+      "decoded_frame_ms": 11200.000000000002,
+      "difference_ms": 1.8189894035458565e-12
+    },
+    {
+      "rep": 3,
+      "target_peak_ms": 15550,
+      "decoded_frame_ms": 15400.0,
+      "difference_ms": -150.0
+    },
+    {
+      "rep": 4,
+      "target_peak_ms": 19600,
+      "decoded_frame_ms": 19600.0,
+      "difference_ms": 0.0
+    },
+    {
+      "rep": 5,
+      "target_peak_ms": 24851,
+      "decoded_frame_ms": 24701.0,
+      "difference_ms": -150.0
+    },
+    {
+      "rep": 6,
+      "target_peak_ms": 28201,
+      "decoded_frame_ms": 28051.000000000004,
+      "difference_ms": -149.99999999999636
+    },
+    {
+      "rep": 7,
+      "target_peak_ms": 32101,
+      "decoded_frame_ms": 31951.0,
+      "difference_ms": -150.0
+    },
+    {
+      "rep": 8,
+      "target_peak_ms": 36001,
+      "decoded_frame_ms": 35851.0,
+      "difference_ms": -150.0
+    }
+  ],
+  "scope": "One planned mixed phone set; intended protocol first four normal and last four shortened. Not a population accuracy claim. Unknown eighth result retained; no model or margins changed.",
+  "visual_findings": "Peak-frame review confirms first four near-full overhead extensions and four visibly shortened upward presses. Eighth is visibly shortened but retained UNKNOWN because its score is inside the fixed uncertainty band; tracking remained clear.",
+  "physical_count_evidence": "Eight distinct complete up-and-return cycles reproduce in native replay, with matching per-rep video peaks; no added count at Finish.",
+  "assessment_coverage": {
+    "assessed": 7,
+    "counted": 8,
+    "fraction": 0.875,
+    "normal_reps_with_no_issue_observed": 4,
+    "shortened_reps_flagged": 3,
+    "shortened_reps_unassessed": 1,
+    "normal_reps_falsely_corrected": 0
+  },
+  "do_not_claim": "Do not describe all four shortened presses as detected or give eight-of-eight final form-classification accuracy. This is one phone set, with seven assessed outcomes and one uncertainty."
+}

@@ -1,0 +1,78 @@
+{
+  "checkpoint": "issue-specific-summary-features-v1",
+  "created_at_utc": "2026-10-05T21:09:53.303408+00:00",
+  "tests": {
+    "tests": 65,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "test_xml_sha256": "55619340efa2b7117cb7f58107b83286954d1ab0ccdaa68e1449f96298cab10b",
+  "report_sha256": "8f9a495580944b5eec67af532d6198b3d67ce0312db42bf6101671f01916aeba",
+  "heads": [
+    {
+      "issue": "incomplete_extension",
+      "fit_unique_reps": 272,
+      "fit_channel_views": 544,
+      "fit_total_sample_weight": 272.0,
+      "numeric_export_parity_predictions": 711,
+      "artifact_sha256": "1900673957fbb67626280f95214b38b1b5d2338a254efd6b6d85a6e475502fc3"
+    },
+    {
+      "issue": "upper_arm_movement",
+      "fit_unique_reps": 280,
+      "fit_channel_views": 560,
+      "fit_total_sample_weight": 280.0,
+      "numeric_export_parity_predictions": 727,
+      "artifact_sha256": "fe0ecd555392660fd0e6fcb9662ba0695ad5537562d75b047d7e7a75c439e6b7"
+    }
+  ],
+  "training_union_unique_reps": 400,
+  "training_shared_correct_reps": 152,
+  "independent_weighted_normalizer_recalculation": "passed",
+  "config_fixed_before_fit_sha256": "7de2c971cfd06982156c54d9835f9c1e76d0df06af49c9070dec0dca79942fee",
+  "original_files_verified_unchanged": 149,
+  "android_files_identical_to_verified_v05_source_snapshot": 93,
+  "apk": {
+    "path": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\REP-AI-Curl-Coach-v0.5.apk",
+    "sha256": "03161da1ab4a86dc77ab6da04f6ac4886e68d532204998efa5abef5ee7a1e742",
+    "unchanged": true
+  },
+  "prior_models_inputs_and_frozen_preparation_unchanged": true,
+  "new_pose_extraction_or_model_grid_performed": false,
+  "android_parity_tested": false,
+  "independent_phone_validation_complete": false,
+  "mobile_deployment_approved": false,
+  "next_step": "Android feature/scoring parity, conservative integration, freeze build, fresh stationary-phone validation including left arm",
+  "snapshot_payload_hashes": {
+    "README.md": "19f3691aa876c0e68eb8c7c0daa3500eb47d4988be5edd356021f1e9c696f99d",
+    "docs/WORK_CHECKPOINT.md": "2a938b55aefd40d2e8f0c39a9de66ebec441c889bffe16875e033f4e98ca1777",
+    "docs/phone-transfer-diagnosis-2026-10-06.md": "863948de9a8ab44f7f1a77b533c59e3e47d1144cc9bf252e191b439394cdebac",
+    "docs/issue-model-training-checkpoint-2026-10-06.md": "6457989235934638bec1594fd3e585bdede4eac80c499298d0332c095095cfc6",
+    "docs/legacy-range-owner-confirmation-2026-10-06.json": "1e13753e023fe2afc0c131e99e5fcd15c593bb4926b531fe2f49a87142665690",
+    "ml/config/issue_feature_probe_v1.json": "7de2c971cfd06982156c54d9835f9c1e76d0df06af49c9070dec0dca79942fee",
+    "ml/config/single_arm_probe_v1.json": "408c52ca09acbd24a8ccf9228b1f4547e636280f930cd3d4d1f9052c7cd618dc",
+    "ml/pyproject.toml": "a34906d004f5af356a78431a41a040e6eb6edc7d80b1591a605ba83db08b07ed",
+    "ml/tools/diagnose_phone_transfer.py": "fbca3912f98e592507f6eeb202b5084e31dd13eeefa2d7f45c2b682f255d4155",
+    "ml/tools/probe_issue_features.py": "fbe8bfe894df55e2ed703f2efc9ced8ac7ca1f2a9d03f27b27f0cf2ffee4e01a",
+    "ml/src/repai_curl/__init__.py": "44b81775bf5c4758d694529fd465c2f6f6bafd9ffd3418860d8ead672d302e89",
+    "ml/src/repai_curl/issue_features.py": "bdfe1444af226799bdb7e2c82f2f7283b3a1620329dccf5e75b5e4f8fcd7a4f7",
+    "ml/src/repai_curl/single_arm_probe.py": "8862a5d43bc62cb1a18d1b0e713940c37a902f6a2c338c55408c46a0a994658d",
+    "ml/src/repai_curl/preprocessing.py": "75c25d81bb001c8543615a232c777fe87ab1c7616fca9356659fd4f15ad84cfd",
+    "ml/src/repai_curl/dataset.py": "13be57f1c9e34555d2f91ca7f03d0b021e0164cc2094b24d299d4dcea27d12ac",
+    "ml/tests/test_issue_features.py": "4240a3d328d571a366cdef9554a0913d112859e57775198fd91375d003b3f934",
+    "ml/data/development/issue-feature-probe-v1/incomplete_extension.json": "1900673957fbb67626280f95214b38b1b5d2338a254efd6b6d85a6e475502fc3",
+    "ml/data/development/issue-feature-probe-v1/incomplete_extension_fit_evaluation_manifest.json": "321db2450c12e80792e717275775ba604254e3d6e3f7a4b2f29db1737137a960",
+    "ml/data/development/issue-feature-probe-v1/report.json": "8f9a495580944b5eec67af532d6198b3d67ce0312db42bf6101671f01916aeba",
+    "ml/data/development/issue-feature-probe-v1/upper_arm_movement.json": "fe0ecd555392660fd0e6fcb9662ba0695ad5537562d75b047d7e7a75c439e6b7",
+    "ml/data/development/issue-feature-probe-v1/upper_arm_movement_fit_evaluation_manifest.json": "4b85ba0940a85e407d34751cefb05943cba99bea624ed9c5f8c69a47353d62d1",
+    "ml/data/development/phone-transfer-diagnosis-v1/report.json": "bdf2e3dee1795d4f6b050e06295359179dbfadcf488db2a3617fa0e66e4959a4",
+    "validation/python-tests.xml": "55619340efa2b7117cb7f58107b83286954d1ab0ccdaa68e1449f96298cab10b",
+    "work/verify_issue_model_checkpoint.py": "603911b0b30cc23e78036a8440390d18008655bef30dda5808b12ee86fb5fe84"
+  },
+  "snapshot": {
+    "path": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\issue-feature-probe-v1-checkpoint.zip",
+    "sha256": "092913594fbcd1ff87028d74b773886c9e3fabfbfac87e4259ab4f7e394ce9a6",
+    "all_payload_hashes_verified": true
+  }
+}

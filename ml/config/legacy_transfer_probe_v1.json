@@ -1,0 +1,21 @@
+{
+  "id": "legacy-stored-label-transfer-probe-v1",
+  "purpose": "Offline research predicting original stored session labels; no live coaching approval",
+  "model": "StandardScaler then LogisticRegression",
+  "C": 1.0,
+  "class_weight": "balanced",
+  "max_iter": 2500,
+  "random_state": 17,
+  "fit_partition": "development",
+  "evaluation_partition": "calibration",
+  "evaluation_status": "Previously explored legacy partition; not fresh final validation",
+  "features": ["elbow_angle", "right_elbow_angle", "left_shoulder_angle", "right_shoulder_angle"],
+  "positions": 32,
+  "phone_approximation": "Recorded normalized 2D angles, causal five-frame average over full session, then current resolved rep windows and time interpolation. No claim of original camera/segmentation parity.",
+  "deployable": false,
+  "phone_cases": [
+    {"file": "coach_right_1791218343448_3bb296ec-2289-4644-b256-fc366566d416.json", "owner_intent": "normal", "legacy_comparison_label": "correct"},
+    {"file": "coach_right_1791209828549_a6fd1588-153e-4c47-9958-f550f90d5ece.json", "owner_intent": "incomplete_extension", "legacy_comparison_label": null},
+    {"file": "coach_right_1791213405418_a1a6e76d-ad5d-4306-849d-ceb80d66e7a4.json", "owner_intent": "elbow_movement", "legacy_comparison_label": "elbow_moving"}
+  ]
+}

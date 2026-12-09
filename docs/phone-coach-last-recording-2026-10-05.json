@@ -1,0 +1,281 @@
+{
+  "schema_version": "curl-phone-coach-audit-v1",
+  "created_at_utc": "2026-10-05T10:44:38.625814+00:00",
+  "source_zip": "C:\\Users\\abdul\\Downloads\\5-10.1.zip",
+  "source_zip_sha256": "2a6f184b6861bcbedcc8f5944679acac8591e95dc4942f4625ec419c63e4b8f5",
+  "selected_entry": "coach_right_1791196184341_b9d97c66-e456-45f8-b0c1-699f64b734f6.json",
+  "selected_entry_sha256": "db15609d87cb5649eba46bb93bc95350c0ccd1b4450b7f1f0898d13d4ef35474",
+  "selection": "Latest started_at_epoch_ms across all JSON entries; older records not the target of this audit.",
+  "inventory": [
+    {
+      "entry": "arm_left_1790856428745_d609f968-f2d6-426a-9037-dac3196406c9.json",
+      "schema": "arm-check-v1",
+      "started_at_epoch_ms": 1790856428745,
+      "detected_reps": 8
+    },
+    {
+      "entry": "arm_right_1790855244855_df9558e3-309b-43d6-bd7d-84bf9835ecdd.json",
+      "schema": "arm-check-v1",
+      "started_at_epoch_ms": 1790855244855,
+      "detected_reps": 5
+    },
+    {
+      "entry": "arm_right_1790855575389_e243cbce-841a-4bd5-bebe-cec8251bcc45.json",
+      "schema": "arm-check-v1",
+      "started_at_epoch_ms": 1790855575389,
+      "detected_reps": 8
+    },
+    {
+      "entry": "arm_right_1790856363582_977d198e-f74a-4187-a113-8efc94f162ae.json",
+      "schema": "arm-check-v1",
+      "started_at_epoch_ms": 1790856363582,
+      "detected_reps": 0
+    },
+    {
+      "entry": "arm_right_1790858048381_0ef7dbe0-8e98-4e5d-9442-0c1db92aeb3b.json",
+      "schema": "arm-check-v1",
+      "started_at_epoch_ms": 1790858048381,
+      "detected_reps": 8
+    },
+    {
+      "entry": "coach_right_1791195419088_4881c57e-45d3-457b-8489-59fa56ddd7f8.json",
+      "schema": "curl-coach-v1",
+      "started_at_epoch_ms": 1791195419088,
+      "detected_reps": 1
+    },
+    {
+      "entry": "coach_right_1791195521251_33bb7c59-b4f7-4d24-b723-b55b897f0352.json",
+      "schema": "curl-coach-v1",
+      "started_at_epoch_ms": 1791195521251,
+      "detected_reps": 8
+    },
+    {
+      "entry": "coach_right_1791196184341_b9d97c66-e456-45f8-b0c1-699f64b734f6.json",
+      "schema": "curl-coach-v1",
+      "started_at_epoch_ms": 1791196184341,
+      "detected_reps": 8
+    }
+  ],
+  "session_id": "coach_right_1791196184341_b9d97c66-e456-45f8-b0c1-699f64b734f6",
+  "local_start": "2026-10-05T15:29:44.341000+05:00",
+  "device": {
+    "manufacturer": "vivo",
+    "model": "V2438",
+    "android_sdk": "35",
+    "app_version": "0.4-curl-coach-preview",
+    "camera": "rear",
+    "orientation": "portrait",
+    "pose_running_mode": "VIDEO_on_camera_worker",
+    "landmark_coordinate_space": "normalized_upright_rotated_bitmap",
+    "counting_geometry": "upright_pixel_scaled_angles"
+  },
+  "active_arm": "right",
+  "setup": "USER_CONFIRMED_SIDE_VIEW",
+  "owner_confirmation": {
+    "physical_reps": 8,
+    "intended_form": "normal",
+    "camera_support": "another_person_held_phone",
+    "finish_pressed_by": "another_person",
+    "voice_heard": true,
+    "spoken_words_confirmed": false,
+    "note": "Owner says phone was handed back after an unspecified delay; voice could not be understood at distance."
+  },
+  "counts": {
+    "app_detected": 8,
+    "owner_reported": 8,
+    "match": true
+  },
+  "tracking": {
+    "frames": 306,
+    "duration_seconds": 43.401,
+    "effective_samples_per_second": 7.027487845902169,
+    "quality_issue_counts": {
+      "none": 306
+    },
+    "median_gap_ms": 150,
+    "largest_gap_ms": 200,
+    "geometry_changes": 0,
+    "lowest_selected_joint_visibility": 0.9367809891700745
+  },
+  "outcomes": {
+    "incomplete_extension": {
+      "NOT_OBSERVED": 7,
+      "UNKNOWN": 1
+    },
+    "elbow_movement": {
+      "NOT_OBSERVED": 7,
+      "UNKNOWN": 1
+    }
+  },
+  "per_rep": [
+    {
+      "rep": 1,
+      "return_status": "RESOLVED",
+      "return_reason": "next_flexion",
+      "return_angle_degrees": 179.6145723019478,
+      "incomplete_extension": {
+        "reason": "no_clear_extension_shortfall",
+        "state": "NOT_OBSERVED"
+      },
+      "elbow_movement": {
+        "reason": "no_clear_upper_arm_movement",
+        "state": "NOT_OBSERVED"
+      },
+      "shoulder_robust_range_degrees": 4.374802695388688
+    },
+    {
+      "rep": 2,
+      "return_status": "RESOLVED",
+      "return_reason": "next_flexion",
+      "return_angle_degrees": 178.03574541889145,
+      "incomplete_extension": {
+        "reason": "no_clear_extension_shortfall",
+        "state": "NOT_OBSERVED"
+      },
+      "elbow_movement": {
+        "reason": "no_clear_upper_arm_movement",
+        "state": "NOT_OBSERVED"
+      },
+      "shoulder_robust_range_degrees": 2.4953387114192456
+    },
+    {
+      "rep": 3,
+      "return_status": "RESOLVED",
+      "return_reason": "next_flexion",
+      "return_angle_degrees": 173.065297397408,
+      "incomplete_extension": {
+        "reason": "no_clear_extension_shortfall",
+        "state": "NOT_OBSERVED"
+      },
+      "elbow_movement": {
+        "reason": "no_clear_upper_arm_movement",
+        "state": "NOT_OBSERVED"
+      },
+      "shoulder_robust_range_degrees": 4.81202383280773
+    },
+    {
+      "rep": 4,
+      "return_status": "RESOLVED",
+      "return_reason": "next_flexion",
+      "return_angle_degrees": 169.3457139801146,
+      "incomplete_extension": {
+        "reason": "no_clear_extension_shortfall",
+        "state": "NOT_OBSERVED"
+      },
+      "elbow_movement": {
+        "reason": "no_clear_upper_arm_movement",
+        "state": "NOT_OBSERVED"
+      },
+      "shoulder_robust_range_degrees": 3.03188186783834
+    },
+    {
+      "rep": 5,
+      "return_status": "RESOLVED",
+      "return_reason": "next_flexion",
+      "return_angle_degrees": 173.0364924836931,
+      "incomplete_extension": {
+        "reason": "no_clear_extension_shortfall",
+        "state": "NOT_OBSERVED"
+      },
+      "elbow_movement": {
+        "reason": "no_clear_upper_arm_movement",
+        "state": "NOT_OBSERVED"
+      },
+      "shoulder_robust_range_degrees": 3.5898997532902586
+    },
+    {
+      "rep": 6,
+      "return_status": "RESOLVED",
+      "return_reason": "next_flexion",
+      "return_angle_degrees": 174.00683793876212,
+      "incomplete_extension": {
+        "reason": "no_clear_extension_shortfall",
+        "state": "NOT_OBSERVED"
+      },
+      "elbow_movement": {
+        "reason": "no_clear_upper_arm_movement",
+        "state": "NOT_OBSERVED"
+      },
+      "shoulder_robust_range_degrees": 4.119195622273716
+    },
+    {
+      "rep": 7,
+      "return_status": "RESOLVED",
+      "return_reason": "next_flexion",
+      "return_angle_degrees": 179.79740544352293,
+      "incomplete_extension": {
+        "reason": "no_clear_extension_shortfall",
+        "state": "NOT_OBSERVED"
+      },
+      "elbow_movement": {
+        "reason": "no_clear_upper_arm_movement",
+        "state": "NOT_OBSERVED"
+      },
+      "shoulder_robust_range_degrees": 3.176487745857008
+    },
+    {
+      "rep": 8,
+      "return_status": "UNKNOWN",
+      "return_reason": "return_not_settled",
+      "return_angle_degrees": null,
+      "incomplete_extension": {
+        "reason": "return_unresolved",
+        "state": "UNKNOWN"
+      },
+      "elbow_movement": {
+        "reason": "return_unresolved",
+        "state": "UNKNOWN"
+      },
+      "shoulder_robust_range_degrees": null
+    }
+  ],
+  "ending": {
+    "reason": "manual_finish",
+    "unfinished_cycle_at_end": false,
+    "last_frame_age_ms": 256,
+    "seconds_after_eighth_count": 2.406,
+    "last_ema_window": [
+      [
+        54106186,
+        168.77545615597802
+      ],
+      [
+        54106336,
+        170.68438359829298
+      ],
+      [
+        54106486,
+        172.17523015579135
+      ],
+      [
+        54106686,
+        171.5286695053997
+      ]
+    ],
+    "last_ema_window_span_ms": 500,
+    "last_ema_window_range_degrees": 3.399773999813334,
+    "final_ema_angle_degrees": 171.5286695053997,
+    "pending_peak_degrees": 175.5237024614607,
+    "pending_peak_timestamp_ms": 54104236,
+    "peak_minus_final_degrees": 3.9950329560609816,
+    "stability_tolerance_degrees": 3.0,
+    "failed_conditions": [
+      "recent_window_range",
+      "distance_from_pending_peak"
+    ]
+  },
+  "verification": [
+    "Independent EMA reconstruction matches all eight stored observer endpoints.",
+    "Every resolved measurement window exactly matches this session raw observations through resolved return timestamp.",
+    "Selected-arm/session identities consistent for all eight results."
+  ],
+  "conclusions": [
+    "Count matches owner-reported eight physical normal reps in this one trial.",
+    "No targeted errors flagged on seven assessed reps; eighth remained unknown.",
+    "Both final stability conditions fail slightly; fresh tracking was available.",
+    "Handheld capture means fixed-tripod coaching validation remains pending.",
+    "Cannot determine from JSON whether endpoint variation came from physical movement, camera movement or pose-estimation noise.",
+    "No direct evidence yet for live error detection sensitivity, broad accuracy, or exact voice playback."
+  ],
+  "next_step": "Repeat one normal eight-rep right-arm set with phone fixed on tripod; keep framing still while another person presses Finish, raise media volume and export latest recording."
+}

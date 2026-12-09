@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">REP-AI Curl</string>
+
+    <!-- REP-AI Dataset Recorder — additive UI strings (UI-only) -->
+    <string name="rep_chip">INTERNAL DATASET TOOL</string>
+    <string name="rep_header_title">REP-AI Dataset Recorder</string>
+    <string name="rep_header_subtitle">Temporal Biomechanical Data Collection</string>
+    <string name="rep_section_status">Session Status</string>
+    <string name="rep_section_exercise">Exercise</string>
+    <string name="rep_section_label">Recording Label</string>
+    <string name="rep_target_reps">Target reps: 8</string>
+    <string name="rep_btn_squat">Squat</string>
+    <string name="rep_btn_bicep">Bicep Curl</string>
+    <string name="rep_btn_shoulder">Shoulder Press</string>
+    <string name="rep_btn_stop">Stop Session</string>
+    <string name="rep_footer">Capturing temporal motion data for TCN training</string>
+    <string name="rep_status_exercise_default">Exercise: Squat</string>
+    <string name="rep_status_label_default">Label: correct</string>
+    <string name="rep_status_value_default">Status: Ready</string>
+    <string name="rep_badge_default">Recording</string>
+    <string name="rep_badge_subtitle">Temporal data capture active</string>
+</resources>

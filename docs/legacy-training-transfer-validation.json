@@ -1,0 +1,30 @@
+{
+  "checkpoint": "Legacy training/transfer v1",
+  "created_at_utc": "2026-10-05T17:39:31.551161+00:00",
+  "tests": {
+    "tests": 37,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "test_xml_sha256": "422b1766dc54a0a8860b303920893575eeac817f22c315c72e8931950b6704a3",
+  "source_fingerprint": "02bb357f3e9b72738b6a633a42232672978b20c1c13fb50995145387c44d67c4",
+  "report_sha256": "4ecb5f6a6e01de31101032360fd13b361814a16e745f83e2b97253ed6aef2545",
+  "model_artifact": {
+    "path": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\ml\\data\\development\\legacy-transfer-v1\\experimental_stored_label_model.npz",
+    "sha256": "35074178cdc9a6c115407d5603588fab8230e73ef641cf00517703f3ec38af12",
+    "offline_prediction_parity": "passed",
+    "deployable": false,
+    "android_parity_tested": false
+  },
+  "fit_manifest_sha256": "e461e406787ba176e9aeb503055064ee649e2d81221835005a7dee044fcd43be",
+  "code_sha256": {
+    "tools\\probe_legacy_transfer.py": "dfb1ece4bb58f680ab25325a987ba752367033608f7a6f8bf0681f4fe2811e8c",
+    "src\\repai_curl\\legacy_transfer.py": "1150443bdea1067131af71060b30beb8b7f4b9d0741994999b9842f7255b4f79",
+    "src\\repai_curl\\preprocessing.py": "75c25d81bb001c8543615a232c777fe87ab1c7616fca9356659fd4f15ad84cfd"
+  },
+  "originals_and_frozen_preparation_unchanged": true,
+  "mobile_deployment_approved": false,
+  "apk_changed": false,
+  "owner_partial_range_intent": "Clarification requested; pending. No automatic label mapping."
+}

@@ -1,0 +1,7 @@
+# Isolated Python 3.10 environment; avoids changing the existing ML environment.
+mediapipe==0.10.14
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+jax==0.4.30
+jaxlib==0.4.30
+matplotlib==3.10.3

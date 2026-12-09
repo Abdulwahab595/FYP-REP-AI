@@ -1,0 +1,3200 @@
+{
+  "schema_version": "shoulder-model-comparison-v1",
+  "selection_policy": [
+    "maximum validation recording-balanced macro F1",
+    "minimum validation false corrections on intended-correct reps",
+    "maximum training grouped-CV pooled recording-balanced macro F1",
+    "fewest input features",
+    "fixed candidate preference order"
+  ],
+  "validation_examples": 49,
+  "test_used_for_selection": false,
+  "selected_candidate": "lr_avg_extension",
+  "candidates": [
+    {
+      "candidate": {
+        "id": "lr_avg_extension",
+        "kind": "logistic_regression",
+        "features": [
+          "avg_elbow_p90_deg"
+        ],
+        "C": 1.0
+      },
+      "preference_index": 0,
+      "fit_recordings": [
+        "correct__10",
+        "correct__11",
+        "correct__14",
+        "correct__16",
+        "correct__17",
+        "correct__4",
+        "correct__6",
+        "correct__7",
+        "correct__9",
+        "incomplete_range__18",
+        "incomplete_range__20",
+        "incomplete_range__21",
+        "incomplete_range__24",
+        "incomplete_range__27",
+        "incomplete_range__28",
+        "incomplete_range__29"
+      ],
+      "fit_examples": 129,
+      "validation_metrics": {
+        "examples": 49,
+        "recordings": 6,
+        "positive_class": "incomplete_overhead_extension",
+        "confusion_matrix_labels": [
+          "correct_extension",
+          "incomplete_overhead_extension"
+        ],
+        "confusion_matrix_rows": "intended_label",
+        "confusion_matrix_columns": "prediction",
+        "confusion_matrix": [
+          [
+            25,
+            0
+          ],
+          [
+            0,
+            24
+          ]
+        ],
+        "accuracy": 1.0,
+        "incomplete_precision": 1.0,
+        "incomplete_recall": 1.0,
+        "incomplete_f1": 1.0,
+        "macro_f1": 1.0,
+        "recording_balanced_macro_f1": 1.0,
+        "mean_recording_accuracy": 1.0,
+        "false_corrections": 0,
+        "missed_incomplete_reps": 0,
+        "per_recording": [
+          {
+            "recording_id": "correct__12",
+            "examples": 8,
+            "target": 0,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "correct__3",
+            "examples": 9,
+            "target": 0,
+            "correct_predictions": 9,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "correct__8",
+            "examples": 8,
+            "target": 0,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__19",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__26",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__31",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          }
+        ]
+      },
+      "grouped_cv": {
+        "split_unit": "original_recording_sha256",
+        "folds": [
+          {
+            "fold": 1,
+            "fit_recordings": [
+              "correct__10",
+              "correct__14",
+              "correct__17",
+              "correct__4",
+              "correct__6",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "check_recordings": [
+              "correct__11",
+              "correct__16",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18"
+            ],
+            "metrics": {
+              "examples": 41,
+              "recordings": 5,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  33,
+                  0
+                ],
+                [
+                  0,
+                  8
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__11",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__16",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__7",
+                  "examples": 9,
+                  "target": 0,
+                  "correct_predictions": 9,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__9",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__18",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          },
+          {
+            "fold": 2,
+            "fit_recordings": [
+              "correct__10",
+              "correct__11",
+              "correct__14",
+              "correct__16",
+              "correct__17",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "check_recordings": [
+              "correct__4",
+              "correct__6",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27"
+            ],
+            "metrics": {
+              "examples": 48,
+              "recordings": 6,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  16,
+                  0
+                ],
+                [
+                  0,
+                  32
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__4",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__6",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__20",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__21",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__24",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__27",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          },
+          {
+            "fold": 3,
+            "fit_recordings": [
+              "correct__11",
+              "correct__16",
+              "correct__4",
+              "correct__6",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27"
+            ],
+            "check_recordings": [
+              "correct__10",
+              "correct__14",
+              "correct__17",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "metrics": {
+              "examples": 40,
+              "recordings": 5,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  24,
+                  0
+                ],
+                [
+                  0,
+                  16
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__10",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__14",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__17",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__28",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__29",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          }
+        ],
+        "pooled_oof_metrics": {
+          "examples": 129,
+          "recordings": 16,
+          "positive_class": "incomplete_overhead_extension",
+          "confusion_matrix_labels": [
+            "correct_extension",
+            "incomplete_overhead_extension"
+          ],
+          "confusion_matrix_rows": "intended_label",
+          "confusion_matrix_columns": "prediction",
+          "confusion_matrix": [
+            [
+              73,
+              0
+            ],
+            [
+              0,
+              56
+            ]
+          ],
+          "accuracy": 1.0,
+          "incomplete_precision": 1.0,
+          "incomplete_recall": 1.0,
+          "incomplete_f1": 1.0,
+          "macro_f1": 1.0,
+          "recording_balanced_macro_f1": 1.0,
+          "mean_recording_accuracy": 1.0,
+          "false_corrections": 0,
+          "missed_incomplete_reps": 0,
+          "per_recording": [
+            {
+              "recording_id": "correct__10",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__11",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__14",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__16",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__17",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__4",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__6",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__7",
+              "examples": 9,
+              "target": 0,
+              "correct_predictions": 9,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__9",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__18",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__20",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__21",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__24",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__27",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__28",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__29",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "candidate": {
+        "id": "lr_worst_arm_extension",
+        "kind": "logistic_regression",
+        "features": [
+          "worst_arm_elbow_p90_deg"
+        ],
+        "C": 1.0
+      },
+      "preference_index": 1,
+      "fit_recordings": [
+        "correct__10",
+        "correct__11",
+        "correct__14",
+        "correct__16",
+        "correct__17",
+        "correct__4",
+        "correct__6",
+        "correct__7",
+        "correct__9",
+        "incomplete_range__18",
+        "incomplete_range__20",
+        "incomplete_range__21",
+        "incomplete_range__24",
+        "incomplete_range__27",
+        "incomplete_range__28",
+        "incomplete_range__29"
+      ],
+      "fit_examples": 129,
+      "validation_metrics": {
+        "examples": 49,
+        "recordings": 6,
+        "positive_class": "incomplete_overhead_extension",
+        "confusion_matrix_labels": [
+          "correct_extension",
+          "incomplete_overhead_extension"
+        ],
+        "confusion_matrix_rows": "intended_label",
+        "confusion_matrix_columns": "prediction",
+        "confusion_matrix": [
+          [
+            25,
+            0
+          ],
+          [
+            0,
+            24
+          ]
+        ],
+        "accuracy": 1.0,
+        "incomplete_precision": 1.0,
+        "incomplete_recall": 1.0,
+        "incomplete_f1": 1.0,
+        "macro_f1": 1.0,
+        "recording_balanced_macro_f1": 1.0,
+        "mean_recording_accuracy": 1.0,
+        "false_corrections": 0,
+        "missed_incomplete_reps": 0,
+        "per_recording": [
+          {
+            "recording_id": "correct__12",
+            "examples": 8,
+            "target": 0,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "correct__3",
+            "examples": 9,
+            "target": 0,
+            "correct_predictions": 9,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "correct__8",
+            "examples": 8,
+            "target": 0,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__19",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__26",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__31",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          }
+        ]
+      },
+      "grouped_cv": {
+        "split_unit": "original_recording_sha256",
+        "folds": [
+          {
+            "fold": 1,
+            "fit_recordings": [
+              "correct__10",
+              "correct__14",
+              "correct__17",
+              "correct__4",
+              "correct__6",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "check_recordings": [
+              "correct__11",
+              "correct__16",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18"
+            ],
+            "metrics": {
+              "examples": 41,
+              "recordings": 5,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  33,
+                  0
+                ],
+                [
+                  0,
+                  8
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__11",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__16",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__7",
+                  "examples": 9,
+                  "target": 0,
+                  "correct_predictions": 9,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__9",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__18",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          },
+          {
+            "fold": 2,
+            "fit_recordings": [
+              "correct__10",
+              "correct__11",
+              "correct__14",
+              "correct__16",
+              "correct__17",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "check_recordings": [
+              "correct__4",
+              "correct__6",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27"
+            ],
+            "metrics": {
+              "examples": 48,
+              "recordings": 6,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  16,
+                  0
+                ],
+                [
+                  0,
+                  32
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__4",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__6",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__20",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__21",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__24",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__27",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          },
+          {
+            "fold": 3,
+            "fit_recordings": [
+              "correct__11",
+              "correct__16",
+              "correct__4",
+              "correct__6",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27"
+            ],
+            "check_recordings": [
+              "correct__10",
+              "correct__14",
+              "correct__17",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "metrics": {
+              "examples": 40,
+              "recordings": 5,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  24,
+                  0
+                ],
+                [
+                  0,
+                  16
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__10",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__14",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__17",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__28",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__29",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          }
+        ],
+        "pooled_oof_metrics": {
+          "examples": 129,
+          "recordings": 16,
+          "positive_class": "incomplete_overhead_extension",
+          "confusion_matrix_labels": [
+            "correct_extension",
+            "incomplete_overhead_extension"
+          ],
+          "confusion_matrix_rows": "intended_label",
+          "confusion_matrix_columns": "prediction",
+          "confusion_matrix": [
+            [
+              73,
+              0
+            ],
+            [
+              0,
+              56
+            ]
+          ],
+          "accuracy": 1.0,
+          "incomplete_precision": 1.0,
+          "incomplete_recall": 1.0,
+          "incomplete_f1": 1.0,
+          "macro_f1": 1.0,
+          "recording_balanced_macro_f1": 1.0,
+          "mean_recording_accuracy": 1.0,
+          "false_corrections": 0,
+          "missed_incomplete_reps": 0,
+          "per_recording": [
+            {
+              "recording_id": "correct__10",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__11",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__14",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__16",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__17",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__4",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__6",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__7",
+              "examples": 9,
+              "target": 0,
+              "correct_predictions": 9,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__9",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__18",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__20",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__21",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__24",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__27",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__28",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__29",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "candidate": {
+        "id": "lr_both_arms",
+        "kind": "logistic_regression",
+        "features": [
+          "left_elbow_p90_deg",
+          "right_elbow_p90_deg"
+        ],
+        "C": 1.0
+      },
+      "preference_index": 2,
+      "fit_recordings": [
+        "correct__10",
+        "correct__11",
+        "correct__14",
+        "correct__16",
+        "correct__17",
+        "correct__4",
+        "correct__6",
+        "correct__7",
+        "correct__9",
+        "incomplete_range__18",
+        "incomplete_range__20",
+        "incomplete_range__21",
+        "incomplete_range__24",
+        "incomplete_range__27",
+        "incomplete_range__28",
+        "incomplete_range__29"
+      ],
+      "fit_examples": 129,
+      "validation_metrics": {
+        "examples": 49,
+        "recordings": 6,
+        "positive_class": "incomplete_overhead_extension",
+        "confusion_matrix_labels": [
+          "correct_extension",
+          "incomplete_overhead_extension"
+        ],
+        "confusion_matrix_rows": "intended_label",
+        "confusion_matrix_columns": "prediction",
+        "confusion_matrix": [
+          [
+            25,
+            0
+          ],
+          [
+            0,
+            24
+          ]
+        ],
+        "accuracy": 1.0,
+        "incomplete_precision": 1.0,
+        "incomplete_recall": 1.0,
+        "incomplete_f1": 1.0,
+        "macro_f1": 1.0,
+        "recording_balanced_macro_f1": 1.0,
+        "mean_recording_accuracy": 1.0,
+        "false_corrections": 0,
+        "missed_incomplete_reps": 0,
+        "per_recording": [
+          {
+            "recording_id": "correct__12",
+            "examples": 8,
+            "target": 0,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "correct__3",
+            "examples": 9,
+            "target": 0,
+            "correct_predictions": 9,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "correct__8",
+            "examples": 8,
+            "target": 0,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__19",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__26",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__31",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          }
+        ]
+      },
+      "grouped_cv": {
+        "split_unit": "original_recording_sha256",
+        "folds": [
+          {
+            "fold": 1,
+            "fit_recordings": [
+              "correct__10",
+              "correct__14",
+              "correct__17",
+              "correct__4",
+              "correct__6",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "check_recordings": [
+              "correct__11",
+              "correct__16",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18"
+            ],
+            "metrics": {
+              "examples": 41,
+              "recordings": 5,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  33,
+                  0
+                ],
+                [
+                  0,
+                  8
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__11",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__16",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__7",
+                  "examples": 9,
+                  "target": 0,
+                  "correct_predictions": 9,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__9",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__18",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          },
+          {
+            "fold": 2,
+            "fit_recordings": [
+              "correct__10",
+              "correct__11",
+              "correct__14",
+              "correct__16",
+              "correct__17",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "check_recordings": [
+              "correct__4",
+              "correct__6",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27"
+            ],
+            "metrics": {
+              "examples": 48,
+              "recordings": 6,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  16,
+                  0
+                ],
+                [
+                  0,
+                  32
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__4",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__6",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__20",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__21",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__24",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__27",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          },
+          {
+            "fold": 3,
+            "fit_recordings": [
+              "correct__11",
+              "correct__16",
+              "correct__4",
+              "correct__6",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27"
+            ],
+            "check_recordings": [
+              "correct__10",
+              "correct__14",
+              "correct__17",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "metrics": {
+              "examples": 40,
+              "recordings": 5,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  24,
+                  0
+                ],
+                [
+                  0,
+                  16
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__10",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__14",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__17",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__28",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__29",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          }
+        ],
+        "pooled_oof_metrics": {
+          "examples": 129,
+          "recordings": 16,
+          "positive_class": "incomplete_overhead_extension",
+          "confusion_matrix_labels": [
+            "correct_extension",
+            "incomplete_overhead_extension"
+          ],
+          "confusion_matrix_rows": "intended_label",
+          "confusion_matrix_columns": "prediction",
+          "confusion_matrix": [
+            [
+              73,
+              0
+            ],
+            [
+              0,
+              56
+            ]
+          ],
+          "accuracy": 1.0,
+          "incomplete_precision": 1.0,
+          "incomplete_recall": 1.0,
+          "incomplete_f1": 1.0,
+          "macro_f1": 1.0,
+          "recording_balanced_macro_f1": 1.0,
+          "mean_recording_accuracy": 1.0,
+          "false_corrections": 0,
+          "missed_incomplete_reps": 0,
+          "per_recording": [
+            {
+              "recording_id": "correct__10",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__11",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__14",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__16",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__17",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__4",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__6",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__7",
+              "examples": 9,
+              "target": 0,
+              "correct_predictions": 9,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__9",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__18",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__20",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__21",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__24",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__27",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__28",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__29",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "candidate": {
+        "id": "lr_extension_rom_shoulder",
+        "kind": "logistic_regression",
+        "features": [
+          "avg_elbow_p90_deg",
+          "avg_elbow_rom_p90_p10_deg",
+          "avg_shoulder_p90_deg"
+        ],
+        "C": 1.0
+      },
+      "preference_index": 3,
+      "fit_recordings": [
+        "correct__10",
+        "correct__11",
+        "correct__14",
+        "correct__16",
+        "correct__17",
+        "correct__4",
+        "correct__6",
+        "correct__7",
+        "correct__9",
+        "incomplete_range__18",
+        "incomplete_range__20",
+        "incomplete_range__21",
+        "incomplete_range__24",
+        "incomplete_range__27",
+        "incomplete_range__28",
+        "incomplete_range__29"
+      ],
+      "fit_examples": 129,
+      "validation_metrics": {
+        "examples": 49,
+        "recordings": 6,
+        "positive_class": "incomplete_overhead_extension",
+        "confusion_matrix_labels": [
+          "correct_extension",
+          "incomplete_overhead_extension"
+        ],
+        "confusion_matrix_rows": "intended_label",
+        "confusion_matrix_columns": "prediction",
+        "confusion_matrix": [
+          [
+            25,
+            0
+          ],
+          [
+            0,
+            24
+          ]
+        ],
+        "accuracy": 1.0,
+        "incomplete_precision": 1.0,
+        "incomplete_recall": 1.0,
+        "incomplete_f1": 1.0,
+        "macro_f1": 1.0,
+        "recording_balanced_macro_f1": 1.0,
+        "mean_recording_accuracy": 1.0,
+        "false_corrections": 0,
+        "missed_incomplete_reps": 0,
+        "per_recording": [
+          {
+            "recording_id": "correct__12",
+            "examples": 8,
+            "target": 0,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "correct__3",
+            "examples": 9,
+            "target": 0,
+            "correct_predictions": 9,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "correct__8",
+            "examples": 8,
+            "target": 0,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__19",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__26",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__31",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          }
+        ]
+      },
+      "grouped_cv": {
+        "split_unit": "original_recording_sha256",
+        "folds": [
+          {
+            "fold": 1,
+            "fit_recordings": [
+              "correct__10",
+              "correct__14",
+              "correct__17",
+              "correct__4",
+              "correct__6",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "check_recordings": [
+              "correct__11",
+              "correct__16",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18"
+            ],
+            "metrics": {
+              "examples": 41,
+              "recordings": 5,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  33,
+                  0
+                ],
+                [
+                  0,
+                  8
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__11",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__16",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__7",
+                  "examples": 9,
+                  "target": 0,
+                  "correct_predictions": 9,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__9",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__18",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          },
+          {
+            "fold": 2,
+            "fit_recordings": [
+              "correct__10",
+              "correct__11",
+              "correct__14",
+              "correct__16",
+              "correct__17",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "check_recordings": [
+              "correct__4",
+              "correct__6",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27"
+            ],
+            "metrics": {
+              "examples": 48,
+              "recordings": 6,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  16,
+                  0
+                ],
+                [
+                  0,
+                  32
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__4",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__6",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__20",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__21",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__24",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__27",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          },
+          {
+            "fold": 3,
+            "fit_recordings": [
+              "correct__11",
+              "correct__16",
+              "correct__4",
+              "correct__6",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27"
+            ],
+            "check_recordings": [
+              "correct__10",
+              "correct__14",
+              "correct__17",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "metrics": {
+              "examples": 40,
+              "recordings": 5,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  24,
+                  0
+                ],
+                [
+                  0,
+                  16
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__10",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__14",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__17",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__28",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__29",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          }
+        ],
+        "pooled_oof_metrics": {
+          "examples": 129,
+          "recordings": 16,
+          "positive_class": "incomplete_overhead_extension",
+          "confusion_matrix_labels": [
+            "correct_extension",
+            "incomplete_overhead_extension"
+          ],
+          "confusion_matrix_rows": "intended_label",
+          "confusion_matrix_columns": "prediction",
+          "confusion_matrix": [
+            [
+              73,
+              0
+            ],
+            [
+              0,
+              56
+            ]
+          ],
+          "accuracy": 1.0,
+          "incomplete_precision": 1.0,
+          "incomplete_recall": 1.0,
+          "incomplete_f1": 1.0,
+          "macro_f1": 1.0,
+          "recording_balanced_macro_f1": 1.0,
+          "mean_recording_accuracy": 1.0,
+          "false_corrections": 0,
+          "missed_incomplete_reps": 0,
+          "per_recording": [
+            {
+              "recording_id": "correct__10",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__11",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__14",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__16",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__17",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__4",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__6",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__7",
+              "examples": 9,
+              "target": 0,
+              "correct_predictions": 9,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__9",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__18",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__20",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__21",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__24",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__27",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__28",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__29",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "candidate": {
+        "id": "linear_svm_avg_extension",
+        "kind": "linear_svm",
+        "features": [
+          "avg_elbow_p90_deg"
+        ],
+        "C": 1.0
+      },
+      "preference_index": 4,
+      "fit_recordings": [
+        "correct__10",
+        "correct__11",
+        "correct__14",
+        "correct__16",
+        "correct__17",
+        "correct__4",
+        "correct__6",
+        "correct__7",
+        "correct__9",
+        "incomplete_range__18",
+        "incomplete_range__20",
+        "incomplete_range__21",
+        "incomplete_range__24",
+        "incomplete_range__27",
+        "incomplete_range__28",
+        "incomplete_range__29"
+      ],
+      "fit_examples": 129,
+      "validation_metrics": {
+        "examples": 49,
+        "recordings": 6,
+        "positive_class": "incomplete_overhead_extension",
+        "confusion_matrix_labels": [
+          "correct_extension",
+          "incomplete_overhead_extension"
+        ],
+        "confusion_matrix_rows": "intended_label",
+        "confusion_matrix_columns": "prediction",
+        "confusion_matrix": [
+          [
+            25,
+            0
+          ],
+          [
+            0,
+            24
+          ]
+        ],
+        "accuracy": 1.0,
+        "incomplete_precision": 1.0,
+        "incomplete_recall": 1.0,
+        "incomplete_f1": 1.0,
+        "macro_f1": 1.0,
+        "recording_balanced_macro_f1": 1.0,
+        "mean_recording_accuracy": 1.0,
+        "false_corrections": 0,
+        "missed_incomplete_reps": 0,
+        "per_recording": [
+          {
+            "recording_id": "correct__12",
+            "examples": 8,
+            "target": 0,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "correct__3",
+            "examples": 9,
+            "target": 0,
+            "correct_predictions": 9,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "correct__8",
+            "examples": 8,
+            "target": 0,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__19",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__26",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__31",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          }
+        ]
+      },
+      "grouped_cv": {
+        "split_unit": "original_recording_sha256",
+        "folds": [
+          {
+            "fold": 1,
+            "fit_recordings": [
+              "correct__10",
+              "correct__14",
+              "correct__17",
+              "correct__4",
+              "correct__6",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "check_recordings": [
+              "correct__11",
+              "correct__16",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18"
+            ],
+            "metrics": {
+              "examples": 41,
+              "recordings": 5,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  33,
+                  0
+                ],
+                [
+                  0,
+                  8
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__11",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__16",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__7",
+                  "examples": 9,
+                  "target": 0,
+                  "correct_predictions": 9,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__9",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__18",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          },
+          {
+            "fold": 2,
+            "fit_recordings": [
+              "correct__10",
+              "correct__11",
+              "correct__14",
+              "correct__16",
+              "correct__17",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "check_recordings": [
+              "correct__4",
+              "correct__6",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27"
+            ],
+            "metrics": {
+              "examples": 48,
+              "recordings": 6,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  16,
+                  0
+                ],
+                [
+                  0,
+                  32
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__4",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__6",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__20",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__21",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__24",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__27",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          },
+          {
+            "fold": 3,
+            "fit_recordings": [
+              "correct__11",
+              "correct__16",
+              "correct__4",
+              "correct__6",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27"
+            ],
+            "check_recordings": [
+              "correct__10",
+              "correct__14",
+              "correct__17",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "metrics": {
+              "examples": 40,
+              "recordings": 5,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  24,
+                  0
+                ],
+                [
+                  0,
+                  16
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__10",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__14",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__17",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__28",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__29",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          }
+        ],
+        "pooled_oof_metrics": {
+          "examples": 129,
+          "recordings": 16,
+          "positive_class": "incomplete_overhead_extension",
+          "confusion_matrix_labels": [
+            "correct_extension",
+            "incomplete_overhead_extension"
+          ],
+          "confusion_matrix_rows": "intended_label",
+          "confusion_matrix_columns": "prediction",
+          "confusion_matrix": [
+            [
+              73,
+              0
+            ],
+            [
+              0,
+              56
+            ]
+          ],
+          "accuracy": 1.0,
+          "incomplete_precision": 1.0,
+          "incomplete_recall": 1.0,
+          "incomplete_f1": 1.0,
+          "macro_f1": 1.0,
+          "recording_balanced_macro_f1": 1.0,
+          "mean_recording_accuracy": 1.0,
+          "false_corrections": 0,
+          "missed_incomplete_reps": 0,
+          "per_recording": [
+            {
+              "recording_id": "correct__10",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__11",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__14",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__16",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__17",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__4",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__6",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__7",
+              "examples": 9,
+              "target": 0,
+              "correct_predictions": 9,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__9",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__18",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__20",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__21",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__24",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__27",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__28",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__29",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "candidate": {
+        "id": "tree_avg_extension",
+        "kind": "decision_tree",
+        "features": [
+          "avg_elbow_p90_deg"
+        ],
+        "max_depth": 1,
+        "minimum_leaf_record_equivalent": 2
+      },
+      "preference_index": 5,
+      "fit_recordings": [
+        "correct__10",
+        "correct__11",
+        "correct__14",
+        "correct__16",
+        "correct__17",
+        "correct__4",
+        "correct__6",
+        "correct__7",
+        "correct__9",
+        "incomplete_range__18",
+        "incomplete_range__20",
+        "incomplete_range__21",
+        "incomplete_range__24",
+        "incomplete_range__27",
+        "incomplete_range__28",
+        "incomplete_range__29"
+      ],
+      "fit_examples": 129,
+      "validation_metrics": {
+        "examples": 49,
+        "recordings": 6,
+        "positive_class": "incomplete_overhead_extension",
+        "confusion_matrix_labels": [
+          "correct_extension",
+          "incomplete_overhead_extension"
+        ],
+        "confusion_matrix_rows": "intended_label",
+        "confusion_matrix_columns": "prediction",
+        "confusion_matrix": [
+          [
+            25,
+            0
+          ],
+          [
+            0,
+            24
+          ]
+        ],
+        "accuracy": 1.0,
+        "incomplete_precision": 1.0,
+        "incomplete_recall": 1.0,
+        "incomplete_f1": 1.0,
+        "macro_f1": 1.0,
+        "recording_balanced_macro_f1": 1.0,
+        "mean_recording_accuracy": 1.0,
+        "false_corrections": 0,
+        "missed_incomplete_reps": 0,
+        "per_recording": [
+          {
+            "recording_id": "correct__12",
+            "examples": 8,
+            "target": 0,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "correct__3",
+            "examples": 9,
+            "target": 0,
+            "correct_predictions": 9,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "correct__8",
+            "examples": 8,
+            "target": 0,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__19",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__26",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          },
+          {
+            "recording_id": "incomplete_range__31",
+            "examples": 8,
+            "target": 1,
+            "correct_predictions": 8,
+            "accuracy": 1.0
+          }
+        ]
+      },
+      "grouped_cv": {
+        "split_unit": "original_recording_sha256",
+        "folds": [
+          {
+            "fold": 1,
+            "fit_recordings": [
+              "correct__10",
+              "correct__14",
+              "correct__17",
+              "correct__4",
+              "correct__6",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "check_recordings": [
+              "correct__11",
+              "correct__16",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18"
+            ],
+            "metrics": {
+              "examples": 41,
+              "recordings": 5,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  33,
+                  0
+                ],
+                [
+                  0,
+                  8
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__11",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__16",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__7",
+                  "examples": 9,
+                  "target": 0,
+                  "correct_predictions": 9,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__9",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__18",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          },
+          {
+            "fold": 2,
+            "fit_recordings": [
+              "correct__10",
+              "correct__11",
+              "correct__14",
+              "correct__16",
+              "correct__17",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "check_recordings": [
+              "correct__4",
+              "correct__6",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27"
+            ],
+            "metrics": {
+              "examples": 48,
+              "recordings": 6,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  16,
+                  0
+                ],
+                [
+                  0,
+                  32
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__4",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__6",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__20",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__21",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__24",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__27",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          },
+          {
+            "fold": 3,
+            "fit_recordings": [
+              "correct__11",
+              "correct__16",
+              "correct__4",
+              "correct__6",
+              "correct__7",
+              "correct__9",
+              "incomplete_range__18",
+              "incomplete_range__20",
+              "incomplete_range__21",
+              "incomplete_range__24",
+              "incomplete_range__27"
+            ],
+            "check_recordings": [
+              "correct__10",
+              "correct__14",
+              "correct__17",
+              "incomplete_range__28",
+              "incomplete_range__29"
+            ],
+            "metrics": {
+              "examples": 40,
+              "recordings": 5,
+              "positive_class": "incomplete_overhead_extension",
+              "confusion_matrix_labels": [
+                "correct_extension",
+                "incomplete_overhead_extension"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  24,
+                  0
+                ],
+                [
+                  0,
+                  16
+                ]
+              ],
+              "accuracy": 1.0,
+              "incomplete_precision": 1.0,
+              "incomplete_recall": 1.0,
+              "incomplete_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "mean_recording_accuracy": 1.0,
+              "false_corrections": 0,
+              "missed_incomplete_reps": 0,
+              "per_recording": [
+                {
+                  "recording_id": "correct__10",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__14",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "correct__17",
+                  "examples": 8,
+                  "target": 0,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__28",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                },
+                {
+                  "recording_id": "incomplete_range__29",
+                  "examples": 8,
+                  "target": 1,
+                  "correct_predictions": 8,
+                  "accuracy": 1.0
+                }
+              ]
+            }
+          }
+        ],
+        "pooled_oof_metrics": {
+          "examples": 129,
+          "recordings": 16,
+          "positive_class": "incomplete_overhead_extension",
+          "confusion_matrix_labels": [
+            "correct_extension",
+            "incomplete_overhead_extension"
+          ],
+          "confusion_matrix_rows": "intended_label",
+          "confusion_matrix_columns": "prediction",
+          "confusion_matrix": [
+            [
+              73,
+              0
+            ],
+            [
+              0,
+              56
+            ]
+          ],
+          "accuracy": 1.0,
+          "incomplete_precision": 1.0,
+          "incomplete_recall": 1.0,
+          "incomplete_f1": 1.0,
+          "macro_f1": 1.0,
+          "recording_balanced_macro_f1": 1.0,
+          "mean_recording_accuracy": 1.0,
+          "false_corrections": 0,
+          "missed_incomplete_reps": 0,
+          "per_recording": [
+            {
+              "recording_id": "correct__10",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__11",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__14",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__16",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__17",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__4",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__6",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__7",
+              "examples": 9,
+              "target": 0,
+              "correct_predictions": 9,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "correct__9",
+              "examples": 8,
+              "target": 0,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__18",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__20",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__21",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__24",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__27",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__28",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            },
+            {
+              "recording_id": "incomplete_range__29",
+              "examples": 8,
+              "target": 1,
+              "correct_predictions": 8,
+              "accuracy": 1.0
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "scope": "recording-disjoint development holdout from one participant; all videos previously quality-reviewed; fresh live-phone transfer evaluation pending"
+}

@@ -1,0 +1,43 @@
+{
+  "source": "User screenshot following requested right-arm incomplete-range test",
+  "screenshot": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\phone-ui-v09-2026-10-07\\right-incomplete-results.png",
+  "sha256": "d419d1cf5ae54dd51a267664a8740f7ecb07236f220f42f3ac7191eeef725de2",
+  "dimensions": [
+    317,
+    707
+  ],
+  "visible": {
+    "count": 8,
+    "target": 8,
+    "active_arm": "right",
+    "recorded_time": "00:43",
+    "arm_straightening": {
+      "flagged": 8,
+      "checked": 8,
+      "unassessed": 0
+    },
+    "upper_arm_steadiness": {
+      "flagged": 0,
+      "checked": 7,
+      "unassessed": 1
+    },
+    "next_set_tip": "Lower the weight a little further with control.",
+    "uncertainty_notice_visible": true,
+    "scope_notice_visible": true,
+    "saved_on_phone": true,
+    "close_and_next_set_buttons_visible": true
+  },
+  "interpretation": "Intended incomplete-extension summary and next-set tip displayed. Upper-arm uncertainty remains explicit rather than becoming a clear/correct result.",
+  "pending": [
+    "Actual Next set navigation confirmation",
+    "Raw record audit; unknown upper-arm rep identity/reason cannot be determined from image"
+  ],
+  "limits": "Screenshot evidence only; not independent per-rep ground truth, playback proof, APK identity, raw model parity or general accuracy.",
+  "owner_confirmation": {
+    "source": "Direct user reply in this conversation",
+    "physical_reps": 8,
+    "heard_lower_further_correction": true,
+    "exact_words": "yes i physically performed 8 reps and heard lower the weight ...",
+    "number_of_spoken_corrections": null
+  }
+}

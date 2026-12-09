@@ -1,0 +1,68 @@
+{
+  "schema_version": "direct-kotlin-jvm-validation-v1",
+  "completed_at_utc": "2026-10-04T20:33:27.490686700Z",
+  "run_manifest": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\curl-kotlin-checks\\20261005-013230-067-c5f1bf9d\\run-manifest.json",
+  "method": "Compile current Kotlin sources with Kotlin 1.9.22; JUnit 4.13.2; only android.util.Log.d replaced with no-op.",
+  "scope": "JVM logic and phone JSON replay only; no APK, camera, UI, or physical-device test.",
+  "tests": 79,
+  "failures": 0,
+  "passed": true,
+  "suites": [
+    {
+      "name": "com.repai.dataset.armcheck.ArmCheckCoreTest",
+      "tests": 16,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 426,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlCycleObserverTest",
+      "tests": 16,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 36,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlDemoTest",
+      "tests": 7,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 273,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlFormAssessmentTest",
+      "tests": 16,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 265,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlPendingReturnTest",
+      "tests": 10,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 41,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.armcheck.CurlRepMeasurementsTest",
+      "tests": 13,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 14,
+      "failure_details": []
+    },
+    {
+      "name": "com.repai.dataset.ExampleUnitTest",
+      "tests": 1,
+      "failures": 0,
+      "ignored": 0,
+      "time_ms": 3,
+      "failure_details": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+
+# These model parameters and fixtures have byte-level verification contracts.
+android/app/src/main/assets/** -text
+android/app/src/test/resources/** -text
+ml/config/** -text
+ml/models/** -text
+
+*.jar -text
+*.task -text
+*.png -text
+*.jpg -text
+*.webp -text

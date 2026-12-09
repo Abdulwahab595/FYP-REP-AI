@@ -1,0 +1,17 @@
+{
+  "schema_version": "shoulder-selection-seal-v1",
+  "selected_candidate": "lr_avg_extension",
+  "input_fingerprints": {
+    "config\\shoulder_training_v1.json": "4a9b669da7b46d70002df5466f2fc8890a473f21ecb578991a12514c37445c29",
+    "data\\shoulder_press\\v1\\manifest.json": "15128f1d98aa6b111c407442484a9ec69dfe845c9954f4e844499b26effd6d03",
+    "data\\shoulder_press\\v1\\features.json": "1ea0c8bb2c89c32c97ade16e6e7bdaa48f648ce53dab17f25d6df82e41749d2a",
+    "data\\shoulder_press\\v1\\preparation-receipt.json": "32ae698ac6a5c261b1569fc1b2342540b3c83998e643dd1b7cb1e915e77e2fe3",
+    "src\\repai_press\\preparation.py": "852584bd6c2a03424eae86eb38fb2357d929e2a968620a06e92f907c261e2112",
+    "src\\repai_press\\training.py": "aa81f83278ce4a7d6838720ee8eaef4fcad423f23b3239da373e620241c22088",
+    "tools\\train_shoulder_extension.py": "995ea73366eff5295e85911b5acafb0d4f02c486a8dbb420b372f9abebeb274d"
+  },
+  "model_sha256": "c37f88616f9a84eb360fa50b889da567c209d6611d3f26890ee3820698184e09",
+  "comparison_sha256": "9c5db5ea986f5f3930afeeca1ca006ac123b579aad21b171c1e3f271d4e88df7",
+  "test_scored_before_selection": false,
+  "test_selection_tuning_prohibited": true
+}

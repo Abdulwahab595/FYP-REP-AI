@@ -1,0 +1,43 @@
+{
+  "schema": "squat-depth-phone-bundle-v1",
+  "mode": "phone_validation_preview",
+  "id": "trainer-reference-depth-v1",
+  "source_model_sha256": "60ab40012a9d57e26386e2d9e172807252f16e17a8e5922e22a356cd72bd6d40",
+  "feature": "selected_leg_pixel_knee_p10_over_complete_rep",
+  "parameters": {
+    "mean": 118.55464750505718,
+    "scale": 23.250494557673704,
+    "coefficient": 3.439278532822565,
+    "intercept": 0.20204986290011676,
+    "estimator_export_maximum_logit_delta": 0.0,
+    "diagnostic_zero_logit_knee_feature": 117.18873334808934,
+    "boundary_is_anatomical_recommendation": false
+  },
+  "score_margin": 0.8,
+  "score_is_calibrated_confidence": false,
+  "quality": {
+    "minimum_joint_confidence": 0.8,
+    "minimum_reliable_fraction": 0.9,
+    "minimum_reliable_samples": 8,
+    "maximum_reliable_gap_ms": 400,
+    "bottom_neighbourhood_ms": 200,
+    "minimum_reliable_bottom_samples": 3
+  },
+  "observer": {
+    "minimumFlexionTravelDegrees": 20.0,
+    "minimumExtensionTravelDegrees": 15.0,
+    "reversalHysteresisDegrees": 6.0,
+    "directionConfirmationMs": 150,
+    "endpointStableMs": 300,
+    "endpointToleranceDegrees": 3.0,
+    "minimumCycleDurationMs": 700,
+    "maximumCycleDurationMs": 8000,
+    "maximumFrameGapMs": 400,
+    "smoothingTimeConstantMs": 100.0,
+    "maximumAngularSpeedDegreesPerSecond": 600.0
+  },
+  "new_person_validated": false,
+  "training_people": 1,
+  "training_windows": 91,
+  "scope": "Reference versus shallow depth only. Phone validation preview; fixed side view and unchanged quality gates required."
+}

@@ -1,0 +1,880 @@
+{
+  "schema_version": "curl-phone-trained-left-elbow-audit-v1",
+  "created_at_utc": "2026-10-06T17:48:17.309798+00:00",
+  "source_zip": "C:\\Users\\abdul\\Downloads\\REP_AI_Curl_left_bicept.zip",
+  "source_zip_sha256": "dccdbf534d75f51ef17b63c4fb6316ea67e3f7036aee9559aa7fefa826af930c",
+  "recovered_archive": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\phone-left-elbow-v06-recovery\\complete-records-only.zip",
+  "recovered_archive_sha256": "9d6cb1311bc6cfbe1466a14c2b22f1b902b6993b2a9c62b7b6fcb889e948c37d",
+  "recovery": {
+    "schema": "truncated-phone-export-recovery-v1",
+    "created_at_utc": "2026-10-06T17:45:21.954355+00:00",
+    "source": "C:\\Users\\abdul\\Downloads\\REP_AI_Curl_left_bicept.zip",
+    "source_bytes": 20686791,
+    "source_sha256": "dccdbf534d75f51ef17b63c4fb6316ea67e3f7036aee9559aa7fefa826af930c",
+    "original_zip_has_end_directory_marker": false,
+    "original_archive_integrity_passed": false,
+    "complete_recovered_entries": 22,
+    "recovered_archive": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\phone-left-elbow-v06-recovery\\complete-records-only.zip",
+    "recovered_archive_sha256": "9d6cb1311bc6cfbe1466a14c2b22f1b902b6993b2a9c62b7b6fcb889e948c37d",
+    "stopped_at": {
+      "entry": "coach_right_1791288367037_f5ce364a-eb35-4101-9122-4bc620f7e9af.json",
+      "offset": 20161945,
+      "reason": "truncated_deflate_stream",
+      "partial_uncompressed_bytes": 1708928
+    },
+    "entries": [
+      {
+        "entry": "arm_left_1790856428745_d609f968-f2d6-426a-9037-dac3196406c9.json",
+        "local_header_offset": 0,
+        "end_offset": 641181,
+        "bytes": 2013189,
+        "sha256": "66d8bdef407a956bdd9d64ea5cdb649daa8cec36256ab93312ef2d9f9279e5f9",
+        "crc32": "3b90ed3b",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1790856428745,
+        "active_arm": "left",
+        "detected_reps": 8
+      },
+      {
+        "entry": "arm_right_1790855244855_df9558e3-309b-43d6-bd7d-84bf9835ecdd.json",
+        "local_header_offset": 641181,
+        "end_offset": 982425,
+        "bytes": 1086049,
+        "sha256": "16a3a088141c52a28117dec3a269e709e2df7f5ad68fc177abdc98f927e45e53",
+        "crc32": "024d066a",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1790855244855,
+        "active_arm": "right",
+        "detected_reps": 5
+      },
+      {
+        "entry": "arm_right_1790855575389_e243cbce-841a-4bd5-bebe-cec8251bcc45.json",
+        "local_header_offset": 982425,
+        "end_offset": 1677649,
+        "bytes": 2210822,
+        "sha256": "060105a6903b151b2a5b62c595d8477ef52e466f66a7f6a546d4a505971df2ab",
+        "crc32": "810db199",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1790855575389,
+        "active_arm": "right",
+        "detected_reps": 8
+      },
+      {
+        "entry": "arm_right_1790856363582_977d198e-f74a-4187-a113-8efc94f162ae.json",
+        "local_header_offset": 1677649,
+        "end_offset": 2349401,
+        "bytes": 2133995,
+        "sha256": "d49bb1a6798475ffa35244b7023cf11a7a5255793e44fdbe2c014af6fc877a70",
+        "crc32": "ddbb1057",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1790856363582,
+        "active_arm": "right",
+        "detected_reps": 0
+      },
+      {
+        "entry": "arm_right_1790858048381_0ef7dbe0-8e98-4e5d-9442-0c1db92aeb3b.json",
+        "local_header_offset": 2349401,
+        "end_offset": 3308279,
+        "bytes": 3088192,
+        "sha256": "cdb1990c4f14dfbef45dca5d800d44bb90ac23e234fbe52fca00c7bb50fac758",
+        "crc32": "7e655cc7",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1790858048381,
+        "active_arm": "right",
+        "detected_reps": 8
+      },
+      {
+        "entry": "coach_left_1791305766587_8e7c1aa6-e803-470e-b65e-fd749c0f120d.json",
+        "local_header_offset": 3308279,
+        "end_offset": 4218442,
+        "bytes": 2840403,
+        "sha256": "e971283532fadd3b378b2ef2cbb7fc5ea77727e42e0046149a2aceef1d173c51",
+        "crc32": "303da6bc",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791305766587,
+        "active_arm": "left",
+        "detected_reps": 5
+      },
+      {
+        "entry": "coach_left_1791306782031_9ad1d4a7-989c-4a1c-9008-685c41087cd4.json",
+        "local_header_offset": 4218442,
+        "end_offset": 4264601,
+        "bytes": 137668,
+        "sha256": "ce6526f5a4cf5e278c032348a98479624e43f4c1d0a20d725dbf9703d54555f6",
+        "crc32": "c953f668",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791306782031,
+        "active_arm": "left",
+        "detected_reps": 0
+      },
+      {
+        "entry": "coach_left_1791306811223_2fad42db-db7d-4fe3-957d-a3a30aa61683.json",
+        "local_header_offset": 4264601,
+        "end_offset": 5426835,
+        "bytes": 3693864,
+        "sha256": "2b0c8ef2917cc7caa03a39ea5464475ccc2b5d5850a000a7d7a96928b1b93e0a",
+        "crc32": "f982a61c",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791306811223,
+        "active_arm": "left",
+        "detected_reps": 7
+      },
+      {
+        "entry": "coach_left_1791306904675_17ee2b0f-864a-4f62-be97-e8b32e5175ad.json",
+        "local_header_offset": 5426835,
+        "end_offset": 6490301,
+        "bytes": 3376439,
+        "sha256": "0a8e2a6454468a73d202febdadd95ae70b814754e7352dde20119546de942943",
+        "crc32": "6f4ec200",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791306904675,
+        "active_arm": "left",
+        "detected_reps": 7
+      },
+      {
+        "entry": "coach_left_1791306986944_9044e9f3-9246-4f56-9858-866feb16f4b5.json",
+        "local_header_offset": 6490301,
+        "end_offset": 7292445,
+        "bytes": 2543379,
+        "sha256": "eb57d60ff7b4ad357df62e1da48552558016839a4677b4ea294a550d4bac5460",
+        "crc32": "3744dd8e",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791306986944,
+        "active_arm": "left",
+        "detected_reps": 6
+      },
+      {
+        "entry": "coach_left_1791307819944_45e3e9ca-1aac-4b21-91e6-5d948abb01cb.json",
+        "local_header_offset": 7292445,
+        "end_offset": 8091817,
+        "bytes": 2531495,
+        "sha256": "89bc2161792efd466f0fe7ddb65e7983bb4bd44b31ab696548df2eb9e1d8e360",
+        "crc32": "16e1f284",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791307819944,
+        "active_arm": "left",
+        "detected_reps": 5
+      },
+      {
+        "entry": "coach_right_1791195419088_4881c57e-45d3-457b-8489-59fa56ddd7f8.json",
+        "local_header_offset": 8091817,
+        "end_offset": 8335314,
+        "bytes": 788093,
+        "sha256": "3481ee7572c48eacfe15d1681efb79821e4302bb36c00af19c8bda6c58759491",
+        "crc32": "136eb1ad",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791195419088,
+        "active_arm": "right",
+        "detected_reps": 1
+      },
+      {
+        "entry": "coach_right_1791195521251_33bb7c59-b4f7-4d24-b723-b55b897f0352.json",
+        "local_header_offset": 8335314,
+        "end_offset": 9769427,
+        "bytes": 4580987,
+        "sha256": "67d91e14d37157aef03af573627f66294d799ec5ac56c9c8c23fbe5be8340b45",
+        "crc32": "7cbfeb07",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791195521251,
+        "active_arm": "right",
+        "detected_reps": 8
+      },
+      {
+        "entry": "coach_right_1791196184341_b9d97c66-e456-45f8-b0c1-699f64b734f6.json",
+        "local_header_offset": 9769427,
+        "end_offset": 10701369,
+        "bytes": 3022652,
+        "sha256": "db15609d87cb5649eba46bb93bc95350c0ccd1b4450b7f1f0898d13d4ef35474",
+        "crc32": "7044f46e",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791196184341,
+        "active_arm": "right",
+        "detected_reps": 8
+      },
+      {
+        "entry": "coach_right_1791198801185_e390ed0c-fd3e-4e84-8564-3bb3e331523e.json",
+        "local_header_offset": 10701369,
+        "end_offset": 11935642,
+        "bytes": 4025821,
+        "sha256": "3c6e2a4568ce5290478549acf3f554e9ace948684cdee63b2216178d881e0599",
+        "crc32": "59ceacd8",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791198801185,
+        "active_arm": "right",
+        "detected_reps": 8
+      },
+      {
+        "entry": "coach_right_1791198987608_dc8dead1-0ddd-4107-8f04-f34f3b83892e.json",
+        "local_header_offset": 11935642,
+        "end_offset": 13119869,
+        "bytes": 3842934,
+        "sha256": "969ccf29fe9565600c3a1b23e82a275699075833d08a752ccd09f91d32348c5a",
+        "crc32": "0a4ea542",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791198987608,
+        "active_arm": "right",
+        "detected_reps": 8
+      },
+      {
+        "entry": "coach_right_1791209828549_a6fd1588-153e-4c47-9958-f550f90d5ece.json",
+        "local_header_offset": 13119869,
+        "end_offset": 14345458,
+        "bytes": 3959833,
+        "sha256": "b40bc19e9d620ac3f9cd5591d12b48c533b173fefb6eb95f53ffca66b45dd95b",
+        "crc32": "78c3cbbd",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791209828549,
+        "active_arm": "right",
+        "detected_reps": 5
+      },
+      {
+        "entry": "coach_right_1791211263781_1ac1f01f-3e60-4ad6-b469-2fa963f0536a.json",
+        "local_header_offset": 14345458,
+        "end_offset": 15285527,
+        "bytes": 3014504,
+        "sha256": "4f4c6684028bd762dceb70a3c36679a8f1013c7ed5653e6a9000d9f68f0044e9",
+        "crc32": "840364bc",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791211263781,
+        "active_arm": "right",
+        "detected_reps": 5
+      },
+      {
+        "entry": "coach_right_1791213405418_a1a6e76d-ad5d-4306-849d-ceb80d66e7a4.json",
+        "local_header_offset": 15285527,
+        "end_offset": 16311810,
+        "bytes": 3341050,
+        "sha256": "d3a56daf150ca05b22380a93b8b8cd502f5dbadcd3d762c929ba938f81066e19",
+        "crc32": "5a21c482",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791213405418,
+        "active_arm": "right",
+        "detected_reps": 5
+      },
+      {
+        "entry": "coach_right_1791218343448_3bb296ec-2289-4644-b256-fc366566d416.json",
+        "local_header_offset": 16311810,
+        "end_offset": 17191411,
+        "bytes": 2873325,
+        "sha256": "92f6f22bbacf19933eacf31ce99fdd7fa732d8e4329d1b685d637882f4f11a3a",
+        "crc32": "3a368188",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791218343448,
+        "active_arm": "right",
+        "detected_reps": 6
+      },
+      {
+        "entry": "coach_right_1791272678891_f1bc992e-8d4e-470a-88f6-6ef8694a41d0.json",
+        "local_header_offset": 17191411,
+        "end_offset": 18802105,
+        "bytes": 5165136,
+        "sha256": "395b015bd751f4d965bbca0ec87642c42db9e97727d762abcb464a9c24bd791f",
+        "crc32": "ddf3c910",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791272678891,
+        "active_arm": "right",
+        "detected_reps": 8
+      },
+      {
+        "entry": "coach_right_1791272769468_7ba58244-f81c-4115-9b23-34cbc7ec9075.json",
+        "local_header_offset": 18802105,
+        "end_offset": 20161945,
+        "bytes": 4404072,
+        "sha256": "eea3a91eef8364cedd9e0ac2810b6419d57af363ac32ecab9ebfc203c731fbc9",
+        "crc32": "27802058",
+        "crc_and_sizes_verified": true,
+        "json_parsed": true,
+        "started_at_epoch_ms": 1791272769468,
+        "active_arm": "right",
+        "detected_reps": 8
+      }
+    ],
+    "limitations": [
+      "Recovery verifies complete per-entry streams, sizes, CRC and JSON only, not original archive completeness.",
+      "Partial entry is not exported or used for form assessment."
+    ]
+  },
+  "original_archive_integrity_passed": false,
+  "complete_recovered_entries": 22,
+  "unchanged_recovered_older_entries": 21,
+  "older_entries_not_completely_recovered": [
+    "coach_right_1791288367037_f5ce364a-eb35-4101-9122-4bc620f7e9af.json",
+    "coach_right_1791289674207_8824feba-2cb8-4e27-8360-25fdc9baa498.json"
+  ],
+  "new_entries": 1,
+  "owner_report": {
+    "verbatim": "Alright now see this",
+    "physical_reps": null,
+    "latest_recording_association": "Only new complete recovered entry is left-arm, 22:30:19; owner confirmation requested.",
+    "intended_form": "Left-arm elbow-movement trial from the prior request; owner confirmation requested.",
+    "audio_confirmation": "Requested; pending.",
+    "finish_movement_confirmation": "Requested; pending."
+  },
+  "model_asset_sha256": "a7f25ab79bae3f040440043f7145e5b131f18aae21c0ba2fa97be8975435630e",
+  "fresh_after_model_freeze": true,
+  "used_for_training": false,
+  "numeric_replay": {
+    "issue_outcomes_checked": 10,
+    "numeric_features_and_scores_checked": 8,
+    "unresolved_outcomes_checked": 2,
+    "maximum_feature_absolute_error": 0.0,
+    "maximum_logit_absolute_error": 0.0
+  },
+  "sessions": [
+    {
+      "entry": "coach_left_1791307819944_45e3e9ca-1aac-4b21-91e6-5d948abb01cb.json",
+      "entry_sha256": "89bc2161792efd466f0fe7ddb65e7983bb4bd44b31ab696548df2eb9e1d8e360",
+      "private_copy": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\ml\\data\\development\\phone-coach\\coach_left_1791307819944_45e3e9ca-1aac-4b21-91e6-5d948abb01cb.json",
+      "local_start": "2026-10-06T22:30:19.944000+05:00",
+      "session_id": "coach_left_1791307819944_45e3e9ca-1aac-4b21-91e6-5d948abb01cb",
+      "device": {
+        "manufacturer": "vivo",
+        "model": "V2438",
+        "android_sdk": "35",
+        "app_version": "0.6-curl-model-check",
+        "camera": "rear",
+        "orientation": "portrait",
+        "pose_running_mode": "VIDEO_on_camera_worker",
+        "landmark_coordinate_space": "normalized_upright_rotated_bitmap",
+        "counting_geometry": "upright_pixel_scaled_angles"
+      },
+      "model_info": {
+        "asset_sha256": "a7f25ab79bae3f040440043f7145e5b131f18aae21c0ba2fa97be8975435630e",
+        "controls_spoken_feedback": false,
+        "id": "iteration2-issue-models-v1",
+        "mode": "experimental_logging_only",
+        "training_config_sha256": "7de2c971cfd06982156c54d9835f9c1e76d0df06af49c9070dec0dca79942fee",
+        "training_source_fingerprint": "02bb357f3e9b72738b6a633a42232672978b20c1c13fb50995145387c44d67c4",
+        "training_unique_reps": 400,
+        "training_unique_sessions": 50
+      },
+      "count": 5,
+      "tracking": {
+        "frames": 269,
+        "duration_seconds": 29.283,
+        "quality_issues": 0,
+        "gaps_min_median_max_ms": [
+          50,
+          100.0,
+          201
+        ],
+        "maximum_landmark_angle_error": 7.116583537747356e-11
+      },
+      "rule_outcomes": {
+        "incomplete_extension": {
+          "NOT_OBSERVED": 4,
+          "UNKNOWN": 1
+        },
+        "elbow_movement": {
+          "PRESENT": 4,
+          "UNKNOWN": 1
+        }
+      },
+      "learned_outcomes": {
+        "incomplete_extension": {
+          "NEGATIVE": 4,
+          "UNASSESSED": 1
+        },
+        "upper_arm_movement": {
+          "POSITIVE": 4,
+          "UNASSESSED": 1
+        }
+      },
+      "finish": {
+        "last_return_status": "UNKNOWN",
+        "reason": "return_not_settled",
+        "frame_age_ms": 121,
+        "seconds_after_last_count": 4.277,
+        "recent_window_span_degrees": 0.767764703077745,
+        "peak_minus_final_degrees": 4.711971105783846,
+        "allowed_span_and_peak_drop_degrees": 3.0,
+        "recent_samples": [
+          [
+            70202000,
+            167.01661197421552
+          ],
+          [
+            70202100,
+            166.80748930324825
+          ],
+          [
+            70202200,
+            167.3488397667921
+          ],
+          [
+            70202301,
+            167.17728373463575
+          ],
+          [
+            70202401,
+            167.575254006326
+          ]
+        ],
+        "peak_angle": 172.28722511210984,
+        "peak_timestamp_ms": 70198145
+      },
+      "expected_form_corrections": 2,
+      "eight_reached_expected": false,
+      "playback_telemetry_available": false,
+      "speech": {
+        "expected_text": "Keep your upper arm steady by your side.",
+        "predicted_spoken_rep_ids": [
+          1,
+          3
+        ],
+        "candidate_timing": [
+          {
+            "rep": 1,
+            "received_elapsed_realtime_ms": 70181031,
+            "repeat_interval_allows_cue": true
+          },
+          {
+            "rep": 2,
+            "received_elapsed_realtime_ms": 70186037,
+            "repeat_interval_allows_cue": false
+          },
+          {
+            "rep": 3,
+            "received_elapsed_realtime_ms": 70190518,
+            "repeat_interval_allows_cue": true
+          },
+          {
+            "rep": 4,
+            "received_elapsed_realtime_ms": 70194445,
+            "repeat_interval_allows_cue": false
+          }
+        ],
+        "repeat_minimum_ms": 8000,
+        "method": "Received-frame times approximate UI delivery, not playback telemetry. Final rep is unassessed and produces no form correction."
+      },
+      "per_rep": [
+        {
+          "rep": 1,
+          "returned": {
+            "cycle_id": 1,
+            "finalized_at_ms": 70180931,
+            "reason": "next_flexion",
+            "return_angle_degrees": 168.53878126186987,
+            "return_timestamp_ms": 70180180,
+            "status": "RESOLVED"
+          },
+          "rule_assessment": {
+            "cycle_id": 1,
+            "elbow_movement": {
+              "reason": "upper_arm_movement_observed",
+              "state": "PRESENT"
+            },
+            "incomplete_extension": {
+              "reason": "no_clear_extension_shortfall",
+              "state": "NOT_OBSERVED"
+            }
+          },
+          "measurements": {
+            "shoulder_span_degrees": 33.51353235137383,
+            "torso_relative_elbow_spread": 0.37396183403642175,
+            "minimum_joint_confidence": {
+              "11": {
+                "visibility": 0.9997566342353821,
+                "presence": 0.9994456171989441
+              },
+              "13": {
+                "visibility": 0.9283959269523621,
+                "presence": 0.9899638295173645
+              },
+              "15": {
+                "visibility": 0.8531011939048767,
+                "presence": 0.9958627223968506
+              },
+              "23": {
+                "visibility": 0.999284565448761,
+                "presence": 0.9996002316474915
+              }
+            }
+          },
+          "learned": {
+            "incomplete_extension": {
+              "decision": "NEGATIVE",
+              "forced_positive_for_audit": false,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 1,
+                "feature": 161.9562774658203,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "INCOMPLETE_EXTENSION",
+                "maximum_gap_ms": 151,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 61
+              },
+              "logit": -4.735001232378129,
+              "reasons": []
+            },
+            "upper_arm_movement": {
+              "decision": "POSITIVE",
+              "forced_positive_for_audit": true,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 1,
+                "feature": 37.31120702028275,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "UPPER_ARM_MOVEMENT",
+                "maximum_gap_ms": 151,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 61
+              },
+              "logit": 4.630059381657184,
+              "reasons": []
+            }
+          }
+        },
+        {
+          "rep": 2,
+          "returned": {
+            "cycle_id": 2,
+            "finalized_at_ms": 70185940,
+            "reason": "next_flexion",
+            "return_angle_degrees": 173.14456127297632,
+            "return_timestamp_ms": 70185439,
+            "status": "RESOLVED"
+          },
+          "rule_assessment": {
+            "cycle_id": 2,
+            "elbow_movement": {
+              "reason": "upper_arm_movement_observed",
+              "state": "PRESENT"
+            },
+            "incomplete_extension": {
+              "reason": "no_clear_extension_shortfall",
+              "state": "NOT_OBSERVED"
+            }
+          },
+          "measurements": {
+            "shoulder_span_degrees": 35.060014488552824,
+            "torso_relative_elbow_spread": 0.3637594217294793,
+            "minimum_joint_confidence": {
+              "11": {
+                "visibility": 0.9998075366020203,
+                "presence": 0.9995079040527344
+              },
+              "13": {
+                "visibility": 0.9227118492126465,
+                "presence": 0.9913731217384338
+              },
+              "15": {
+                "visibility": 0.8560816049575806,
+                "presence": 0.9958077669143677
+              },
+              "23": {
+                "visibility": 0.9993340969085693,
+                "presence": 0.9996196031570435
+              }
+            }
+          },
+          "learned": {
+            "incomplete_extension": {
+              "decision": "NEGATIVE",
+              "forced_positive_for_audit": false,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 2,
+                "feature": 167.09646301269532,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "INCOMPLETE_EXTENSION",
+                "maximum_gap_ms": 201,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 48
+              },
+              "logit": -5.82407870345398,
+              "reasons": []
+            },
+            "upper_arm_movement": {
+              "decision": "POSITIVE",
+              "forced_positive_for_audit": true,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 2,
+                "feature": 39.224650990962985,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "UPPER_ARM_MOVEMENT",
+                "maximum_gap_ms": 201,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 48
+              },
+              "logit": 5.00232162291471,
+              "reasons": []
+            }
+          }
+        },
+        {
+          "rep": 3,
+          "returned": {
+            "cycle_id": 3,
+            "finalized_at_ms": 70190444,
+            "reason": "next_flexion",
+            "return_angle_degrees": 173.11542846666956,
+            "return_timestamp_ms": 70189793,
+            "status": "RESOLVED"
+          },
+          "rule_assessment": {
+            "cycle_id": 3,
+            "elbow_movement": {
+              "reason": "upper_arm_movement_observed",
+              "state": "PRESENT"
+            },
+            "incomplete_extension": {
+              "reason": "no_clear_extension_shortfall",
+              "state": "NOT_OBSERVED"
+            }
+          },
+          "measurements": {
+            "shoulder_span_degrees": 36.5641343438415,
+            "torso_relative_elbow_spread": 0.38916573928280024,
+            "minimum_joint_confidence": {
+              "11": {
+                "visibility": 0.999734103679657,
+                "presence": 0.999302864074707
+              },
+              "13": {
+                "visibility": 0.8994709253311157,
+                "presence": 0.9891911745071411
+              },
+              "15": {
+                "visibility": 0.8243966102600098,
+                "presence": 0.9903777837753296
+              },
+              "23": {
+                "visibility": 0.9992907643318176,
+                "presence": 0.999503493309021
+              }
+            }
+          },
+          "learned": {
+            "incomplete_extension": {
+              "decision": "NEGATIVE",
+              "forced_positive_for_audit": false,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 3,
+                "feature": 160.24001770019532,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "INCOMPLETE_EXTENSION",
+                "maximum_gap_ms": 200,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 41
+              },
+              "logit": -4.37136847472555,
+              "reasons": []
+            },
+            "upper_arm_movement": {
+              "decision": "POSITIVE",
+              "forced_positive_for_audit": true,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 3,
+                "feature": 41.60867505073548,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "UPPER_ARM_MOVEMENT",
+                "maximum_gap_ms": 200,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 41
+              },
+              "logit": 5.466135642714452,
+              "reasons": []
+            }
+          }
+        },
+        {
+          "rep": 4,
+          "returned": {
+            "cycle_id": 4,
+            "finalized_at_ms": 70194345,
+            "reason": "next_flexion",
+            "return_angle_degrees": 170.24253304792174,
+            "return_timestamp_ms": 70193845,
+            "status": "RESOLVED"
+          },
+          "rule_assessment": {
+            "cycle_id": 4,
+            "elbow_movement": {
+              "reason": "upper_arm_movement_observed",
+              "state": "PRESENT"
+            },
+            "incomplete_extension": {
+              "reason": "no_clear_extension_shortfall",
+              "state": "NOT_OBSERVED"
+            }
+          },
+          "measurements": {
+            "shoulder_span_degrees": 38.578262661769834,
+            "torso_relative_elbow_spread": 0.4004162023423522,
+            "minimum_joint_confidence": {
+              "11": {
+                "visibility": 0.9998237490653992,
+                "presence": 0.999447762966156
+              },
+              "13": {
+                "visibility": 0.9374426007270813,
+                "presence": 0.9897702932357788
+              },
+              "15": {
+                "visibility": 0.877458393573761,
+                "presence": 0.9946528673171997
+              },
+              "23": {
+                "visibility": 0.9992370009422302,
+                "presence": 0.9995055198669434
+              }
+            }
+          },
+          "learned": {
+            "incomplete_extension": {
+              "decision": "NEGATIVE",
+              "forced_positive_for_audit": false,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 4,
+                "feature": 154.3566436767578,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "INCOMPLETE_EXTENSION",
+                "maximum_gap_ms": 151,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 39
+              },
+              "logit": -3.124827849993803,
+              "reasons": []
+            },
+            "upper_arm_movement": {
+              "decision": "POSITIVE",
+              "forced_positive_for_audit": true,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 4,
+                "feature": 42.38582863807679,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "UPPER_ARM_MOVEMENT",
+                "maximum_gap_ms": 151,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 39
+              },
+              "logit": 5.617331570401926,
+              "reasons": []
+            }
+          }
+        },
+        {
+          "rep": 5,
+          "returned": {
+            "cycle_id": 5,
+            "finalized_at_ms": 70202522,
+            "reason": "return_not_settled",
+            "return_angle_degrees": null,
+            "return_timestamp_ms": null,
+            "status": "UNKNOWN"
+          },
+          "rule_assessment": {
+            "cycle_id": 5,
+            "elbow_movement": {
+              "reason": "return_unresolved",
+              "state": "UNKNOWN"
+            },
+            "incomplete_extension": {
+              "reason": "return_unresolved",
+              "state": "UNKNOWN"
+            }
+          },
+          "measurements": null,
+          "learned": {
+            "incomplete_extension": {
+              "decision": "UNASSESSED",
+              "forced_positive_for_audit": null,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 5,
+                "feature": null,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "INCOMPLETE_EXTENSION",
+                "maximum_gap_ms": null,
+                "quality_screen_passes": false,
+                "reasons": [
+                  "unresolved_return"
+                ],
+                "samples": null
+              },
+              "logit": null,
+              "reasons": [
+                "unresolved_return"
+              ]
+            },
+            "upper_arm_movement": {
+              "decision": "UNASSESSED",
+              "forced_positive_for_audit": null,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 5,
+                "feature": null,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "UPPER_ARM_MOVEMENT",
+                "maximum_gap_ms": null,
+                "quality_screen_passes": false,
+                "reasons": [
+                  "unresolved_return"
+                ],
+                "samples": null
+              },
+              "logit": null,
+              "reasons": [
+                "unresolved_return"
+              ]
+            }
+          }
+        }
+      ],
+      "jvm_replay": "Full learned replay matches every serialized field within 1e-8; baseline replay preserves counts, boundaries and assessments."
+    }
+  ],
+  "source_or_apk_or_model_changed": false,
+  "limitations": [
+    "Same participant/device; no overall accuracy claim or external ground-truth form video.",
+    "Intended elbow-movement trial and five-count record are not independent physical rep or form ground truth.",
+    "No automatic camera-view verification; side view is user declared.",
+    "Latest final rep is counted but unassessed; do not treat it as a negative model decision.",
+    "Models run in experimental logging only; spoken corrections still use fixed rules.",
+    "Final-return usability remains open; no thresholds were loosened to clear this recording."
+  ],
+  "next_step": "Retain owner count/audio confirmation. No re-recording or re-export is necessary for this intact recovered record. Next development checkpoint: review/freeze conservative model-and-rule feedback policy and address repeated Finish usability failures before another APK test.",
+  "preservation_verification": {
+    "previous_project_snapshot_payloads_unchanged": 111,
+    "all_five_prior_v06_trial_audits_unchanged": true,
+    "v06_apk_sha256_unchanged": "812186271c9c05da553a7027c76e11966cbe98bbcf95ef7ee811394edbb930b1",
+    "v06_source_and_validation_snapshot_sha256_unchanged": "f99f070bd11776248480c25ad04533808fc31ddfc6fad32be1bcbbb1e9402184",
+    "truncated_original_unchanged": true
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "checkpoint": "1: source build and single-arm data audit",
+  "date": "2026-09-30",
+  "original_files_verified_unchanged": 149,
+  "imported_source_files_changed": [],
+  "android_build": "PASS (unchanged collector)",
+  "android_tests": [
+    {
+      "suite": "com.repai.dataset.ExampleUnitTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "android_apk_sha256": "8218f3aba28ee120dab1a19970ef9e7976ea51f7ce18d5a9077e56524542c110",
+  "physical_phone_test_performed": false,
+  "new_form_model_trained": false,
+  "python_tests": {
+    "passed": 25,
+    "failed": 0,
+    "command": "python -m pytest -q"
+  },
+  "environment": {
+    "numpy": "2.1.3",
+    "scipy": "1.15.2",
+    "scikit-learn": "1.6.1",
+    "tensorflow": "2.19.0",
+    "pytest": "7.4.3"
+  },
+  "dataset": {
+    "source_sessions": 79,
+    "source_reps": 632,
+    "duplicate_files": 11,
+    "candidate_sessions": 62,
+    "candidate_reps": 496,
+    "candidate_reps_flagged_for_review": 86,
+    "splits": {
+      "development": {
+        "sessions": 50,
+        "reps": 400,
+        "classes": {
+          "correct": 152,
+          "elbow_moving": 128,
+          "partial_range": 120
+        }
+      },
+      "calibration": {
+        "sessions": 12,
+        "reps": 96,
+        "classes": {
+          "correct": 32,
+          "elbow_moving": 32,
+          "partial_range": 32
+        }
+      }
+    }
+  },
+  "arm_trace_patterns": {
+    "both_saved_traces_change_substantially": 494,
+    "mostly_right_saved_trace_changes": 1,
+    "mostly_left_saved_trace_changes": 1
+  },
+  "next_step": "Explicit active-arm selection, side-aware movement/counting, and controlled landmark-quality capture before training."
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "squat-reference-alignment-investigation-v1",
+  "mode": "offline_development_hypothesis_only",
+  "purpose": "Compare a working rep with a person's demonstrated complete depth, instead of treating a trainer's absolute knee boundary as universal",
+  "trained_head": "v2-development bottom_thigh_only; 91 original fitting cycles; no phone examples fitted",
+  "training_anchor": "recording-equal weighted median of original fitting reference bottom-thigh features",
+  "reference_support_reps": 2,
+  "support_checks": "existing quality eligible; frozen knee classifier REFERENCE_DEPTH; trained thigh classifier REFERENCE_DEPTH",
+  "live_reference": "median of the two reliable, user-declared complete reference bottom-thigh features",
+  "aligned_feature": "current thigh feature minus live_reference plus training_anchor",
+  "score_margin": 0.8,
+  "unknown_band_preserved": true,
+  "scope": "same person, chosen side, camera position and declared depth goal",
+  "normal_reference_is_not_clinically_verified": true,
+  "phone_examples_are_independent_test": false,
+  "app_deployment_approved": false,
+  "limitations": [
+    "An incorrect reference establishes an incorrect target; tracking confidence does not certify technique.",
+    "Reset reference when person, camera or side changes; no identity/camera-motion verifier is implemented here.",
+    "Two support reps do not establish robust calibration across all bodies or environments.",
+    "Small shortfalls near the learned boundary remain uncertain, not guaranteed detectable.",
+    "A demonstration must include independent normal and partial working reps after setup; do not count support fitting as validation."
+  ]
+}

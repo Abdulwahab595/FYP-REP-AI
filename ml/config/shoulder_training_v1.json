@@ -1,0 +1,30 @@
+{
+  "schema_version": "shoulder-extension-experiment-v1",
+  "dataset_version": "shoulder_press/v1",
+  "seed": 417,
+  "cross_validation_folds": 3,
+  "weighting": "equal total weight per class; equal source-recording weight within each class",
+  "scaling": "fit weighted StandardScaler on fitting rows only",
+  "positive_label": "incomplete_overhead_extension",
+  "binary_score_threshold": 0.5,
+  "uncertainty_score_lower": 0.2,
+  "uncertainty_score_upper": 0.8,
+  "uncertainty_band_chosen_before_test": true,
+  "selection_order": [
+    "maximum validation recording-balanced macro F1",
+    "minimum validation false corrections on intended-correct reps",
+    "maximum training grouped-CV pooled recording-balanced macro F1",
+    "fewest input features",
+    "fixed candidate preference order"
+  ],
+  "candidates": [
+    {"id": "lr_avg_extension", "kind": "logistic_regression", "features": ["avg_elbow_p90_deg"], "C": 1.0},
+    {"id": "lr_worst_arm_extension", "kind": "logistic_regression", "features": ["worst_arm_elbow_p90_deg"], "C": 1.0},
+    {"id": "lr_both_arms", "kind": "logistic_regression", "features": ["left_elbow_p90_deg", "right_elbow_p90_deg"], "C": 1.0},
+    {"id": "lr_extension_rom_shoulder", "kind": "logistic_regression", "features": ["avg_elbow_p90_deg", "avg_elbow_rom_p90_p10_deg", "avg_shoulder_p90_deg"], "C": 1.0},
+    {"id": "linear_svm_avg_extension", "kind": "linear_svm", "features": ["avg_elbow_p90_deg"], "C": 1.0},
+    {"id": "tree_avg_extension", "kind": "decision_tree", "features": ["avg_elbow_p90_deg"], "max_depth": 1, "minimum_leaf_record_equivalent": 2}
+  ],
+  "final_fit": "selected candidate refitted on train plus validation; test never used for fitting",
+  "evaluation_scope": "recording-disjoint development holdout from one participant; all videos previously quality-reviewed; fresh live-phone transfer evaluation pending"
+}

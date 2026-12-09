@@ -1,0 +1,566 @@
+{
+  "schema_version": "curl-phone-trained-left-normal-audit-v1",
+  "created_at_utc": "2026-10-06T17:06:14.816549+00:00",
+  "source_zip": "C:\\Users\\abdul\\Downloads\\Left_Curl_Bicept.zip",
+  "source_zip_sha256": "04a9183c2a2d96cf6a227ef18fbd3453aebd97ebc34b2a6326b2ba98051b9567",
+  "unchanged_older_entries": 18,
+  "new_entries": 1,
+  "owner_report": {
+    "verbatim": "okay now",
+    "physical_reps": 5,
+    "latest_recording_association": "Owner refers to five reps and explicitly reports no additional rep after them; this is the only new recording.",
+    "intended_form": "Normal left-arm trial from the prior instructions; saved left-arm selection confirmed. No intentional error reported.",
+    "audio_confirmation": "Owner replied no i do not think so to the combined count/audio/end-movement question; tentatively interpreted as no remembered correction, not definitive playback confirmation.",
+    "post_set_movement_confirmation": "Owner reports no additional curl after rep five and does not remember whether the arm bent while finishing.",
+    "followup_verbatim": "no i don't think so.After 5 reps i didnot performed any rep further but bending movement i donot remember"
+  },
+  "model_asset_sha256": "a7f25ab79bae3f040440043f7145e5b131f18aae21c0ba2fa97be8975435630e",
+  "fresh_after_model_freeze": true,
+  "used_for_training": false,
+  "numeric_replay": {
+    "issue_outcomes_checked": 10,
+    "numeric_features_and_scores_checked": 10,
+    "quality_excluded_outcomes_checked": 0,
+    "unresolved_outcomes_checked": 0,
+    "maximum_feature_absolute_error": 0.0,
+    "maximum_logit_absolute_error": 0.0
+  },
+  "sessions": [
+    {
+      "entry": "coach_left_1791305766587_8e7c1aa6-e803-470e-b65e-fd749c0f120d.json",
+      "entry_sha256": "e971283532fadd3b378b2ef2cbb7fc5ea77727e42e0046149a2aceef1d173c51",
+      "private_copy": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\ml\\data\\development\\phone-coach\\coach_left_1791305766587_8e7c1aa6-e803-470e-b65e-fd749c0f120d.json",
+      "local_start": "2026-10-06T21:56:06.587000+05:00",
+      "session_id": "coach_left_1791305766587_8e7c1aa6-e803-470e-b65e-fd749c0f120d",
+      "device": {
+        "manufacturer": "vivo",
+        "model": "V2438",
+        "android_sdk": "35",
+        "app_version": "0.6-curl-model-check",
+        "camera": "rear",
+        "orientation": "portrait",
+        "pose_running_mode": "VIDEO_on_camera_worker",
+        "landmark_coordinate_space": "normalized_upright_rotated_bitmap",
+        "counting_geometry": "upright_pixel_scaled_angles"
+      },
+      "model_info": {
+        "asset_sha256": "a7f25ab79bae3f040440043f7145e5b131f18aae21c0ba2fa97be8975435630e",
+        "controls_spoken_feedback": false,
+        "id": "iteration2-issue-models-v1",
+        "mode": "experimental_logging_only",
+        "training_config_sha256": "7de2c971cfd06982156c54d9835f9c1e76d0df06af49c9070dec0dca79942fee",
+        "training_source_fingerprint": "02bb357f3e9b72738b6a633a42232672978b20c1c13fb50995145387c44d67c4",
+        "training_unique_reps": 400,
+        "training_unique_sessions": 50
+      },
+      "count": 5,
+      "tracking": {
+        "frames": 303,
+        "duration_seconds": 32.628,
+        "quality_issues": 0,
+        "gaps_min_median_max_ms": [
+          50,
+          100.0,
+          151
+        ],
+        "maximum_landmark_angle_error": 1.2718846809089968e-11
+      },
+      "rule_outcomes": {
+        "incomplete_extension": {
+          "NOT_OBSERVED": 5
+        },
+        "elbow_movement": {
+          "NOT_OBSERVED": 5
+        }
+      },
+      "learned_outcomes": {
+        "incomplete_extension": {
+          "NEGATIVE": 5
+        },
+        "upper_arm_movement": {
+          "NEGATIVE": 5
+        }
+      },
+      "finish": {
+        "unfinished_cycle_at_end": true,
+        "incomplete_event": {
+          "confirmed_at_ms": 68152386,
+          "end_evidence": "NOT_CONFIRMED",
+          "end_extension_degrees": null,
+          "end_ms": 68152386,
+          "extension_travel_degrees": null,
+          "flexion_peak_ms": 68152136,
+          "flexion_travel_degrees": 7.923583283529979,
+          "maximum_sample_gap_ms": 150,
+          "minimum_elbow_degrees": 164.7863078411384,
+          "reason": "stopped_before_endpoint",
+          "sample_count": 30,
+          "start_evidence": "STABLE_ENDPOINT",
+          "start_extension_degrees": 172.7098911246684,
+          "start_ms": 68148936,
+          "status": "INCOMPLETE"
+        },
+        "last_return_status": "RESOLVED",
+        "reason": "next_flexion",
+        "frame_age_ms": 105,
+        "seconds_after_last_count": 3.255,
+        "recent_window_span_degrees": 3.034095218704863,
+        "peak_minus_final_degrees": 4.889488064825116,
+        "allowed_span_and_peak_drop_degrees": 3.0,
+        "recent_samples": [
+          [
+            68151886,
+            166.02046449722138
+          ],
+          [
+            68152036,
+            165.32153932978605
+          ],
+          [
+            68152136,
+            164.7863078411384
+          ],
+          [
+            68152286,
+            167.16668003244607
+          ],
+          [
+            68152386,
+            167.82040305984327
+          ]
+        ],
+        "peak_angle": 172.7098911246684,
+        "peak_timestamp_ms": 68148936
+      },
+      "expected_form_corrections": 0,
+      "eight_reached_expected": false,
+      "playback_telemetry_available": false,
+      "speech": {
+        "expected_text": null,
+        "predicted_spoken_rep_ids": [],
+        "candidate_timing": [],
+        "repeat_minimum_ms": 8000,
+        "method": "Received frame times approximate UI delivery. Speech requires enabled/ready TTS; exact UI and playback timing is not logged. All five returns resolve before Finish; finalization of rep five follows a small renewed bend, not a counted sixth rep."
+      },
+      "per_rep": [
+        {
+          "rep": 1,
+          "returned": {
+            "cycle_id": 1,
+            "finalized_at_ms": 68133474,
+            "reason": "next_flexion",
+            "return_angle_degrees": 168.7590717291252,
+            "return_timestamp_ms": 68132373,
+            "status": "RESOLVED"
+          },
+          "rule_assessment": {
+            "cycle_id": 1,
+            "elbow_movement": {
+              "reason": "no_clear_upper_arm_movement",
+              "state": "NOT_OBSERVED"
+            },
+            "incomplete_extension": {
+              "reason": "no_clear_extension_shortfall",
+              "state": "NOT_OBSERVED"
+            }
+          },
+          "measurements": {
+            "shoulder_span_degrees": 4.196084460964256,
+            "torso_relative_elbow_spread": 0.05321680446820821,
+            "minimum_joint_confidence": {
+              "11": {
+                "visibility": 0.9995834827423096,
+                "presence": 0.9978898167610168
+              },
+              "13": {
+                "visibility": 0.9508119225502014,
+                "presence": 0.9772021174430847
+              },
+              "15": {
+                "visibility": 0.8282142281532288,
+                "presence": 0.9553934931755066
+              },
+              "23": {
+                "visibility": 0.9961724877357483,
+                "presence": 0.995512068271637
+              }
+            }
+          },
+          "learned": {
+            "incomplete_extension": {
+              "decision": "NEGATIVE",
+              "forced_positive_for_audit": false,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 1,
+                "feature": 160.30091247558593,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "INCOMPLETE_EXTENSION",
+                "maximum_gap_ms": 151,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 54
+              },
+              "logit": -4.3842705630605625,
+              "reasons": []
+            },
+            "upper_arm_movement": {
+              "decision": "NEGATIVE",
+              "forced_positive_for_audit": false,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 1,
+                "feature": 4.598678982257843,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "UPPER_ARM_MOVEMENT",
+                "maximum_gap_ms": 151,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 54
+              },
+              "logit": -1.734192298158484,
+              "reasons": []
+            }
+          }
+        },
+        {
+          "rep": 2,
+          "returned": {
+            "cycle_id": 2,
+            "finalized_at_ms": 68137276,
+            "reason": "next_flexion",
+            "return_angle_degrees": 169.30408940564234,
+            "return_timestamp_ms": 68136726,
+            "status": "RESOLVED"
+          },
+          "rule_assessment": {
+            "cycle_id": 2,
+            "elbow_movement": {
+              "reason": "no_clear_upper_arm_movement",
+              "state": "NOT_OBSERVED"
+            },
+            "incomplete_extension": {
+              "reason": "no_clear_extension_shortfall",
+              "state": "NOT_OBSERVED"
+            }
+          },
+          "measurements": {
+            "shoulder_span_degrees": 2.6603450803923625,
+            "torso_relative_elbow_spread": 0.05144351593477651,
+            "minimum_joint_confidence": {
+              "11": {
+                "visibility": 0.9996730089187622,
+                "presence": 0.9986363053321838
+              },
+              "13": {
+                "visibility": 0.964616596698761,
+                "presence": 0.9665360450744629
+              },
+              "15": {
+                "visibility": 0.865480363368988,
+                "presence": 0.9725780487060547
+              },
+              "23": {
+                "visibility": 0.9961268901824951,
+                "presence": 0.9974873065948486
+              }
+            }
+          },
+          "learned": {
+            "incomplete_extension": {
+              "decision": "NEGATIVE",
+              "forced_positive_for_audit": false,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 2,
+                "feature": 160.92323608398436,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "INCOMPLETE_EXTENSION",
+                "maximum_gap_ms": 151,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 41
+              },
+              "logit": -4.516125457294372,
+              "reasons": []
+            },
+            "upper_arm_movement": {
+              "decision": "NEGATIVE",
+              "forced_positive_for_audit": false,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 2,
+                "feature": 2.076811748743057,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "UPPER_ARM_MOVEMENT",
+                "maximum_gap_ms": 151,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 41
+              },
+              "logit": -2.224823831084106,
+              "reasons": []
+            }
+          }
+        },
+        {
+          "rep": 3,
+          "returned": {
+            "cycle_id": 3,
+            "finalized_at_ms": 68141379,
+            "reason": "next_flexion",
+            "return_angle_degrees": 174.6546905335922,
+            "return_timestamp_ms": 68140678,
+            "status": "RESOLVED"
+          },
+          "rule_assessment": {
+            "cycle_id": 3,
+            "elbow_movement": {
+              "reason": "no_clear_upper_arm_movement",
+              "state": "NOT_OBSERVED"
+            },
+            "incomplete_extension": {
+              "reason": "no_clear_extension_shortfall",
+              "state": "NOT_OBSERVED"
+            }
+          },
+          "measurements": {
+            "shoulder_span_degrees": 2.921032002752014,
+            "torso_relative_elbow_spread": 0.06168298938078788,
+            "minimum_joint_confidence": {
+              "11": {
+                "visibility": 0.9997439384460449,
+                "presence": 0.9985059499740601
+              },
+              "13": {
+                "visibility": 0.9681825041770935,
+                "presence": 0.969102144241333
+              },
+              "15": {
+                "visibility": 0.8702641725540161,
+                "presence": 0.9563615918159485
+              },
+              "23": {
+                "visibility": 0.996246874332428,
+                "presence": 0.9961907863616943
+              }
+            }
+          },
+          "learned": {
+            "incomplete_extension": {
+              "decision": "NEGATIVE",
+              "forced_positive_for_audit": false,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 3,
+                "feature": 168.61026000976562,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "INCOMPLETE_EXTENSION",
+                "maximum_gap_ms": 150,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 38
+              },
+              "logit": -6.144814636088519,
+              "reasons": []
+            },
+            "upper_arm_movement": {
+              "decision": "NEGATIVE",
+              "forced_positive_for_audit": false,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 3,
+                "feature": 2.285921871662141,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "UPPER_ARM_MOVEMENT",
+                "maximum_gap_ms": 150,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 38
+              },
+              "logit": -2.1841412690544377,
+              "reasons": []
+            }
+          }
+        },
+        {
+          "rep": 4,
+          "returned": {
+            "cycle_id": 4,
+            "finalized_at_ms": 68145833,
+            "reason": "next_flexion",
+            "return_angle_degrees": 170.3788959802318,
+            "return_timestamp_ms": 68144632,
+            "status": "RESOLVED"
+          },
+          "rule_assessment": {
+            "cycle_id": 4,
+            "elbow_movement": {
+              "reason": "no_clear_upper_arm_movement",
+              "state": "NOT_OBSERVED"
+            },
+            "incomplete_extension": {
+              "reason": "no_clear_extension_shortfall",
+              "state": "NOT_OBSERVED"
+            }
+          },
+          "measurements": {
+            "shoulder_span_degrees": 3.5124394919450848,
+            "torso_relative_elbow_spread": 0.09029651862918064,
+            "minimum_joint_confidence": {
+              "11": {
+                "visibility": 0.9996998906135559,
+                "presence": 0.9985349178314209
+              },
+              "13": {
+                "visibility": 0.9632226228713989,
+                "presence": 0.9739080667495728
+              },
+              "15": {
+                "visibility": 0.8634377121925354,
+                "presence": 0.9739254713058472
+              },
+              "23": {
+                "visibility": 0.996826708316803,
+                "presence": 0.9979841709136963
+              }
+            }
+          },
+          "learned": {
+            "incomplete_extension": {
+              "decision": "NEGATIVE",
+              "forced_positive_for_audit": false,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 4,
+                "feature": 165.50341186523437,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "INCOMPLETE_EXTENSION",
+                "maximum_gap_ms": 151,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 37
+              },
+              "logit": -5.486550787554907,
+              "reasons": []
+            },
+            "upper_arm_movement": {
+              "decision": "NEGATIVE",
+              "forced_positive_for_audit": false,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 4,
+                "feature": 3.467114853858948,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "UPPER_ARM_MOVEMENT",
+                "maximum_gap_ms": 151,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 37
+              },
+              "logit": -1.9543391145895088,
+              "reasons": []
+            }
+          }
+        },
+        {
+          "rep": 5,
+          "returned": {
+            "cycle_id": 5,
+            "finalized_at_ms": 68152036,
+            "reason": "next_flexion",
+            "return_angle_degrees": 172.7098911246684,
+            "return_timestamp_ms": 68148936,
+            "status": "RESOLVED"
+          },
+          "rule_assessment": {
+            "cycle_id": 5,
+            "elbow_movement": {
+              "reason": "no_clear_upper_arm_movement",
+              "state": "NOT_OBSERVED"
+            },
+            "incomplete_extension": {
+              "reason": "no_clear_extension_shortfall",
+              "state": "NOT_OBSERVED"
+            }
+          },
+          "measurements": {
+            "shoulder_span_degrees": 3.369005289491959,
+            "torso_relative_elbow_spread": 0.07108146894234013,
+            "minimum_joint_confidence": {
+              "11": {
+                "visibility": 0.9996411204338074,
+                "presence": 0.9977166652679443
+              },
+              "13": {
+                "visibility": 0.9545745849609375,
+                "presence": 0.9565790295600891
+              },
+              "15": {
+                "visibility": 0.840972900390625,
+                "presence": 0.9563438296318054
+              },
+              "23": {
+                "visibility": 0.9961174130439758,
+                "presence": 0.996878981590271
+              }
+            }
+          },
+          "learned": {
+            "incomplete_extension": {
+              "decision": "NEGATIVE",
+              "forced_positive_for_audit": false,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 5,
+                "feature": 161.8665008544922,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "INCOMPLETE_EXTENSION",
+                "maximum_gap_ms": 151,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 41
+              },
+              "logit": -4.7159798013548,
+              "reasons": []
+            },
+            "upper_arm_movement": {
+              "decision": "NEGATIVE",
+              "forced_positive_for_audit": false,
+              "input": {
+                "active_arm": "left",
+                "cycle_id": 5,
+                "feature": 3.3708872318267833,
+                "feature_version": "normalized-fiveframe-time32-issue-summary-v1",
+                "issue": "UPPER_ARM_MOVEMENT",
+                "maximum_gap_ms": 151,
+                "quality_screen_passes": true,
+                "reasons": [],
+                "samples": 41
+              },
+              "logit": -1.9730602847922822,
+              "reasons": []
+            }
+          }
+        }
+      ],
+      "jvm_replay": "Full learned replay matches every serialized field within 1e-8; baseline replay preserves counts, boundaries and assessments."
+    }
+  ],
+  "source_or_apk_or_model_changed": false,
+  "limitations": [
+    "Same participant/device; no overall accuracy claim or external ground-truth form video.",
+    "Normal intent is inferred from the requested trial until owner confirmation; no independent video verification of every rep or physical boundary.",
+    "No automatic camera-view verification; side view is user declared.",
+    "Rep five resolved on subsequent small flexion; this is not a successful stable-Finish test. The additional incomplete event is not a sixth rep.",
+    "Models run in experimental logging only; spoken corrections still use fixed rules.",
+    "Final-return usability remains open; no thresholds were loosened to clear this recording."
+  ],
+  "next_step": "Owner reports five reps and no additional curl, with no clear recollection of correction or post-set bend. Next: five incomplete-extension left-arm curls on the same v0.6 with left side nearest camera. Separate left-arm elbow-movement trial and conservative learned-feedback policy follow. Retain Finish usability as open.",
+  "preservation_verification": {
+    "previous_project_snapshot_payloads_unchanged": 111,
+    "all_three_prior_v06_trial_audits_unchanged": true,
+    "v06_apk_sha256_unchanged": "812186271c9c05da553a7027c76e11966cbe98bbcf95ef7ee811394edbb930b1",
+    "v06_source_and_validation_snapshot_sha256_unchanged": "f99f070bd11776248480c25ad04533808fc31ddfc6fad32be1bcbbb1e9402184"
+  }
+}

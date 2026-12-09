@@ -1,0 +1,39 @@
+{
+  "schema": "squat-depth-development-v2",
+  "purpose": "Compare bottom-local thigh geometry with the frozen knee-only prototype; controlled phone validation only",
+  "label_scope": "Trainer-intended reference versus shallow depth, visually screened; not an independently validated clinical criterion",
+  "source": "v1 original development videos and original completed cycles only",
+  "fitting_membership": "exact v1 frozen fitting_rep_keys (91 cycles); original visual exclusions preserved",
+  "final_test_used_for_selection": false,
+  "phone_labels_used_for_fitting": false,
+  "phone_examples_role": "already explored, uncertain-label diagnostic examples; not independent evaluation",
+  "bottom_neighbourhood_ms": 200,
+  "minimum_reliable_bottom_samples": 3,
+  "quality": "unchanged v1 entire-cycle confidence, fraction, gap and bottom evidence requirements",
+  "features": {
+    "knee_bottom_median": "median raw selected-leg pixel knee angle in reliable samples within +/-200ms of the observed flexion peak",
+    "hip_above_knee_bottom_median": "median ((knee_y-hip_y)*image_height / projected_femur_length_pixels), same reliable bottom samples"
+  },
+  "primary_candidate": "bottom_knee_and_thigh",
+  "comparators": ["frozen_knee_p10", "bottom_knee_only", "bottom_thigh_only"],
+  "estimator": {"type": "logistic_regression", "C": 1.0, "class_weight": "balanced", "max_iter": 2000},
+  "scaling": "weighted standardization fitted only on each training fold",
+  "weighting": "equal total weight per original recording",
+  "cross_validation": {"split_unit": "original_video_sha256", "folds": 3, "seed": 20261206},
+  "score_margin": 0.8,
+  "score_is_calibrated_confidence": false,
+  "acceptance": {
+    "minimum_grouped_oof_macro_f1": 0.9,
+    "maximum_grouped_oof_reference_false_positive_fraction": 0.1,
+    "all_v1_quality_gates_preserved": true,
+    "no_automatic_promotion_from_phone_predictions": true,
+    "further_live_phone_validation_required": true
+  },
+  "limitations": [
+    "One trainer and intended folder labels; cross-person shallow detection remains unvalidated.",
+    "Projected thigh geometry assumes a fixed upright side view and is sensitive to view/pitch/landmark errors.",
+    "A camera/pose hip landmark is not an exact anatomical hip crease.",
+    "No changing thresholds to force the uncertain brother recording to show two shallow labels.",
+    "No refitting or replacing v1 artifacts; any accepted candidate is separately versioned."
+  ]
+}

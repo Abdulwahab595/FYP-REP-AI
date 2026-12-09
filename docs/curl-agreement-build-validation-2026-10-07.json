@@ -1,0 +1,197 @@
+{
+  "schema_version": "curl-agreement-build-validation-v1",
+  "completed_at_utc": "2026-10-06T22:48:25.813894+00:00",
+  "version": "0.8-curl-agreement-coach",
+  "version_code": 8,
+  "application_id": "com.repai.dataset.armcheck",
+  "apk": {
+    "path": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\REP-AI-Curl-Coach-v0.8.apk",
+    "sha256": "b3d6503841cf9cf9fc11fa7421f82a45e89cc0cfb76bba0cb2bcaa82131ade1c",
+    "bytes": 62661017,
+    "signature_verified": true,
+    "signer_certificate_sha256": "c4604fc0115e32ebfbe76d443f2f1eb87699452e676b16f9573556206c082ebc",
+    "matches_v06_signer": true
+  },
+  "tests": 124,
+  "failures": 0,
+  "suites": [
+    {
+      "suite": "com.repai.dataset.armcheck.ArmCheckCoreTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "742ef6e307f42f02725007064ad4fcd04cf1139df9a88f2236d6905e3da68b2d"
+    },
+    {
+      "suite": "com.repai.dataset.armcheck.CurlCoachingPolicyTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "99f98b5dc4c475241977679e4f2e7c35646fc2b9dbddadd55d8c198691dc0410"
+    },
+    {
+      "suite": "com.repai.dataset.armcheck.CurlCoachPhoneRegressionTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "7bb66142d70bfbc6ece8111e17502ea4d02cb93d4d5c5df84382e379862a05bd"
+    },
+    {
+      "suite": "com.repai.dataset.armcheck.CurlCoachSessionTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "0b95f428678a7d58a3f5372fb8a441ad0eb8549cbca0c4dc5ddbef59c296afc4"
+    },
+    {
+      "suite": "com.repai.dataset.armcheck.CurlCycleObserverTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "67688e5c3032f1fb9ca5bedc672ec71b943172fc0103b2d0c18e6c0572c7d371"
+    },
+    {
+      "suite": "com.repai.dataset.armcheck.CurlDemoTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "5f2c676f385e82e94d0607bda89536367196bb28603623a94c8d20c7994622ff"
+    },
+    {
+      "suite": "com.repai.dataset.armcheck.CurlFormAssessmentTest",
+      "tests": 18,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "62abe1588d5756609d1d39870fd6e1ec972b91d7fd4fee8b5ec2f7953f7aa5f9"
+    },
+    {
+      "suite": "com.repai.dataset.armcheck.CurlLearnedInputTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "abc7da05a90e2baf6a98fb0416aaa3560e3f17effa979caff77aaf68afa16123"
+    },
+    {
+      "suite": "com.repai.dataset.armcheck.CurlLearnedMathTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "d20139c9dc3145913c67a4bef9094729fd1cd2565990df4121108e064765723f"
+    },
+    {
+      "suite": "com.repai.dataset.armcheck.CurlLearnedModelsTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "b131abe1296d4a38aa7af0b65b69babc6f3cc0d0fdde8b03b2d5b5b92cff937f"
+    },
+    {
+      "suite": "com.repai.dataset.armcheck.CurlPendingReturnTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "6067f6f8ef55258100ca529005738fb89f5f9b7555a795c03734c354e1fbbab4"
+    },
+    {
+      "suite": "com.repai.dataset.armcheck.CurlRepMeasurementsTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "450361e5109c9c05087d7f05e392b58b2e5f48fc0375496a198eca299f509234"
+    },
+    {
+      "suite": "com.repai.dataset.armcheck.CurlSpeechPolicyTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "a14794bae2f6bd5bc02d02bade87357540226176860d8f7f978e426e433df7f7"
+    },
+    {
+      "suite": "com.repai.dataset.ExampleUnitTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sha256": "7c7157a506e7a16d2e9cf8ce7648d40cdabe2912a0679d2c6af0753e966b9403"
+    }
+  ],
+  "lint": {
+    "Warning": 77
+  },
+  "lint_report_sha256": "416a12208a6175552516c169d1ba30f6980fcbb95cee1b487c1a65accec5d28e",
+  "build_log": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\curl-agreement-v08-build-2026-10-07.log",
+  "build_log_sha256": "ea10a414add10eb02549ee4e284366b6cdae4cd22f07745b38e78ffac54a4d34",
+  "model_asset_sha256": "a7f25ab79bae3f040440043f7145e5b131f18aae21c0ba2fa97be8975435630e",
+  "frozen_ml_payloads_verified": 4,
+  "trained_weights_changed": false,
+  "coaching_policy_id": "per-issue-model-rule-agreement-v1",
+  "runtime_mode": "experimental_model_rule_agreement",
+  "learned_controls_spoken_feedback_in_confirmed_setup": true,
+  "form_coaching_disabled_on_model_load_failure": true,
+  "physical_phone_validation_complete": false,
+  "new_population_accuracy_established": false,
+  "source_hashes": {
+    "android/app/src/androidTest/java/com/repai/dataset/ExampleInstrumentedTest.kt": "9865e5ca2e88a4d59a568edc5c0e6e10edbc2f9612d3d0c7f145e634c310eca5",
+    "android/app/src/main/java/com/repai/dataset/armcheck/ArmCheckActivity.kt": "ecb8c62485c0796c220bb28267f2a068c00bdbbfee0b26c47e82b65f9c3d735e",
+    "android/app/src/main/java/com/repai/dataset/armcheck/ArmCheckCapture.kt": "53b7e1a5dd22c88543ce68e7cb0f79c13b68c6692cb115083200e11ad5b29d2a",
+    "android/app/src/main/java/com/repai/dataset/armcheck/ArmCheckCore.kt": "e023f34a000ab9b642ec8b6bec7d689ff6ee94432b3d42a34a4f387dcee6cb64",
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlCoachingPolicy.kt": "5516fd989e663c5ee9ffc57c84818ed5924a5dd789dc1f02d28eb44c975f1870",
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlCoachSession.kt": "2f61547a327f84964baf9fbefeda70635cd552b1553016bfe1867116db89fab5",
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlCycleObserver.kt": "4eeca369bf60b0e297bb22edf650c1d9ed0d82fc5e80fd68812bd7785a130890",
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlDemoPresentation.kt": "341b3c747b8cf3d6aca6ad7f78d6f247edf8e2e2cd6f9370ee85713c160afd69",
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlFormAssessment.kt": "1036d76f4e77ee0fd7d5692cea09ce9ada863a32dc6680f1e636e7a3924aad46",
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlLearnedInput.kt": "dd8f64041198518540234520a8a91213770b4b7742aefe6704906f5334afb926",
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlLearnedMath.kt": "eb139e22fab1def48943ddea2dce14921551e0fdbc351d31b5cbe9e59d081775",
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlLearnedModels.kt": "903a36a48398b05e7cdc7507fe5cab3d551c010310fdafd6352c689053fbd7b8",
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlPendingReturn.kt": "3e58b2bd1939d821a359d07209c91dd5bd030ee47b2384ac453913864b4b825b",
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlRepMeasurements.kt": "0b14461e0c52834949af24220298827ff2a8a2a3428a8172af6b40db9537a1d2",
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlSpeechPolicy.kt": "62ad089ab3b5d9aa9a104da33d8c297fc2673d3fd365cb66eb5c162c0bfd8b3b",
+    "android/app/src/main/java/com/repai/dataset/camera/CameraManager.kt": "ee1ff84f662da97775d36050d7b31ffd82a46bc5660dc6aff66653aa112aa78f",
+    "android/app/src/main/java/com/repai/dataset/features/FeatureExtractor.kt": "5dccf83424d3f51213feac0d631040440428b82785cc5acc3288e162422b5034",
+    "android/app/src/main/java/com/repai/dataset/model/ExerciseType.kt": "141ea49da89be400e3eb7167a1af41389f066ad8a093d65b3436500ae8caa337",
+    "android/app/src/main/java/com/repai/dataset/model/FrameData.kt": "6640faa0e46cb8ecbaa2e3292cf5986e06effc9c66944a2a55680284f84c7f46",
+    "android/app/src/main/java/com/repai/dataset/model/FrameFeatures.kt": "7828e2ece5f03f67e3643eeedf172a9182c0dd12f3b8acc9c0188ceaae9b087d",
+    "android/app/src/main/java/com/repai/dataset/model/FrameRecord.kt": "958ca51180b6ed183bd84a972343b13dc39c66606db461a38de9f5a531ff8881",
+    "android/app/src/main/java/com/repai/dataset/model/RepData.kt": "7879d719d81a1914e3bbc8ee8727e654019bbf2d1f22924d24d0c3d2c0befdea",
+    "android/app/src/main/java/com/repai/dataset/model/SessionBuilder.kt": "29156803354b3c6443a17131047bb7ba5d82a190c5073bf416ca7c0109268493",
+    "android/app/src/main/java/com/repai/dataset/model/SessionData.kt": "27737896b0aa19a9a87f45e3d60404d1bc69a50d166977f2af72a4dc15af2a23",
+    "android/app/src/main/java/com/repai/dataset/pose/PoseEstimator.kt": "cf249c48d9b6c5866019a194511105a52579fe040a62190ddf7bd03b49743d1a",
+    "android/app/src/main/java/com/repai/dataset/rep/CurlRepDetector.kt": "98aca532cff6ecdcc26d9e5cd904b39c9223b73cb4ddb8e15d2d63d28c79b4a4",
+    "android/app/src/main/java/com/repai/dataset/rep/RepDetector.kt": "bf959cfde96e41a905e3a6f1017b78e41e5f1b5c7d5e2fb4bc44176e84fde022",
+    "android/app/src/main/java/com/repai/dataset/rep/ShoulderPressRepDetector.kt": "a5bbe731178b8bc6791ccbcb0fa9f31f3eb4d68783230965226b5357da5ccc76",
+    "android/app/src/main/java/com/repai/dataset/ui/MainActivity.kt": "845d6f095d92f8f8641ac35d0980ec61625b5050c81ce5ee4de1d14e273a1241",
+    "android/app/src/main/java/com/repai/dataset/ui/theme/Color.kt": "daf0f285bd596a64b9bedc10c6ac29dab95a64240b831fbd66a7270f53ccd069",
+    "android/app/src/main/java/com/repai/dataset/ui/theme/Theme.kt": "52c1181aca26dfa3e06de67ec64423dfbeb17d077aa10cc2e88fb211fec9f8cb",
+    "android/app/src/main/java/com/repai/dataset/ui/theme/Type.kt": "046d7865e2ea5d001deee9dae61e243f10e48a32548b57a3188387798a3c8f69",
+    "android/app/src/test/java/com/repai/dataset/armcheck/ArmCheckCoreTest.kt": "d121cea2dc2910b41ec7202498adda0458f71337378051fac3672435d25247e4",
+    "android/app/src/test/java/com/repai/dataset/armcheck/CurlCoachingPolicyTest.kt": "a52afce8cc4afd5decf6ca2cf58e7ce2c929d2f6ffcb9c67ff2c0555b4eca028",
+    "android/app/src/test/java/com/repai/dataset/armcheck/CurlCoachPhoneRegressionTest.kt": "3a160b4e3e213081a8aa69c07822bd0be1db0cf7024aff22ff5419d002360709",
+    "android/app/src/test/java/com/repai/dataset/armcheck/CurlCoachSessionTest.kt": "690692118ee248a6aed7abaea6f870b05767f35f4d154ee9953990e04c6737ff",
+    "android/app/src/test/java/com/repai/dataset/armcheck/CurlCycleObserverTest.kt": "2056178221377ccacbc0caa8247438a29b6abec8e2ad93f2d05a6f6931e94522",
+    "android/app/src/test/java/com/repai/dataset/armcheck/CurlDemoTest.kt": "e24cdb95a059e26dd7de1ead1fa2513c02a278418c901cf5c7498e91a4114e30",
+    "android/app/src/test/java/com/repai/dataset/armcheck/CurlFormAssessmentTest.kt": "e7fad272ed3ef58a7194abc2cde434a31c2811553d9ca24642d2901990264616",
+    "android/app/src/test/java/com/repai/dataset/armcheck/CurlLearnedInputTest.kt": "6b70f23708a99af6ca6960bbd6bd21e8113fbba3d526b69e740347397e04847c",
+    "android/app/src/test/java/com/repai/dataset/armcheck/CurlLearnedMathTest.kt": "0bccbc3f162db5a0c9e21e581b1c54131b1d24597ba1188435393fd2c2c666a4",
+    "android/app/src/test/java/com/repai/dataset/armcheck/CurlLearnedModelsTest.kt": "d738521b696845ded3d800c4c97b05b39f6f343947d4b07cd5cda47b8e6f397e",
+    "android/app/src/test/java/com/repai/dataset/armcheck/CurlPendingReturnTest.kt": "f3fa8077a262462c326f8748bbaeca845746aee03c9d495c70cb208dc3f3d801",
+    "android/app/src/test/java/com/repai/dataset/armcheck/CurlRepMeasurementsTest.kt": "883cf326a5cbeb01a7172ab32a1909ca5be9f5511c180ebe370f0c31201b316e",
+    "android/app/src/test/java/com/repai/dataset/armcheck/CurlSpeechPolicyTest.kt": "0536b318bfd6cdd0c107c30b68d3f6b8044a0121d19c07cf0d183d8ac57f2167",
+    "android/app/src/test/java/com/repai/dataset/ExampleUnitTest.kt": "6b9be9de4143a63daaf7af4cdc3225bafb7e7ea1d08e615bd3077f4ac8e889cd",
+    "android/app/build.gradle.kts": "7bd6941c4b916ab04bfa01422ac40e177d0cff548b9cd4138850c7d4fd28eeb1",
+    "android/tools/run_kotlin_checks.ps1": "ebe932774952a93645c0662a2037f6ef559bb566fd8dec55828df33f96d6894c"
+  },
+  "next_step": "Install v0.8 over the existing app; one eight-normal-right-arm set on fixed support, hold for Finish readiness, export and report any form speech. Then staged error/left/mixed-set checks."
+}

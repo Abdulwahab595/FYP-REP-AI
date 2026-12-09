@@ -1,0 +1,511 @@
+{
+  "schema_version": "curl-mobile-coach-validation-v1",
+  "completed_at_utc": "2026-10-05T09:22:29.110698+00:00",
+  "version": "0.4-curl-coach-preview",
+  "version_code": 4,
+  "application_id": "com.repai.dataset.armcheck",
+  "apk": {
+    "path": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\REP-AI-Curl-Coach-v0.4.apk",
+    "bytes": 62737127,
+    "sha256": "44cfdcf9d3a58d854001fa33997bbd97cc8b3f82a9374ee03d4ef0293e2ed601",
+    "signature_verified": true,
+    "signer_certificate_sha256": "c4604fc0115e32ebfbe76d443f2f1eb87699452e676b16f9573556206c082ebc",
+    "matches_v03_signer": true
+  },
+  "build": {
+    "passed": true,
+    "tasks": [
+      "assembleDebug",
+      "testDebugUnitTest",
+      "lintDebug"
+    ],
+    "reproduction": "android/tools/build_coach_preview.ps1",
+    "log": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\curl-coach-build.log",
+    "log_sha256": "7511c16f0f5c7d77a953362c98139fd81185a384828c382effc1816152fc761e"
+  },
+  "jvm_tests": {
+    "tests": 87,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": [
+      {
+        "name": "com.repai.dataset.armcheck.ArmCheckCoreTest",
+        "tests": 16,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "report": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\build\\test-results\\testDebugUnitTest\\TEST-com.repai.dataset.armcheck.ArmCheckCoreTest.xml",
+        "sha256": "e09b7bb548cf8a34363a3f467cfd8816a0fc435099cb925acc322f9789d84275"
+      },
+      {
+        "name": "com.repai.dataset.armcheck.CurlCoachSessionTest",
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "report": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\build\\test-results\\testDebugUnitTest\\TEST-com.repai.dataset.armcheck.CurlCoachSessionTest.xml",
+        "sha256": "42977e535d6b6beeeaa21d294107e293233f10363e5dd20d429b3b03fc890c79"
+      },
+      {
+        "name": "com.repai.dataset.armcheck.CurlCycleObserverTest",
+        "tests": 16,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "report": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\build\\test-results\\testDebugUnitTest\\TEST-com.repai.dataset.armcheck.CurlCycleObserverTest.xml",
+        "sha256": "f4dd3ffd97e6784319424ef6b3f34d57a0b03bd70b23dfa7aa5cf8380d0a604a"
+      },
+      {
+        "name": "com.repai.dataset.armcheck.CurlDemoTest",
+        "tests": 7,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "report": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\build\\test-results\\testDebugUnitTest\\TEST-com.repai.dataset.armcheck.CurlDemoTest.xml",
+        "sha256": "9ca9882c183321e75a97692662e3364c9e4eafe4081eb33b6ceab003125f7b04"
+      },
+      {
+        "name": "com.repai.dataset.armcheck.CurlFormAssessmentTest",
+        "tests": 16,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "report": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\build\\test-results\\testDebugUnitTest\\TEST-com.repai.dataset.armcheck.CurlFormAssessmentTest.xml",
+        "sha256": "75fa719bf3704bcf6fd5900104c7a311ded7c7e749123b561adce98743c434f7"
+      },
+      {
+        "name": "com.repai.dataset.armcheck.CurlPendingReturnTest",
+        "tests": 10,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "report": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\build\\test-results\\testDebugUnitTest\\TEST-com.repai.dataset.armcheck.CurlPendingReturnTest.xml",
+        "sha256": "00e4a126c24958d5dac9b9bb88618ca07eda63d1c730824e8575318a0d7423ec"
+      },
+      {
+        "name": "com.repai.dataset.armcheck.CurlRepMeasurementsTest",
+        "tests": 13,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "report": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\build\\test-results\\testDebugUnitTest\\TEST-com.repai.dataset.armcheck.CurlRepMeasurementsTest.xml",
+        "sha256": "06fc98aa7fdfe982e1645ca81646191f8a22718332ee4327f8bdffb24e9043d6"
+      },
+      {
+        "name": "com.repai.dataset.ExampleUnitTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "report": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\build\\test-results\\testDebugUnitTest\\TEST-com.repai.dataset.ExampleUnitTest.xml",
+        "sha256": "8bdcc45968644e8edceab62230d084d495fd3ea77ec816529779aefbe53ba385"
+      }
+    ]
+  },
+  "lint": {
+    "errors": 0,
+    "severities": {
+      "Warning": 77
+    },
+    "warnings_by_id": {
+      "ObsoleteLintCustomCheck": 1,
+      "OldTargetApi": 1,
+      "UnusedAttribute": 1,
+      "RedundantLabel": 1,
+      "GradleDependency": 8,
+      "LockedOrientationActivity": 1,
+      "Overdraw": 1,
+      "UnusedResources": 7,
+      "ButtonStyle": 3,
+      "SmallSp": 1,
+      "UseTomlInstead": 1,
+      "SetTextI18n": 41,
+      "HardcodedText": 5,
+      "RtlSymmetry": 5
+    },
+    "report": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\rep-ai-curl-coach\\android\\app\\build\\reports\\lint-results-debug.xml",
+    "sha256": "60ce083dd0b8d41d1f03b9612bf0068db534fa32a2e32baad3a9501c73ef3614"
+  },
+  "source_snapshot": {
+    "path": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\work\\curl-coach-v0.4-verified-source.zip",
+    "sha256": "91675f6e942d926fb80d7b4ef4a8e5bad2bfcc29234b838d998d38ede39cc3cc",
+    "file_count": 91
+  },
+  "sources": [
+    {
+      "path": "android/.gitignore",
+      "sha256": "703238443066325af08e3868d1e4b571a633baf68fcc93e323f0066999a97e1b"
+    },
+    {
+      "path": "android/app/.gitignore",
+      "sha256": "5c3174b74edc6f2b9e0743594b8bd3c7f31e4f4405758cc9872b3fe1de1d28b4"
+    },
+    {
+      "path": "android/app/build.gradle.kts",
+      "sha256": "1d91708914d9c462cc569f6d8087e2fec74eeb36a5fe158e7aea43a809d492b4"
+    },
+    {
+      "path": "android/app/proguard-rules.pro",
+      "sha256": "56fd960cf225f6ca40f982b13a5dbb0d8bc3dfde13ff76422825c6070d0a1890"
+    },
+    {
+      "path": "android/app/src/androidTest/java/com/repai/dataset/ExampleInstrumentedTest.kt",
+      "sha256": "9865e5ca2e88a4d59a568edc5c0e6e10edbc2f9612d3d0c7f145e634c310eca5"
+    },
+    {
+      "path": "android/app/src/main/AndroidManifest.xml",
+      "sha256": "42e2d8ce535d65746d34e5eb178213488c5b9f5484e6d133b443e5ffbb8f39fd"
+    },
+    {
+      "path": "android/app/src/main/assets/pose_landmarker_lite.task",
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+    },
+    {
+      "path": "android/app/src/main/ic_launcher-playstore.png",
+      "sha256": "f208e54a33219fbad9e49a852862b33f9ac5cdd9e8ec1d8cdfc960a5351cf3aa"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/armcheck/ArmCheckActivity.kt",
+      "sha256": "430e1fd53262c5633d29bca227a930c5b8db2b01bae8dca5f82677821fc37e23"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/armcheck/ArmCheckCapture.kt",
+      "sha256": "93590f5f0b3cae7333dec4a7f537abe71c37774432c463ba57d0fa5b6eb1e229"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/armcheck/ArmCheckCore.kt",
+      "sha256": "e023f34a000ab9b642ec8b6bec7d689ff6ee94432b3d42a34a4f387dcee6cb64"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/armcheck/CurlCoachSession.kt",
+      "sha256": "c48d376fb7dec6521c76eced3405696247e28d1ba890cca47ea8ba22760441e2"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/armcheck/CurlCycleObserver.kt",
+      "sha256": "4eeca369bf60b0e297bb22edf650c1d9ed0d82fc5e80fd68812bd7785a130890"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/armcheck/CurlDemoPresentation.kt",
+      "sha256": "341b3c747b8cf3d6aca6ad7f78d6f247edf8e2e2cd6f9370ee85713c160afd69"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/armcheck/CurlFormAssessment.kt",
+      "sha256": "08b707488bf969a4d3aacf018cdfc0345aac5def22dfe555fdd151d7039836e4"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/armcheck/CurlPendingReturn.kt",
+      "sha256": "96c9ec4b0143bb0589163dea3eadeaf0933cafd8e2d225327e8ae250a43b85dd"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/armcheck/CurlRepMeasurements.kt",
+      "sha256": "0b14461e0c52834949af24220298827ff2a8a2a3428a8172af6b40db9537a1d2"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/camera/CameraManager.kt",
+      "sha256": "ee1ff84f662da97775d36050d7b31ffd82a46bc5660dc6aff66653aa112aa78f"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/features/FeatureExtractor.kt",
+      "sha256": "5dccf83424d3f51213feac0d631040440428b82785cc5acc3288e162422b5034"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/model/ExerciseType.kt",
+      "sha256": "141ea49da89be400e3eb7167a1af41389f066ad8a093d65b3436500ae8caa337"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/model/FrameData.kt",
+      "sha256": "6640faa0e46cb8ecbaa2e3292cf5986e06effc9c66944a2a55680284f84c7f46"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/model/FrameFeatures.kt",
+      "sha256": "7828e2ece5f03f67e3643eeedf172a9182c0dd12f3b8acc9c0188ceaae9b087d"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/model/FrameRecord.kt",
+      "sha256": "958ca51180b6ed183bd84a972343b13dc39c66606db461a38de9f5a531ff8881"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/model/RepData.kt",
+      "sha256": "7879d719d81a1914e3bbc8ee8727e654019bbf2d1f22924d24d0c3d2c0befdea"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/model/SessionBuilder.kt",
+      "sha256": "29156803354b3c6443a17131047bb7ba5d82a190c5073bf416ca7c0109268493"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/model/SessionData.kt",
+      "sha256": "27737896b0aa19a9a87f45e3d60404d1bc69a50d166977f2af72a4dc15af2a23"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/pose/PoseEstimator.kt",
+      "sha256": "cf249c48d9b6c5866019a194511105a52579fe040a62190ddf7bd03b49743d1a"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/rep/CurlRepDetector.kt",
+      "sha256": "98aca532cff6ecdcc26d9e5cd904b39c9223b73cb4ddb8e15d2d63d28c79b4a4"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/rep/RepDetector.kt",
+      "sha256": "bf959cfde96e41a905e3a6f1017b78e41e5f1b5c7d5e2fb4bc44176e84fde022"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/rep/ShoulderPressRepDetector.kt",
+      "sha256": "a5bbe731178b8bc6791ccbcb0fa9f31f3eb4d68783230965226b5357da5ccc76"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/ui/MainActivity.kt",
+      "sha256": "845d6f095d92f8f8641ac35d0980ec61625b5050c81ce5ee4de1d14e273a1241"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/ui/theme/Color.kt",
+      "sha256": "daf0f285bd596a64b9bedc10c6ac29dab95a64240b831fbd66a7270f53ccd069"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/ui/theme/Theme.kt",
+      "sha256": "52c1181aca26dfa3e06de67ec64423dfbeb17d077aa10cc2e88fb211fec9f8cb"
+    },
+    {
+      "path": "android/app/src/main/java/com/repai/dataset/ui/theme/Type.kt",
+      "sha256": "046d7865e2ea5d001deee9dae61e243f10e48a32548b57a3188387798a3c8f69"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/bg_button_exercise.xml",
+      "sha256": "07abcc8cf514468975e7c1c87cce3a04952df57079701def015436bdc85b0f58"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/bg_button_stop.xml",
+      "sha256": "3ef4067c6bcb30650000d8bfe37a51ff9beb0e5fdca69c2cad4c2e54b0558210"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/bg_card.xml",
+      "sha256": "27f4939841ceed5edc911d8edb39b3ecb8867cfd91787a8d3fc20cb25e68803f"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/bg_chip.xml",
+      "sha256": "17ac6fdd3a9801ffbb83d6c18e6e5991a9875bdc12d68ff1ef58d59394484638"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/bg_rec_dot.xml",
+      "sha256": "5f174d77cdbd86e823875932953edadf06db29050c24e4c5d966b76f19cf7244"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_launcher_background.xml",
+      "sha256": "e32765639e1658427cb9821350571c37859d8a8f0a9d12c0d8f7c15913a20a93"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_launcher_foreground.xml",
+      "sha256": "01d1a6a6c1234eb7fe270d097eb283d72b9c95ae5118886f1b6573aad280f1f7"
+    },
+    {
+      "path": "android/app/src/main/res/layout/activity_main.xml",
+      "sha256": "00d17492774154accc31c36fb5f3dd784fbcca783ffee112342b9e01289fb9f8"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "sha256": "c74e86233a543e9e03e93697cf01170e0cd7dff7ff1b82532764aede79683eb0"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "sha256": "c74e86233a543e9e03e93697cf01170e0cd7dff7ff1b82532764aede79683eb0"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-hdpi/ic_launcher.webp",
+      "sha256": "95435e6f63ea56c1aa2805d552595d7a604abb340be1ab67151c077db1376344"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.webp",
+      "sha256": "cbe716b7982039afe99b7296df007bf7f6868ff792c15d3ff53775674c67efa0"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp",
+      "sha256": "c7b389d3c5a9545dca256368e97cef15af643e5f0e8faccfda2955bcccba5c73"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-mdpi/ic_launcher.webp",
+      "sha256": "a55b776704c97f5b7f09f812fb620d03760421b1afb6b53bbdc6966c3225907b"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.webp",
+      "sha256": "9e5ee13dfb5ca4ec7ad56d2d18ab7fec5bca7e6f630c6cf960f956690350f706"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp",
+      "sha256": "0c1532a0005e0e0019159ef43dbea58a287fa5ffd383b9f26a7898b1b0951478"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher.webp",
+      "sha256": "b6ffa6cb091059ec548a76805ad3df178cd66dcb87021af2a34a600b76644290"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.webp",
+      "sha256": "29f506fc8c5d558dd620565949d113ce190190af52fe74b7c319f3157528d8c7"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp",
+      "sha256": "0788554d878e384f8ca704c157ccc4718445d5a6793cbf14d3442df93f29d7d7"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
+      "sha256": "78da4225f06732182de6ddac55f1a8e144544a7842b8400119606f06d54f2338"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.webp",
+      "sha256": "aa807541516562c3248d9758dab852793b92217aa9c645c518ec79dc6262f004"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp",
+      "sha256": "5fbb2ba2d5b0fd7d915b91b8598a9ba5f06a87f6fb5249e032ecdf93e35e6d6c"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "sha256": "7b1a9c74f3a0f73c591cc8b87c27373ea8e609e341cdf80772ac3af865af3f7f"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.webp",
+      "sha256": "5ba9422f7d37ea948a5651bd28d73e60a2634853aae1730c8967a86c9451457d"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+      "sha256": "c3b9eb8c831fa48b7f61744c9c6c153bb42a5d3ee69c57fa45038704e3d503c0"
+    },
+    {
+      "path": "android/app/src/main/res/values/colors.xml",
+      "sha256": "7d5570254e78e4358e7611f392aa9504d332284a3c227a00275cb2faa68eb231"
+    },
+    {
+      "path": "android/app/src/main/res/values/strings.xml",
+      "sha256": "2c1b5ac6713bee421be87a66212312d388df56e5c0e56ae065660a8af1b00e0a"
+    },
+    {
+      "path": "android/app/src/main/res/values/themes.xml",
+      "sha256": "83d25bd73d6133229670db857868d7319f9d61b35a9f1713bab28b78dc0af991"
+    },
+    {
+      "path": "android/app/src/main/res/xml/backup_rules.xml",
+      "sha256": "6cf1a27e6807b1d24e41d3fbe7ddc1bfe1f42226027964f6eaf477d71b43b283"
+    },
+    {
+      "path": "android/app/src/main/res/xml/data_extraction_rules.xml",
+      "sha256": "cb1fc47ab4a984530ed60e0e6ee638929c3038290e7e7e0b4b03a3a30fbe7381"
+    },
+    {
+      "path": "android/app/src/test/java/com/repai/dataset/armcheck/ArmCheckCoreTest.kt",
+      "sha256": "d121cea2dc2910b41ec7202498adda0458f71337378051fac3672435d25247e4"
+    },
+    {
+      "path": "android/app/src/test/java/com/repai/dataset/armcheck/CurlCoachSessionTest.kt",
+      "sha256": "e1f32780bd5bfaf4bdda95e9f212d0fed5fa1b1097aa44caa1f309a7236659c5"
+    },
+    {
+      "path": "android/app/src/test/java/com/repai/dataset/armcheck/CurlCycleObserverTest.kt",
+      "sha256": "2056178221377ccacbc0caa8247438a29b6abec8e2ad93f2d05a6f6931e94522"
+    },
+    {
+      "path": "android/app/src/test/java/com/repai/dataset/armcheck/CurlDemoTest.kt",
+      "sha256": "e24cdb95a059e26dd7de1ead1fa2513c02a278418c901cf5c7498e91a4114e30"
+    },
+    {
+      "path": "android/app/src/test/java/com/repai/dataset/armcheck/CurlFormAssessmentTest.kt",
+      "sha256": "c4fcda48fae7c80901da4f6b3dc6061565167102ab4bc3a5a047c57803762d61"
+    },
+    {
+      "path": "android/app/src/test/java/com/repai/dataset/armcheck/CurlPendingReturnTest.kt",
+      "sha256": "9cedbd880113ec163e2b1e5683daef9c23da57a1811d6da38eb7ad807f22e261"
+    },
+    {
+      "path": "android/app/src/test/java/com/repai/dataset/armcheck/CurlRepMeasurementsTest.kt",
+      "sha256": "883cf326a5cbeb01a7172ab32a1909ca5be9f5511c180ebe370f0c31201b316e"
+    },
+    {
+      "path": "android/app/src/test/java/com/repai/dataset/ExampleUnitTest.kt",
+      "sha256": "6b9be9de4143a63daaf7af4cdc3225bafb7e7ea1d08e615bd3077f4ac8e889cd"
+    },
+    {
+      "path": "android/app/src/test/resources/curl_development_return_replay.json",
+      "sha256": "78891d67e31e5febee4b32078debd8d96b737833154550164838567fb0a6bf5d"
+    },
+    {
+      "path": "android/app/src/test/resources/curl_phone_replay.json",
+      "sha256": "6db649c140b8981b5f9d09075cf2b93534e16363cdcd761fac5cdd0f9bae61c3"
+    },
+    {
+      "path": "android/build.gradle.kts",
+      "sha256": "f1ee8dbbe37fe975165088ad78ffb3bd658a45081e2ec90b2ba3eaa13fe866e5"
+    },
+    {
+      "path": "android/DATASET_SPEC.md",
+      "sha256": "7ed77e40cea2944c6ad3c1dfac0c59f8a81fd8d1afb6b0bb85d67ec280fbbafc"
+    },
+    {
+      "path": "android/gradle/gradle-daemon-jvm.properties",
+      "sha256": "231649d2f8e8dc24310f18c921e3ae33fd2715b7f48a7ddcaf27a85003e0729a"
+    },
+    {
+      "path": "android/gradle/libs.versions.toml",
+      "sha256": "1d15f6b9b1ecd154eeb932a9d927d760f200d909e43e072d409cdf60a86d3971"
+    },
+    {
+      "path": "android/gradle/wrapper/gradle-wrapper.jar",
+      "sha256": "76805e32c009c0cf0dd5d206bddc9fb22ea42e84db904b764f3047de095493f3"
+    },
+    {
+      "path": "android/gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "5d60f3b8bf45b39a55aa337766a8062b9ff282e6d91948d81df90c9400662302"
+    },
+    {
+      "path": "android/gradle.properties",
+      "sha256": "e7657f311358074d8a1f1965256d9a828c16b58a66921ecc94916ef90a8388fa"
+    },
+    {
+      "path": "android/gradlew",
+      "sha256": "3238afb2aed5cb16eb7d6718077e7138059108f007b54179e9cc157c5a6e0e89"
+    },
+    {
+      "path": "android/gradlew.bat",
+      "sha256": "1d297e00bd21de3ace22b4d7f2de1f9dfa858883d66bbf7c1ccbecccec8f4f3b"
+    },
+    {
+      "path": "android/README.md",
+      "sha256": "a48a679948d1e9466348b3422409bd15ea7ffa2c0143dfd8cbf22aad3f475aeb"
+    },
+    {
+      "path": "android/settings.gradle.kts",
+      "sha256": "6f1401b4764717f02a98c366aa84d3689de46b18328af10389e4049e57cb24d9"
+    },
+    {
+      "path": "android/TASK_STATUS.md",
+      "sha256": "f082e85c753188f8cd25ed07b3a71c9e1c9730eafa7f3546eaf9e36d41060f58"
+    },
+    {
+      "path": "android/TECHNICAL_IMPLEMENTATION_MANUAL.md",
+      "sha256": "fb0638a7d4ba6344a5cbdcc2d9f72818c0a383ab4bedee8ce9cbfb1df4cf1e32"
+    },
+    {
+      "path": "android/tools/build_coach_preview.ps1",
+      "sha256": "829247f2d237e833da2bb8b4bf62ea3a9c13caf4f20df2dc62ee050210749147"
+    },
+    {
+      "path": "android/tools/CurlVideoReplay.kt",
+      "sha256": "670e4a2c4aecfe230f22a69e11ce36e32f4c876a83c01408794a2eee6f12cf86"
+    },
+    {
+      "path": "android/tools/README.md",
+      "sha256": "6d017e15ab50ea376ac10d73ba75234095686f9a914b2da653c8c4d9ec7675f4"
+    },
+    {
+      "path": "android/tools/run_kotlin_checks.ps1",
+      "sha256": "f0ff39bc102f2e9245b8dd0c45f4177ff97615d6c203c7e17377104396c03c70"
+    }
+  ],
+  "review": "Independent read-only review; fixed target announcement being interrupted by correction speech.",
+  "physical_phone_tested": false,
+  "emulator_tested": false,
+  "limitations": [
+    "User-declared side view; no automatic view verification or body-turn detection.",
+    "Provisional rules, not a custom-trained form classifier; development videos do not measure independent accuracy.",
+    "Physical camera, speed, voice, layout, lifecycle and export need the v0.4 phone trial.",
+    "Final return can remain unassessed if tracking is lost while reaching for Finish.",
+    "Existing lint warnings remain, including obsolete Compose custom lint checks skipped by lint."
+  ]
+}

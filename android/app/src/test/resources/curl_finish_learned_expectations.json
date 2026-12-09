@@ -1,0 +1,77 @@
+{
+  "scope": "Finish v2 override only. Original parity fixture and previously resolved windows unchanged.",
+  "original_fixture_sha256": "2d4024fb66c4cdd1a0f5dee4890ebe7c1610960f06cd6ceb274572faadd93b0e",
+  "windows": [
+    {
+      "clip": "AbdulIncompleteRangeCurl.mp4",
+      "cycle_id": 8,
+      "start_ms": 36099,
+      "end_ms": 41099,
+      "status": "RESOLVED",
+      "evidence": {
+        "recent_span_degrees": 2.285041067005821,
+        "recent_duration_ms": 400,
+        "age_at_finish_ms": 0,
+        "last_return": {
+          "cycle_id": 8,
+          "observed_cycle": {
+            "status": "COMPLETED",
+            "reason": null,
+            "start_ms": 36099,
+            "flexion_peak_ms": 38199,
+            "end_ms": 41099,
+            "confirmed_at_ms": 41299,
+            "start_extension_degrees": 140.7299802959301,
+            "minimum_elbow_degrees": 42.565568987161754,
+            "end_extension_degrees": 124.0337416078179,
+            "flexion_travel_degrees": 98.16441130876834,
+            "extension_travel_degrees": 81.46817262065615,
+            "sample_count": 53,
+            "maximum_sample_gap_ms": 100,
+            "start_evidence": "SUSTAINED_REVERSAL",
+            "end_evidence": "STABLE_ENDPOINT"
+          },
+          "status": "RESOLVED",
+          "reason": "explicit_set_end_with_stable_return",
+          "return_angle_degrees": 124.0337416078179,
+          "return_timestamp_ms": 41099,
+          "finalized_at_ms": 42199
+        }
+      },
+      "expected": {
+        "incomplete_extension": {
+          "cycle_id": 8,
+          "issue": "incomplete_extension",
+          "side": "right",
+          "feature": 106.94487915039062,
+          "quality_screen_passes": true,
+          "reasons": [],
+          "screen_is_not_deployment_approval": true,
+          "samples": 51,
+          "maximum_gap_ms": 100.0,
+          "required_landmark_indices": [
+            12,
+            14,
+            16
+          ]
+        },
+        "upper_arm_movement": {
+          "cycle_id": 8,
+          "issue": "upper_arm_movement",
+          "side": "right",
+          "feature": 5.046264404058458,
+          "quality_screen_passes": true,
+          "reasons": [],
+          "screen_is_not_deployment_approval": true,
+          "samples": 51,
+          "maximum_gap_ms": 100.0,
+          "required_landmark_indices": [
+            12,
+            14,
+            24
+          ]
+        }
+      }
+    }
+  ]
+}

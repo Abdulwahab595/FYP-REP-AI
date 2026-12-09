@@ -1,0 +1,22 @@
+{
+  "schema_version": "shoulder-extension-preparation-v1",
+  "source_root": "C:/Users/abdul/Downloads/Shoulderpress",
+  "audit_root": "work/rep-ai/shoulder-video-audit-2026-12-08",
+  "random_seed": 417,
+  "participant_id": "trainer_01",
+  "view": "front",
+  "issue": "incomplete_overhead_extension",
+  "minimum_joint_confidence": 0.6,
+  "minimum_cycle_ms": 700,
+  "maximum_cycle_ms": 6000,
+  "minimum_half_cycle_ms": 200,
+  "minimum_peak_excursion_deg": 20,
+  "maximum_reliable_gap_ms": 350,
+  "correct_recordings": {"train": 9, "validation": 3, "test": 3},
+  "incomplete_recordings": {"train": 7, "validation": 3, "test": 3},
+  "excluded": {
+    "correct/1.MOV": "standing/setup only; no observed press cycle",
+    "correct/15.MOV": "exact duplicate of correct/14.MOV",
+    "incomplete_range/23.MOV": "setup/hold only; no completed press cycles"
+  }
+}

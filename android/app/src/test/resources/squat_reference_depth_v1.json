@@ -1,0 +1,45 @@
+{
+  "schema": "squat-reference-depth-phone-v1",
+  "id": "trainer-thigh-reference-aligned-v1",
+  "mode": "phone_validation_preview",
+  "feature": "selected_leg_bottom_thigh_median_relative_to_two_reference_reps",
+  "source_v1_model_sha256": "60ab40012a9d57e26386e2d9e172807252f16e17a8e5922e22a356cd72bd6d40",
+  "source_head_bundle_sha256": "6181085f2d0363826660e417f6ba64bb6156b91673e59473c2dc11b6a48d0e68",
+  "source_development_config_sha256": "5b22dfb42a8e5fbd7633d7c6eeff7ddfe0793778c0e1dc72fceaca63781781fc",
+  "absolute_thigh_parameters": {
+    "mean": 0.6019637974384565,
+    "scale": 0.22910553594921823,
+    "coefficient": 2.9995247426720844,
+    "intercept": -0.13804062181593166
+  },
+  "relative_parameters": {
+    "mean": 0.19191784949660107,
+    "scale": 0.22910553594921823,
+    "coefficient": 2.9995247426720844,
+    "intercept": -0.13804062181593166
+  },
+  "training_reference_center": 0.41004594794185545,
+  "score_margin": 0.8,
+  "score_is_calibrated_confidence": false,
+  "reference": {
+    "accepted_reps_required": 2,
+    "minimum_endpoint_knee_degrees": 150.0,
+    "maximum_feature_difference": 0.2,
+    "lost_tracking_timeout_ms": 2000,
+    "reference_checks_certify_technique": false,
+    "same_person_fixed_camera_required": true,
+    "working_reps_exclude_setup": true
+  },
+  "quality": {
+    "minimum_joint_confidence": 0.8,
+    "minimum_reliable_fraction": 0.9,
+    "minimum_reliable_samples": 8,
+    "maximum_reliable_gap_ms": 400,
+    "bottom_neighbourhood_ms": 200,
+    "minimum_reliable_bottom_samples": 3
+  },
+  "training_people": 1,
+  "training_windows": 91,
+  "new_person_validated": false,
+  "scope": "Target-depth adherence after two user-declared complete reference reps. Quality/model checks do not certify reference technique. Uncertain depth remains unassessed."
+}

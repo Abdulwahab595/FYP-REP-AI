@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/rep_bg_dark">
+
+    <!-- Camera preview — ID preserved (previewView) -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Scrollable card overlay (keeps content off the pinned bottom bar) -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="136dp"
+        android:scrollbars="none"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- Header card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:elevation="4dp"
+                android:padding="16dp"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_chip"
+                    android:text="@string/rep_chip"
+                    android:textColor="@color/rep_accent"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.12"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rep_header_title"
+                    android:textColor="@color/rep_text_primary"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rep_header_subtitle"
+                    android:textColor="@color/rep_text_secondary"
+                    android:textSize="12sp"
+                    android:layout_marginTop="3dp" />
+            </LinearLayout>
+
+            <!-- Compact recording badge (shown only while recording) -->
+            <LinearLayout
+                android:id="@+id/cardRecordingBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:elevation="4dp"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:layout_marginBottom="10dp"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <View
+                        android:layout_width="10dp"
+                        android:layout_height="10dp"
+                        android:background="@drawable/bg_rec_dot"
+                        android:layout_marginEnd="8dp" />
+
+                    <TextView
+                        android:id="@+id/tvRecordingBadge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/rep_badge_default"
+                        android:textColor="@color/rep_text_primary"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rep_badge_subtitle"
+                    android:textColor="@color/rep_text_secondary"
+                    android:textSize="11sp"
+                    android:layout_marginTop="3dp" />
+            </LinearLayout>
+
+            <!-- Session status card -->
+            <LinearLayout
+                android:id="@+id/cardStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:elevation="4dp"
+                android:padding="16dp"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rep_section_status"
+                    android:textColor="@color/rep_text_secondary"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="true"
+                    android:letterSpacing="0.1"
+                    android:layout_marginBottom="10dp" />
+
+                <TextView
+                    android:id="@+id/tvStatusExercise"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rep_status_exercise_default"
+                    android:textColor="@color/rep_text_primary"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView
+                    android:id="@+id/tvStatusLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rep_status_label_default"
+                    android:textColor="@color/rep_text_primary"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rep_target_reps"
+                    android:textColor="@color/rep_text_secondary"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView
+                    android:id="@+id/tvStatusValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rep_status_value_default"
+                    android:textColor="@color/rep_status_ready"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Exercise selection card -->
+            <LinearLayout
+                android:id="@+id/cardExercise"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:elevation="4dp"
+                android:padding="14dp"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rep_section_exercise"
+                    android:textColor="@color/rep_text_secondary"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="true"
+                    android:letterSpacing="0.1"
+                    android:layout_marginBottom="10dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btnSquat"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp"
+                        android:text="@string/rep_btn_squat"
+                        android:textColor="@color/rep_text_primary"
+                        android:textSize="12sp"
+                        android:textAllCaps="false"
+                        android:background="@drawable/bg_button_exercise"
+                        android:stateListAnimator="@null"
+                        android:paddingTop="14dp"
+                        android:paddingBottom="14dp" />
+
+                    <Button
+                        android:id="@+id/btnBicepCurl"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp"
+                        android:text="@string/rep_btn_bicep"
+                        android:textColor="@color/rep_text_primary"
+                        android:textSize="12sp"
+                        android:textAllCaps="false"
+                        android:background="@drawable/bg_button_exercise"
+                        android:stateListAnimator="@null"
+                        android:paddingTop="14dp"
+                        android:paddingBottom="14dp" />
+
+                    <Button
+                        android:id="@+id/btnShoulderPress"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/rep_btn_shoulder"
+                        android:textColor="@color/rep_text_primary"
+                        android:textSize="12sp"
+                        android:textAllCaps="false"
+                        android:background="@drawable/bg_button_exercise"
+                        android:stateListAnimator="@null"
+                        android:paddingTop="14dp"
+                        android:paddingBottom="14dp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Recording label card -->
+            <LinearLayout
+                android:id="@+id/cardLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:elevation="4dp"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rep_section_label"
+                    android:textColor="@color/rep_text_secondary"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="true"
+                    android:letterSpacing="0.1"
+                    android:layout_marginBottom="6dp" />
+
+                <RadioGroup
+                    android:id="@+id/radioLabelGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <RadioButton
+                        android:id="@+id/radioLabel1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Label 1"
+                        android:textColor="@color/rep_text_primary"
+                        android:textSize="14sp"
+                        android:buttonTint="@color/rep_accent"
+                        android:paddingStart="6dp"
+                        android:paddingTop="6dp"
+                        android:paddingBottom="6dp" />
+
+                    <RadioButton
+                        android:id="@+id/radioLabel2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Label 2"
+                        android:textColor="@color/rep_text_primary"
+                        android:textSize="14sp"
+                        android:buttonTint="@color/rep_accent"
+                        android:paddingStart="6dp"
+                        android:paddingTop="6dp"
+                        android:paddingBottom="6dp" />
+
+                    <RadioButton
+                        android:id="@+id/radioLabel3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Label 3"
+                        android:textColor="@color/rep_text_primary"
+                        android:textSize="14sp"
+                        android:buttonTint="@color/rep_accent"
+                        android:paddingStart="6dp"
+                        android:paddingTop="6dp"
+                        android:paddingBottom="6dp" />
+
+                    <RadioButton
+                        android:id="@+id/radioLabel4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Label 4"
+                        android:textColor="@color/rep_text_primary"
+                        android:textSize="14sp"
+                        android:buttonTint="@color/rep_accent"
+                        android:paddingStart="6dp"
+                        android:paddingTop="6dp"
+                        android:paddingBottom="6dp" />
+
+                    <RadioButton
+                        android:id="@+id/radioLabel5"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Label 5"
+                        android:textColor="@color/rep_text_primary"
+                        android:textSize="14sp"
+                        android:buttonTint="@color/rep_accent"
+                        android:paddingStart="6dp"
+                        android:paddingTop="6dp"
+                        android:paddingBottom="6dp" />
+                </RadioGroup>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Pinned bottom action bar — btnStop ID preserved -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:background="@color/rep_scrim_bottom"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="16dp">
+
+        <Button
+            android:id="@+id/btnStop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/rep_btn_stop"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:background="@drawable/bg_button_stop"
+            android:stateListAnimator="@null"
+            android:paddingTop="16dp"
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/rep_footer"
+            android:textColor="@color/rep_text_secondary"
+            android:textSize="11sp"
+            android:gravity="center"
+            android:layout_marginTop="10dp" />
+    </LinearLayout>
+
+</FrameLayout>

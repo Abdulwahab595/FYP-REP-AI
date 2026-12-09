@@ -1,0 +1,910 @@
+{
+  "source_code_root": "C:\\Users\\abdul\\OneDrive\\Desktop\\REP_AI_CONTEXT\\02_CODEBASE\\RepAI_Dataset-Only Squats-knee,hip angle - Copy(backup ka bhi backup)",
+  "source_dataset_root": "C:\\Users\\abdul\\OneDrive\\Desktop\\DATASET_COLLECTION",
+  "source_git_head": "023eacd54049ac74a44eba045b5d63a260dec840",
+  "includes_uncommitted_source_changes": true,
+  "excluded_directories": [
+    ".git",
+    ".gradle",
+    ".idea",
+    ".kotlin",
+    "__pycache__",
+    "build"
+  ],
+  "files": [
+    {
+      "collection": "android",
+      "relative_path": ".gitignore",
+      "sha256": "703238443066325af08e3868d1e4b571a633baf68fcc93e323f0066999a97e1b",
+      "bytes": 225
+    },
+    {
+      "collection": "android",
+      "relative_path": "DATASET_SPEC.md",
+      "sha256": "7ed77e40cea2944c6ad3c1dfac0c59f8a81fd8d1afb6b0bb85d67ec280fbbafc",
+      "bytes": 7051
+    },
+    {
+      "collection": "android",
+      "relative_path": "README.md",
+      "sha256": "a48a679948d1e9466348b3422409bd15ea7ffa2c0143dfd8cbf22aad3f475aeb",
+      "bytes": 13
+    },
+    {
+      "collection": "android",
+      "relative_path": "TASK_STATUS.md",
+      "sha256": "f082e85c753188f8cd25ed07b3a71c9e1c9730eafa7f3546eaf9e36d41060f58",
+      "bytes": 3429
+    },
+    {
+      "collection": "android",
+      "relative_path": "TECHNICAL_IMPLEMENTATION_MANUAL.md",
+      "sha256": "fb0638a7d4ba6344a5cbdcc2d9f72818c0a383ab4bedee8ce9cbfb1df4cf1e32",
+      "bytes": 5886
+    },
+    {
+      "collection": "android",
+      "relative_path": "build.gradle.kts",
+      "sha256": "f1ee8dbbe37fe975165088ad78ffb3bd658a45081e2ec90b2ba3eaa13fe866e5",
+      "bytes": 118
+    },
+    {
+      "collection": "android",
+      "relative_path": "gradle.properties",
+      "sha256": "e7657f311358074d8a1f1965256d9a828c16b58a66921ecc94916ef90a8388fa",
+      "bytes": 881
+    },
+    {
+      "collection": "android",
+      "relative_path": "gradlew",
+      "sha256": "3238afb2aed5cb16eb7d6718077e7138059108f007b54179e9cc157c5a6e0e89",
+      "bytes": 8728
+    },
+    {
+      "collection": "android",
+      "relative_path": "gradlew.bat",
+      "sha256": "1d297e00bd21de3ace22b4d7f2de1f9dfa858883d66bbf7c1ccbecccec8f4f3b",
+      "bytes": 2937
+    },
+    {
+      "collection": "android",
+      "relative_path": "local.properties",
+      "sha256": "69f7c85b8317c591a1649c7298562b18ab69b47167cd3b9a27960db02a144f00",
+      "bytes": 449
+    },
+    {
+      "collection": "android",
+      "relative_path": "settings.gradle.kts",
+      "sha256": "6f1401b4764717f02a98c366aa84d3689de46b18328af10389e4049e57cb24d9",
+      "bytes": 624
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/.gitignore",
+      "sha256": "5c3174b74edc6f2b9e0743594b8bd3c7f31e4f4405758cc9872b3fe1de1d28b4",
+      "bytes": 6
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/build.gradle.kts",
+      "sha256": "65f2507d67dd647b1d971e6b17a2c652bf45788a13d472e5d036573e30d35a68",
+      "bytes": 2084
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/proguard-rules.pro",
+      "sha256": "56fd960cf225f6ca40f982b13a5dbb0d8bc3dfde13ff76422825c6070d0a1890",
+      "bytes": 750
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/androidTest/java/com/repai/dataset/ExampleInstrumentedTest.kt",
+      "sha256": "9865e5ca2e88a4d59a568edc5c0e6e10edbc2f9612d3d0c7f145e634c310eca5",
+      "bytes": 661
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/AndroidManifest.xml",
+      "sha256": "af11544bea019ec6f7d47ba385eaeb93dea44f621f48439f54d1a43c77527cb0",
+      "bytes": 1286
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/ic_launcher-playstore.png",
+      "sha256": "f208e54a33219fbad9e49a852862b33f9ac5cdd9e8ec1d8cdfc960a5351cf3aa",
+      "bytes": 317166
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/assets/pose_landmarker_lite.task",
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "bytes": 5777746
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/camera/CameraManager.kt",
+      "sha256": "ee1ff84f662da97775d36050d7b31ffd82a46bc5660dc6aff66653aa112aa78f",
+      "bytes": 3044
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/features/FeatureExtractor.kt",
+      "sha256": "5dccf83424d3f51213feac0d631040440428b82785cc5acc3288e162422b5034",
+      "bytes": 9953
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/model/ExerciseType.kt",
+      "sha256": "141ea49da89be400e3eb7167a1af41389f066ad8a093d65b3436500ae8caa337",
+      "bytes": 496
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/model/FrameData.kt",
+      "sha256": "6640faa0e46cb8ecbaa2e3292cf5986e06effc9c66944a2a55680284f84c7f46",
+      "bytes": 522
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/model/FrameFeatures.kt",
+      "sha256": "7828e2ece5f03f67e3643eeedf172a9182c0dd12f3b8acc9c0188ceaae9b087d",
+      "bytes": 202
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/model/FrameRecord.kt",
+      "sha256": "958ca51180b6ed183bd84a972343b13dc39c66606db461a38de9f5a531ff8881",
+      "bytes": 146
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/model/RepData.kt",
+      "sha256": "7879d719d81a1914e3bbc8ee8727e654019bbf2d1f22924d24d0c3d2c0befdea",
+      "bytes": 143
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/model/SessionBuilder.kt",
+      "sha256": "29156803354b3c6443a17131047bb7ba5d82a190c5073bf416ca7c0109268493",
+      "bytes": 10806
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/model/SessionData.kt",
+      "sha256": "27737896b0aa19a9a87f45e3d60404d1bc69a50d166977f2af72a4dc15af2a23",
+      "bytes": 217
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/pose/PoseEstimator.kt",
+      "sha256": "cf249c48d9b6c5866019a194511105a52579fe040a62190ddf7bd03b49743d1a",
+      "bytes": 14590
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/rep/CurlRepDetector.kt",
+      "sha256": "98aca532cff6ecdcc26d9e5cd904b39c9223b73cb4ddb8e15d2d63d28c79b4a4",
+      "bytes": 13098
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/rep/RepDetector.kt",
+      "sha256": "bf959cfde96e41a905e3a6f1017b78e41e5f1b5c7d5e2fb4bc44176e84fde022",
+      "bytes": 5389
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/rep/ShoulderPressRepDetector.kt",
+      "sha256": "a5bbe731178b8bc6791ccbcb0fa9f31f3eb4d68783230965226b5357da5ccc76",
+      "bytes": 8908
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/ui/MainActivity.kt",
+      "sha256": "845d6f095d92f8f8641ac35d0980ec61625b5050c81ce5ee4de1d14e273a1241",
+      "bytes": 10115
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/ui/theme/Color.kt",
+      "sha256": "daf0f285bd596a64b9bedc10c6ac29dab95a64240b831fbd66a7270f53ccd069",
+      "bytes": 281
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/ui/theme/Theme.kt",
+      "sha256": "52c1181aca26dfa3e06de67ec64423dfbeb17d077aa10cc2e88fb211fec9f8cb",
+      "bytes": 1698
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/java/com/repai/dataset/ui/theme/Type.kt",
+      "sha256": "046d7865e2ea5d001deee9dae61e243f10e48a32548b57a3188387798a3c8f69",
+      "bytes": 986
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/drawable/bg_button_exercise.xml",
+      "sha256": "07abcc8cf514468975e7c1c87cce3a04952df57079701def015436bdc85b0f58",
+      "bytes": 463
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/drawable/bg_button_stop.xml",
+      "sha256": "3ef4067c6bcb30650000d8bfe37a51ff9beb0e5fdca69c2cad4c2e54b0558210",
+      "bytes": 333
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/drawable/bg_card.xml",
+      "sha256": "27f4939841ceed5edc911d8edb39b3ecb8867cfd91787a8d3fc20cb25e68803f",
+      "bytes": 322
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/drawable/bg_chip.xml",
+      "sha256": "17ac6fdd3a9801ffbb83d6c18e6e5991a9875bdc12d68ff1ef58d59394484638",
+      "bytes": 318
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/drawable/bg_rec_dot.xml",
+      "sha256": "5f174d77cdbd86e823875932953edadf06db29050c24e4c5d966b76f19cf7244",
+      "bytes": 262
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/drawable/ic_launcher_background.xml",
+      "sha256": "e32765639e1658427cb9821350571c37859d8a8f0a9d12c0d8f7c15913a20a93",
+      "bytes": 4941
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/drawable/ic_launcher_foreground.xml",
+      "sha256": "01d1a6a6c1234eb7fe270d097eb283d72b9c95ae5118886f1b6573aad280f1f7",
+      "bytes": 1702
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/layout/activity_main.xml",
+      "sha256": "00d17492774154accc31c36fb5f3dd784fbcca783ffee112342b9e01289fb9f8",
+      "bytes": 16564
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "sha256": "c74e86233a543e9e03e93697cf01170e0cd7dff7ff1b82532764aede79683eb0",
+      "bytes": 341
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "sha256": "c74e86233a543e9e03e93697cf01170e0cd7dff7ff1b82532764aede79683eb0",
+      "bytes": 341
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-hdpi/ic_launcher.webp",
+      "sha256": "95435e6f63ea56c1aa2805d552595d7a604abb340be1ab67151c077db1376344",
+      "bytes": 5640
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-hdpi/ic_launcher_foreground.webp",
+      "sha256": "cbe716b7982039afe99b7296df007bf7f6868ff792c15d3ff53775674c67efa0",
+      "bytes": 13842
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-hdpi/ic_launcher_round.webp",
+      "sha256": "c7b389d3c5a9545dca256368e97cef15af643e5f0e8faccfda2955bcccba5c73",
+      "bytes": 7284
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-mdpi/ic_launcher.webp",
+      "sha256": "a55b776704c97f5b7f09f812fb620d03760421b1afb6b53bbdc6966c3225907b",
+      "bytes": 3118
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-mdpi/ic_launcher_foreground.webp",
+      "sha256": "9e5ee13dfb5ca4ec7ad56d2d18ab7fec5bca7e6f630c6cf960f956690350f706",
+      "bytes": 7938
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-mdpi/ic_launcher_round.webp",
+      "sha256": "0c1532a0005e0e0019159ef43dbea58a287fa5ffd383b9f26a7898b1b0951478",
+      "bytes": 3992
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-xhdpi/ic_launcher.webp",
+      "sha256": "b6ffa6cb091059ec548a76805ad3df178cd66dcb87021af2a34a600b76644290",
+      "bytes": 7158
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.webp",
+      "sha256": "29f506fc8c5d558dd620565949d113ce190190af52fe74b7c319f3157528d8c7",
+      "bytes": 22558
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp",
+      "sha256": "0788554d878e384f8ca704c157ccc4718445d5a6793cbf14d3442df93f29d7d7",
+      "bytes": 9590
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
+      "sha256": "78da4225f06732182de6ddac55f1a8e144544a7842b8400119606f06d54f2338",
+      "bytes": 13472
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.webp",
+      "sha256": "aa807541516562c3248d9758dab852793b92217aa9c645c518ec79dc6262f004",
+      "bytes": 46656
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp",
+      "sha256": "5fbb2ba2d5b0fd7d915b91b8598a9ba5f06a87f6fb5249e032ecdf93e35e6d6c",
+      "bytes": 17224
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "sha256": "7b1a9c74f3a0f73c591cc8b87c27373ea8e609e341cdf80772ac3af865af3f7f",
+      "bytes": 21678
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.webp",
+      "sha256": "5ba9422f7d37ea948a5651bd28d73e60a2634853aae1730c8967a86c9451457d",
+      "bytes": 83498
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+      "sha256": "c3b9eb8c831fa48b7f61744c9c6c153bb42a5d3ee69c57fa45038704e3d503c0",
+      "bytes": 26690
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/values/colors.xml",
+      "sha256": "7d5570254e78e4358e7611f392aa9504d332284a3c227a00275cb2faa68eb231",
+      "bytes": 1126
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/values/strings.xml",
+      "sha256": "97062430037c21c5d6e52629525a87026e4236658599f272d9912ba37eeb5d54",
+      "bytes": 1243
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/values/themes.xml",
+      "sha256": "83d25bd73d6133229670db857868d7319f9d61b35a9f1713bab28b78dc0af991",
+      "bytes": 449
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/xml/backup_rules.xml",
+      "sha256": "6cf1a27e6807b1d24e41d3fbe7ddc1bfe1f42226027964f6eaf477d71b43b283",
+      "bytes": 478
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/main/res/xml/data_extraction_rules.xml",
+      "sha256": "cb1fc47ab4a984530ed60e0e6ee638929c3038290e7e7e0b4b03a3a30fbe7381",
+      "bytes": 551
+    },
+    {
+      "collection": "android",
+      "relative_path": "app/src/test/java/com/repai/dataset/ExampleUnitTest.kt",
+      "sha256": "6b9be9de4143a63daaf7af4cdc3225bafb7e7ea1d08e615bd3077f4ac8e889cd",
+      "bytes": 341
+    },
+    {
+      "collection": "android",
+      "relative_path": "gradle/gradle-daemon-jvm.properties",
+      "sha256": "231649d2f8e8dc24310f18c921e3ae33fd2715b7f48a7ddcaf27a85003e0729a",
+      "bytes": 1138
+    },
+    {
+      "collection": "android",
+      "relative_path": "gradle/libs.versions.toml",
+      "sha256": "1d15f6b9b1ecd154eeb932a9d927d760f200d909e43e072d409cdf60a86d3971",
+      "bytes": 2308
+    },
+    {
+      "collection": "android",
+      "relative_path": "gradle/wrapper/gradle-wrapper.jar",
+      "sha256": "76805e32c009c0cf0dd5d206bddc9fb22ea42e84db904b764f3047de095493f3",
+      "bytes": 45457
+    },
+    {
+      "collection": "android",
+      "relative_path": "gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "5d60f3b8bf45b39a55aa337766a8062b9ff282e6d91948d81df90c9400662302",
+      "bytes": 376
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_001.json",
+      "sha256": "4f8f2acf64653b7636717f00f0f10873be4647bf8fd0262cf012de37e7fd2429",
+      "bytes": 184796
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_002.json",
+      "sha256": "2e9cdbdf5ab658931133f31eabd79646933d22a16f7b4442217618d7b9c9f824",
+      "bytes": 153079
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_003.json",
+      "sha256": "108db74c4e537f3ba57926d72cea64d9e707d9c1688d67c486c298ae9b4cb6ec",
+      "bytes": 141837
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_004.json",
+      "sha256": "a518436ab4903ae1cb57938998116583540065ddeb312bacd6d7c4385234ae0d",
+      "bytes": 136414
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_005.json",
+      "sha256": "969c1b6752794425e103caed139ce2d77e733ba61d1a8263d7598c72736f0d4b",
+      "bytes": 144005
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_006.json",
+      "sha256": "cf0f8787b2620a50dcad9ef97ad77a72808f7abbdd1983113a8d127b35750647",
+      "bytes": 141888
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_007.json",
+      "sha256": "3ddd7cf054824b99a8af901babba46ce7eb1ba78413013970b1b85f3f4e5f2f8",
+      "bytes": 163131
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_008.json",
+      "sha256": "6b6154b5ccdbae449e92c200b625399a8e2ead07d5f436cc3aa8cba4eebf8023",
+      "bytes": 168247
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_009.json",
+      "sha256": "a86c9f4c25654f9f372f1a4054602e57f38487a4e00df026da32e155add523f0",
+      "bytes": 189200
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_010.json",
+      "sha256": "ba659f80427a8e6763e0e47fb75f5398d6703dc9eb64943d4f34d92948bcba9a",
+      "bytes": 155094
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_011.json",
+      "sha256": "668c547cf2ac30fcf4f6313790d6df4b07d91f2159287f785b43fb5d01b60dee",
+      "bytes": 154931
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_012.json",
+      "sha256": "a079e8cc16d3a15a2bd9e30aa02288483eb5dcd11a87360c611da2e44620b19e",
+      "bytes": 161806
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_013.json",
+      "sha256": "2e62170566c100255ccd8bc687f3614717698c1a50855b7343282786da411ffa",
+      "bytes": 167495
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_014.json",
+      "sha256": "b68d83de4551585c1f1a3887ebebb78477c972b64c2f8a6f6061964a43d139a8",
+      "bytes": 184679
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_015.json",
+      "sha256": "bff3a8bc668d798b7760880378740b271988ae03bf7efe89eef6de84f469b2b1",
+      "bytes": 162503
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_016.json",
+      "sha256": "e4731f471b8d97b0392642ba458cbbef9f1cfc0905849d681c6ae7f064664a13",
+      "bytes": 138398
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_017.json",
+      "sha256": "6213e911d1c012561de1b78962aead5db748895b1be4842b3039d02ad4c0f130",
+      "bytes": 156069
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_018.json",
+      "sha256": "c53212f595fa7a77a60b28fe547055f7c8f02719c6f4cfe37f48f31e600e17cb",
+      "bytes": 167657
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_019.json",
+      "sha256": "ee5a4f80c0d190f6052b0c2958d1e705e1534614214509e8e1d74d84d7b9f30e",
+      "bytes": 148489
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_020.json",
+      "sha256": "3954ab90a22b7265a03122e5c62838d9b67ded77450cb30af6354ce49773d8d5",
+      "bytes": 146551
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_021json",
+      "sha256": "9c49717b1fdd106ed24aa3fa8c573a9f48005da0d24c2f5303b27c92098a8dcb",
+      "bytes": 144823
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_022.json",
+      "sha256": "9655155ccad91c86c8ba41e9f6079f5e62c615e869fcda050f8e25a375e98cc1",
+      "bytes": 153316
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/correct/normal/curl_correct_normal_023.json",
+      "sha256": "af6387d129af5a9da33b1923cae9195b2f92c0d892532e16bc5205acdc793619",
+      "bytes": 150560
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_001.json",
+      "sha256": "77831f49f893dde988068e5df8b7688bbd4c4fef07854eb0d2eedffd3382d10f",
+      "bytes": 109352
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_002.json",
+      "sha256": "d1423526d04b569d0879f914e17fbe64eacc32583cd1680bd039ffe82ef3565a",
+      "bytes": 133119
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_003.json",
+      "sha256": "8d12b05231877cd23226088868a7f282d99885f43af382bad7b6b3ca8ee40060",
+      "bytes": 142005
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_004.json",
+      "sha256": "e071cbfea2705944409e85da4fb94d39e7a69cd8af5dcca3670694dd26a00b65",
+      "bytes": 134480
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_005.json",
+      "sha256": "261d9a0eccb6e82f00241be854fee4c07201bfdbd0f6530a8651decd5283aaac",
+      "bytes": 106848
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_006.json",
+      "sha256": "e2cef4f733c7101a90773fb26cabcd8722db9a31159d2ca0dde108dd718fe2ea",
+      "bytes": 134676
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_007.json",
+      "sha256": "44e65ff42bc8442dff5cf9f74b412679c7aa95f45edd9a9a686684fa861d7b7c",
+      "bytes": 104654
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_008.json",
+      "sha256": "36b0da36d4d62fb9d4c8293afe8cd5d30fed5c0939884208a0758aa292182e07",
+      "bytes": 132837
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_009.json",
+      "sha256": "4c44a669844d975af3a7a1b3d36c03d9353f4891a0f4c7cdf21f8bcde1e2cb9d",
+      "bytes": 124470
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_010.json",
+      "sha256": "00d365b6af55bb61413323020f9d3d25172a5fdff608bbf9a9eda0d255a9b1e5",
+      "bytes": 130549
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_011.json",
+      "sha256": "7a079459948c84e065cb475d979f8c6d970ea87dd4b33a4a23d02d4e2b3a7a36",
+      "bytes": 129191
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_012.json",
+      "sha256": "cb201dd2ee20f1d3e3a315cc81bac09307a57b16a66d33c5ef132f15270ad1ec",
+      "bytes": 136615
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_013.json",
+      "sha256": "9085c61be6d0f0c59d088e9e88e56b8b12527a25bc7105b0c775919e63d044c2",
+      "bytes": 140466
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_014.json",
+      "sha256": "6f094ba3750155ea454524af48abf26a28171fda189e40aff7360438b10989df",
+      "bytes": 136009
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_015.json",
+      "sha256": "0772b6d92c0d84f0af65f1efd090e454245c01f5975b975cf2d99fcbdf36e781",
+      "bytes": 159781
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_016.json",
+      "sha256": "b66817041f35dcab1f04ede82ee350fa95f30eb0fd18e3034cbb0c4d9519196e",
+      "bytes": 158367
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_017.json",
+      "sha256": "b37ea639b35c63acfc24ca9ab9080d94515cfd4479e7d3a4585e342869454a32",
+      "bytes": 157014
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_018.json",
+      "sha256": "309b3dd8e725cf8b8dff03cdb335cefdafc40d4215ff369c323535fa9da6724e",
+      "bytes": 157991
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_019.json",
+      "sha256": "d5dba985216a76f84364442db70dfb8002d61d0db95fbe69f6ebc91598b250ae",
+      "bytes": 164792
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/elbow_moving/normal/curl_elbow_moving_normal_020.json",
+      "sha256": "986ba538ca9aeb10b991f22dc682748b9ef21fb3799c97ea66d97eb5ef0fd4ec",
+      "bytes": 156509
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/fast_swing/normal/curl_fast_swing_normal_001.json",
+      "sha256": "29d6b2d8ff634b0f89be27613c8222a5b3ae4182a4a53e579928d1957ec8d834",
+      "bytes": 137344
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_001.json",
+      "sha256": "d829f7091f7b32441bc08bbd995784676cf243f821cf93fdd6c097c5b9ff2205",
+      "bytes": 152549
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_002.json",
+      "sha256": "f0b4bbdc6514854217d14659a80212e9f59b23ffabf3a9a7f0efd0003b3834df",
+      "bytes": 154753
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_003.json",
+      "sha256": "75aa154392021c9311050cc7d9bd74c0680776ff36ca5a1486a24403d8763fbf",
+      "bytes": 146227
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_004.json",
+      "sha256": "3a6a297c81bee1f8f8aa9b2206252568da49c166d597a19f5747073102f41417",
+      "bytes": 166837
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_005.json",
+      "sha256": "82f267f181180837ba42265a6ce628ac8c80a3750281d61aa52400ce69e006bb",
+      "bytes": 156444
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_006.json",
+      "sha256": "afea86951e0f45e15ba14602a98e253b1aeec948c8348dda91580854592dc3e9",
+      "bytes": 160052
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_007.json",
+      "sha256": "9476409d0708195fdbb95e489289b20cc767cf59db4ce10ba9c9bf146247d409",
+      "bytes": 140725
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_008.json",
+      "sha256": "b3ad26213838a8c0a5ea3b289ed5ec68783a2d6e4971b5642b1f31d641d3365a",
+      "bytes": 159671
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_009.json",
+      "sha256": "3a3d6566a36d683075e3507d3c693f6d838c281255aeb2f875267ca271dbb88e",
+      "bytes": 141829
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_010.json",
+      "sha256": "724e6d819e02e2282a2f9e1557695d34ea13d6d65c99b3b659194c877d2540ad",
+      "bytes": 144730
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_011.json",
+      "sha256": "f65283dd8478fae320859c6aa29c72203a6ba0816093f7c4782debc311765b87",
+      "bytes": 127511
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_012.json",
+      "sha256": "f65283dd8478fae320859c6aa29c72203a6ba0816093f7c4782debc311765b87",
+      "bytes": 127511
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_013.json",
+      "sha256": "12a4c7829a97d38adcab78e0530f98956922b4f16672b08e242ab2190e8759db",
+      "bytes": 156768
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_014.json",
+      "sha256": "4ce305bc079974adf70ea8845b51a15efab7e24bf37fe66ad88e6dd73769a8da",
+      "bytes": 147348
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_015.json",
+      "sha256": "e013635bd04e57eb7fcc0fd9b0a9a5b06297c186a678a185641be269fa5f0548",
+      "bytes": 165183
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_016.json",
+      "sha256": "fb9d965ff1171adf57f4879a2629b704963dfc6c4e9a12c3906942a7f6e71dc8",
+      "bytes": 158667
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_017.json",
+      "sha256": "f391d21078f5b0fd141f8a423ebcffdeb493e27950abcf0178b82cc7d7c30444",
+      "bytes": 164737
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_018.json",
+      "sha256": "0d137487cf2599efd1e7c4e82a094011a0663da3eb8fbfc5a5b97cd4c2263533",
+      "bytes": 153715
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_019.json",
+      "sha256": "251a73fe0216b8b674d653ec8d238e83fe6a6579042f30ac4685e75c103aa527",
+      "bytes": 170046
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "BICEPT_CURL/incomplete_extension/normal/curl_incomplete_extension_normal_020.json",
+      "sha256": "206b7a00a519526e57193dfe9512fd4a63d4f02f7834e8af8b9c066c86932549",
+      "bytes": 143173
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_001.json",
+      "sha256": "78174f42e15ebb3bc55eb3eb0599a8d115444da8d85dfdc126cef78524c3f14c",
+      "bytes": 119789
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_002.json",
+      "sha256": "78174f42e15ebb3bc55eb3eb0599a8d115444da8d85dfdc126cef78524c3f14c",
+      "bytes": 119789
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_003.json",
+      "sha256": "8031e48f94ac90154c58376c684d2b76ca6ba4aed16fbfff8a71db3e7da1a3ab",
+      "bytes": 100828
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_004.json",
+      "sha256": "a725cdcf0943ef587d3f7d6374ecaefde587f8bce397398848fab7418fb74511",
+      "bytes": 94429
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_005.json",
+      "sha256": "fd6613f4a9930366dcf10b30b24302d4b0492913393d9d453943d4592136e9c2",
+      "bytes": 92756
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_006.json",
+      "sha256": "f5c87acb97bcdeab17c367ef62d38b9c167df92543828da0aa43731ad0b120e5",
+      "bytes": 93290
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_007.json",
+      "sha256": "78174f42e15ebb3bc55eb3eb0599a8d115444da8d85dfdc126cef78524c3f14c",
+      "bytes": 119789
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_008.json",
+      "sha256": "78174f42e15ebb3bc55eb3eb0599a8d115444da8d85dfdc126cef78524c3f14c",
+      "bytes": 119789
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_009.json",
+      "sha256": "8031e48f94ac90154c58376c684d2b76ca6ba4aed16fbfff8a71db3e7da1a3ab",
+      "bytes": 100828
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_010.json",
+      "sha256": "a725cdcf0943ef587d3f7d6374ecaefde587f8bce397398848fab7418fb74511",
+      "bytes": 94429
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_011.json",
+      "sha256": "fd6613f4a9930366dcf10b30b24302d4b0492913393d9d453943d4592136e9c2",
+      "bytes": 92756
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_012.json",
+      "sha256": "f5c87acb97bcdeab17c367ef62d38b9c167df92543828da0aa43731ad0b120e5",
+      "bytes": 93290
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_013.json",
+      "sha256": "78174f42e15ebb3bc55eb3eb0599a8d115444da8d85dfdc126cef78524c3f14c",
+      "bytes": 119789
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_014.json",
+      "sha256": "8031e48f94ac90154c58376c684d2b76ca6ba4aed16fbfff8a71db3e7da1a3ab",
+      "bytes": 100828
+    },
+    {
+      "collection": "dataset",
+      "relative_path": "SHOULDER_PRESS/correct/normal/shoulder_correct_normal_015.json",
+      "sha256": "fd6613f4a9930366dcf10b30b24302d4b0492913393d9d453943d4592136e9c2",
+      "bytes": 92756
+    }
+  ]
+}

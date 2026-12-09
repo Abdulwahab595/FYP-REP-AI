@@ -1,0 +1,18 @@
+{
+  "checkpoint": "raw observation input adapter",
+  "date": "2026-10-06",
+  "comparisons": 80,
+  "recordings": 6,
+  "tests": 103,
+  "failures": 0,
+  "scope": "Python/Kotlin feature and quality parity on existing recordings, plus synthetic failure checks; no new person/device accuracy",
+  "invalid_boundary_policy": "Kotlin returns unassessed for invalid bounds/order; Python research function raises",
+  "apk_changed": false,
+  "files": {
+    "android/app/src/main/java/com/repai/dataset/armcheck/CurlLearnedInput.kt": "dd8f64041198518540234520a8a91213770b4b7742aefe6704906f5334afb926",
+    "android/app/src/test/java/com/repai/dataset/armcheck/CurlLearnedInputTest.kt": "6b70f23708a99af6ca6960bbd6bd21e8113fbba3d526b69e740347397e04847c",
+    "android/app/src/test/resources/curl_learned_observation_parity.json": "6a5616837cb81218b5ec9ddb2759f2a5422e995097bc75a5fe9de6de50da0e35",
+    "ml/tools/export_learned_observation_fixtures.py": "857780830a11ee8c82e7f21f33fe9b47a58a9707c43c7d1d57ccb400b9f01028",
+    "docs/curl-learned-input-tests-2026-10-06.json": "cfb6ec2e11148b29fb22cf7027a347e2ced1078116494b80d2c6049556b1074e"
+  }
+}

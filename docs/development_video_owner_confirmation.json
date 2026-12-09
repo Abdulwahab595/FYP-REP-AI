@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-04",
+  "source": "Direct owner confirmation in this conversation, after the first offline replay checkpoint",
+  "owner_statement": "yes all 3 videos AbdulIncompleteRangeCurl.mp4,AbdulElbowMovingCurl.mp4 and AbdulCorrectCurl595.mp4 are right hand curls .Yes incomplete range means arm not fully straightening arm and elbow moving means elbow moved from its position",
+  "applies_to": [
+    {"file": "AbdulCorrectCurl595.mp4", "physical_working_arm": "right", "intended_condition": "correct_curl", "condition_source": "earlier owner description; current statement confirms right arm"},
+    {"file": "AbdulIncompleteRangeCurl.mp4", "physical_working_arm": "right", "intended_condition": "incomplete_extension", "meaning": "arm not fully straightening"},
+    {"file": "AbdulElbowMovingCurl.mp4", "physical_working_arm": "right", "intended_condition": "elbow_moving", "meaning": "elbow moved from its position"}
+  ],
+  "actual_physical_rep_counts": "No separate explicit numeric confirmation in this message; keep detected cycle counts distinct from owner-verified counts.",
+  "evaluation_role": "development_and_regression_examples_not_independent_accuracy_test",
+  "preservation": "This sidecar supersedes pending physical-arm/intent metadata in historical extraction and replay outputs. Raw observations, source videos, and earlier hashed evidence remain unchanged. This does not resolve the arm of any legacy JSON session."
+}
