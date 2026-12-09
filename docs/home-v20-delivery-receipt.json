@@ -1,0 +1,82 @@
+{
+  "status": "Exercise-selection UI step built; native phone navigation and layout check pending.",
+  "apk": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\REP-AI-v0.20-Exercise-Selection.apk",
+  "apk_bytes": 63108998,
+  "apk_sha256": "794442c657a1a437e545043c9e4fa567554a842ee05db35cf40fc934781d6a05",
+  "version_code": 20,
+  "version_name": "0.20-exercise-selection",
+  "package": "com.repai.dataset.armcheck",
+  "signer_sha256": "c4604fc0115e32ebfbe76d443f2f1eb87699452e676b16f9573556206c082ebc",
+  "update_signature_verified": true,
+  "launcher": ".armcheck.ExerciseSelectionActivity",
+  "tests": {
+    "tests": 222,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "Warning": 128
+  },
+  "navigation_instrumentation_tests": {
+    "compiled": 2,
+    "device_execution": "pending"
+  },
+  "source_check": {
+    "changed_existing_android_inputs": [
+      "android/app/src/main/AndroidManifest.xml",
+      "android/app/src/main/java/com/repai/dataset/armcheck/ArmCheckActivity.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/ShoulderCoachActivity.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/SquatCoachActivity.kt",
+      "android/app/src/main/res/values/strings.xml",
+      "android/app/build.gradle.kts"
+    ],
+    "other_v19_inputs_preserved": 140,
+    "frozen_build_inputs": 151
+  },
+  "existing_apk_assets_identical": true,
+  "illustrations": "Three static frames rendered from the existing bundled reference renderer.",
+  "layout_reference": {
+    "scope": "HTML spacing reference for the native Compose design; not an Android screenshot or device test",
+    "checks": [
+      {
+        "width": 320,
+        "fontScale": 1,
+        "labels": 3,
+        "noHorizontalOverflow": true
+      },
+      {
+        "width": 360,
+        "fontScale": 1,
+        "labels": 3,
+        "noHorizontalOverflow": true
+      },
+      {
+        "width": 720,
+        "fontScale": 1,
+        "labels": 3,
+        "noHorizontalOverflow": true
+      },
+      {
+        "width": 320,
+        "fontScale": 1.5,
+        "labels": 3,
+        "noHorizontalOverflow": true
+      },
+      {
+        "width": 360,
+        "fontScale": 1.5,
+        "labels": 3,
+        "noHorizontalOverflow": true
+      },
+      {
+        "width": 720,
+        "fontScale": 1.5,
+        "labels": 3,
+        "noHorizontalOverflow": true
+      }
+    ]
+  },
+  "phone_check": "Open each exercise from the home screen and use Exercises to return. No set recording required for this step.",
+  "next_ui_step": "Consistent live coach layout, followed by clearer saved-review actions, then specific voice wording."
+}

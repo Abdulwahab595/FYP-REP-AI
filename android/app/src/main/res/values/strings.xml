@@ -1,5 +1,13 @@
 <resources>
-    <string name="app_name">REP-AI Curl</string>
+    <string name="app_name">REP-AI</string>
+    <string name="choose_exercise">Choose your exercise</string>
+    <string name="exercise_curl">Bicep curl</string>
+    <string name="exercise_squat">Squat</string>
+    <string name="exercise_press">Shoulder press</string>
+    <string name="exercise_side_view">Side view</string>
+    <string name="exercise_front_view">Front view</string>
+    <string name="open_exercise">Open %1$s coaching</string>
+    <string name="back_to_exercises">Exercises</string>
 
     <!-- REP-AI Dataset Recorder — additive UI strings (UI-only) -->
     <string name="rep_chip">INTERNAL DATASET TOOL</string>

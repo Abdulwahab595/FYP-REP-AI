@@ -37,6 +37,7 @@ import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.camera.view.PreviewView
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.Lifecycle
+import com.repai.dataset.R
 import java.io.File
 import java.util.Locale
 import java.util.concurrent.Executors
@@ -54,6 +55,7 @@ class ArmCheckActivity : ComponentActivity() {
     private lateinit var start: Button
     private lateinit var finish: Button
     private lateinit var export: Button
+    private var exercisesButton: Button? = null
     private lateinit var status: TextView
     private lateinit var counter: TextView
     private lateinit var signals: TextView
@@ -205,6 +207,14 @@ class ArmCheckActivity : ComponentActivity() {
         }
         val heading = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
         heading.addView(TextView(this).apply { text = "REP-AI"; textSize = 25f; setTextColor(accent); typeface = android.graphics.Typeface.DEFAULT_BOLD }, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
+        if(intent.getBooleanExtra(ExerciseSelectionActivity.EXTRA_FROM_SELECTION,false)) {
+            exercisesButton=Button(this).apply {
+                setText(R.string.back_to_exercises)
+                isAllCaps=false
+                setOnClickListener { onBackPressedDispatcher.onBackPressed() }
+            }
+            heading.addView(exercisesButton)
+        }
         export = Button(this).apply { text = "⋮"; textSize = 24f; contentDescription = "More options"; isAllCaps = false }
         heading.addView(export, LinearLayout.LayoutParams((48 * resources.displayMetrics.density).toInt(), LinearLayout.LayoutParams.WRAP_CONTENT))
         root.addView(heading)
@@ -418,6 +428,7 @@ class ArmCheckActivity : ComponentActivity() {
         finish.isEnabled = !saving && !exporting && (recording || countdown > 0 || needsRetry)
         finish.text = if (needsRetry) "Retry save" else if (countdown > 0) "Cancel" else "Finish"
         export.isEnabled = !busy
+        exercisesButton?.isEnabled = !busy
         stage.text = when {
             checkingVideo -> "BICEP CURL  ·  CHECKING VIDEO"
             exporting -> "BICEP CURL  ·  EXPORTING"

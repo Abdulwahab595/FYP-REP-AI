@@ -1,9 +1,10 @@
 # REP-AI code review guide
 
-Start with the current Android entry points and their tests. The app source corresponds to v0.19. Its direct squat mode is ready for the first fresh phone trial.
+Start with the current Android entry points and their tests. The app source corresponds to v0.20, with an exercise-selection screen that opens each coach.
 
 | Review area | Main files |
 | --- | --- |
+| Exercise-selection screen and coach destinations | `android/app/src/main/java/com/repai/dataset/armcheck/ExerciseSelectionActivity.kt` |
 | Exercise navigation and curl coach | `android/app/src/main/java/com/repai/dataset/armcheck/ArmCheckActivity.kt` |
 | Curl counting, learned scores and coaching decisions | `CurlRepDetector.kt` in the `rep` package, and `CurlLearnedMath.kt`, `CurlCoachingPolicy.kt` in `armcheck` |
 | Shoulder-press session and coaching UI | `ShoulderCoachCore.kt`, `ShoulderCoachActivity.kt` and related `Shoulder*` files in `armcheck` |

@@ -24,6 +24,7 @@ import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.camera.view.PreviewView
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.Lifecycle
+import com.repai.dataset.R
 import java.io.File
 import java.util.Locale
 import java.util.concurrent.Executors
@@ -31,6 +32,7 @@ import java.util.zip.ZipEntry
 import java.util.zip.ZipOutputStream
 
 class ShoulderCoachActivity : ComponentActivity() {
+    private val fromExerciseSelection get()=intent.getBooleanExtra(ExerciseSelectionActivity.EXTRA_FROM_SELECTION,false)
     private val worker=Executors.newSingleThreadExecutor()
     private lateinit var capture: ShoulderCoachCapture
     private lateinit var preview: PreviewView
@@ -125,7 +127,8 @@ class ShoulderCoachActivity : ComponentActivity() {
                     saving -> Toast.makeText(this@ShoulderCoachActivity,"Saving your set…",Toast.LENGTH_SHORT).show()
                     retry -> Toast.makeText(this@ShoulderCoachActivity,"Tap Retry save before leaving.",Toast.LENGTH_SHORT).show()
                     recording -> AlertDialog.Builder(this@ShoulderCoachActivity).setTitle("Finish this set?")
-                        .setMessage("Save this set and return to curls.")
+                        .setMessage(if(fromExerciseSelection) "Save this set and return to exercises."
+                            else "Save this set and return to curls.")
                         .setPositiveButton("Save and return") { _,_ -> returnAfterSave=true;finishSet() }
                         .setNegativeButton("Keep recording",null).show()
                     else -> finish()
@@ -155,7 +158,7 @@ class ShoulderCoachActivity : ComponentActivity() {
         }
         val heading=LinearLayout(this).apply { orientation=LinearLayout.HORIZONTAL;gravity=Gravity.CENTER_VERTICAL }
         heading.addView(TextView(this).apply { text="REP-AI";textSize=24f;setTextColor(accent) },LinearLayout.LayoutParams(0,-2,1f))
-        back=Button(this).apply { text="Curls";isAllCaps=false }
+        back=Button(this).apply { text=if(fromExerciseSelection) getString(R.string.back_to_exercises) else "Curls";isAllCaps=false }
         more=Button(this).apply { text="⋮";contentDescription="More shoulder press options";isAllCaps=false }
         heading.addView(back);heading.addView(more);root.addView(heading)
         line("SHOULDER PRESS",16f)

@@ -2,11 +2,11 @@
 
 ## Current review snapshot
 
-The Android source is **v0.19, direct squat preview**. It includes bicep-curl and shoulder-press coaching, recorded-person video with pose landmarks, an illustrative exercise reference, per-rep summaries, voice feedback and local JSON/video export.
+The Android source is **v0.20, exercise selection**. The app opens with cards for bicep curls, squats and shoulder presses. Each card opens its coach, with an Exercises button to return to selection. The coaches include recorded-person video with pose landmarks, an illustrative reference, per-rep summaries, voice feedback and local JSON/video export.
 
-The new menu entry **Squat depth · direct preview** starts at 0/8. It assesses projected thigh position with the geometric rule checked on the supplied side-view recordings. The existing squat reference-setup mode remains available as a separate entry. Live phone validation of the direct mode is pending.
+The **Squat** card opens the direct squat mode at 0/8. It assesses projected thigh position with the geometric rule introduced in v0.19. The existing reference-setup mode remains accessible from the curl options menu.
 
-The latest verification passed 222 JVM tests, native replay of 32 recorded reps and desktop comparison-review playback for all four input videos. See the [code review guide](docs/CODE_REVIEW_GUIDE.md), [direct preview notes](docs/SQUAT_V19_DIRECT_PREVIEW.md) and [verification receipt](docs/squat-v19-delivery-receipt.json).
+The latest build passed 222 JVM tests. The packaged coaching assets and the other existing Android source inputs were checked against v0.19. Native phone navigation and layout confirmation are pending. See the [frontend progress](docs/FRONTEND_PROGRESS.md), [code review guide](docs/CODE_REVIEW_GUIDE.md) and [verification receipt](docs/home-v20-delivery-receipt.json).
 
 Open `android/` in Android Studio. To build and run the JVM tests from that directory, use `./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug` on macOS/Linux or `.\gradlew.bat :app:assembleDebug :app:testDebugUnitTest :app:lintDebug` in PowerShell. The project pins its Gradle, Android plugin and Kotlin versions. Set up a local Android SDK with platform 34 and the matching build tools.
 

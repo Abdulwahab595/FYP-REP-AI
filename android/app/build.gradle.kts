@@ -11,8 +11,8 @@ android {
         applicationId = "com.repai.dataset.armcheck"
         minSdk = 24
         targetSdk = 34
-        versionCode = 19
-        versionName = "0.19-direct-squat-preview"
+        versionCode = 20
+        versionName = "0.20-exercise-selection"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

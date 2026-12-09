@@ -1,5 +1,19 @@
 # REP-AI work checkpoint — updated 9 December 2026
 
+## Latest frontend milestone — v0.20 exercise selection
+
+The user reported v0.19 looks fine for now, with a few unspecified issues to discuss later. This is not a quantified live count/form/voice validation. They now prioritize a clean end-user frontend for the demonstration, developed gradually. Begin with exercise selection, then improve live coach screens, clearer review flow, and finally more error-specific voice wording. Uneven shoulder press is a later requested addition; do not implement it in this UI step. Detailed future context is saved locally in work/rep-ai/home-v20/FRONTEND_DIRECTION.md.
+
+Built outputs/REP-AI-v0.20-Exercise-Selection.apk, versionCode20/0.20-exercise-selection, package com.repai.dataset.armcheck, same signing certificate as v19. SHA256 794442c657a1a437e545043c9e4fa567554a842ee05db35cf40fc934781d6a05, 63,108,998 bytes. New launcher ExerciseSelectionActivity uses Compose cards and three static PNGs rendered from the existing reference illustration code. Camera and TTS initialize only inside the selected coach. Squat selects referenceFree=true. Intents include FROM_EXERCISE_SELECTION so Squat/Shoulder back labels/prompts say Exercises; curl gets a return button disabled while busy. Older cross-exercise routes retain their existing navigation.
+
+All 222 JVM tests passed, no failures/errors/skips. Gradle assembled app and instrumentation APKs and passed lint with 128 warnings, no errors. Two new instrumentation tests verify launcher and coach-intent routing, but have only compiled. No emulator image or connected phone was available. An HTML spacing reference was inspected at 320/360/720 widths and 1.0/1.5 text scales; this is not a native Android screenshot. The remaining physical-phone check is only to open each exercise card and return through Exercises; do not request another eight-rep set just for this UI step.
+
+The build's existing-input hash differences are confined to three coach Activities, manifest, strings and version configuration. Other v19 Android inputs and every packaged assets entry matched. New art PNGs were verified pixel-for-pixel in APK. Code checkpoint branch ui/exercise-selection is based on main72f4f34; publish this review branch under the existing GitHub code-sharing request, without merging pending UI checks. Verification receipt docs/home-v20-delivery-receipt.json and work/rep-ai/home-v20/delivery-receipt.json. Build helper/log work/build-home-v20.ps1 and work/home-v20-build.log; package/signing/launcher verified.
+
+NEXT frontend step after the home flow is confirmed is the live screen layout. Models, counters, capture, scoring, voice wording and review calculations were not edited. User explicitly wants the voice wording later, and uneven-press training later still. No report or presentation changes requested.
+
+
+
 ## Latest milestone on 9 December 2026 — direct squat v0.19 preview ready for phone test
 
 The four ordinary-camera clips in Downloads ending 4.57.33/34/36/38 PM were received, eight reps each. .33/.34 are person A normal/shallow development, .36/.38 are B reserved normal/shallow. All 32 were visually reviewed and counted in the causal replay. Intake, source hashes and frozen roles are in work/rep-ai/squat-intake-2026-12-09. B's past project participation is unconfirmed.

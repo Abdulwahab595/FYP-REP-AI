@@ -24,6 +24,7 @@ import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.camera.view.PreviewView
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.Lifecycle
+import com.repai.dataset.R
 import java.io.File
 import java.util.Locale
 import java.util.concurrent.Executors
@@ -37,6 +38,7 @@ class SquatCoachActivity : ComponentActivity() {
     }
 
     private var referenceFree=false
+    private val fromExerciseSelection get()=intent.getBooleanExtra(ExerciseSelectionActivity.EXTRA_FROM_SELECTION,false)
     private val worker=Executors.newSingleThreadExecutor()
     private lateinit var capture: SquatCoachCapture
     private lateinit var preview: PreviewView
@@ -165,7 +167,8 @@ class SquatCoachActivity : ComponentActivity() {
                     saving -> Toast.makeText(this@SquatCoachActivity,"Saving your set…",Toast.LENGTH_SHORT).show()
                     retry -> Toast.makeText(this@SquatCoachActivity,"Tap Retry save before leaving.",Toast.LENGTH_SHORT).show()
                     recording -> AlertDialog.Builder(this@SquatCoachActivity).setTitle("Finish this set?")
-                        .setMessage("Save the current set and return to curls.")
+                        .setMessage(if(fromExerciseSelection) "Save the current set and return to exercises."
+                            else "Save the current set and return to curls.")
                         .setPositiveButton("Save and return") { _,_ -> returnAfterSave=true;finishSet() }
                         .setNegativeButton("Keep recording",null).show()
                     else -> finish()
@@ -198,7 +201,7 @@ class SquatCoachActivity : ComponentActivity() {
         }
         val heading=LinearLayout(this).apply { orientation=LinearLayout.HORIZONTAL;gravity=Gravity.CENTER_VERTICAL }
         heading.addView(TextView(this).apply { text="REP-AI";textSize=24f;setTextColor(accent) },LinearLayout.LayoutParams(0,-2,1f))
-        back=Button(this).apply { text="Curls";isAllCaps=false }
+        back=Button(this).apply { text=if(fromExerciseSelection) getString(R.string.back_to_exercises) else "Curls";isAllCaps=false }
         more=Button(this).apply { text="⋮";contentDescription="More squat options";isAllCaps=false }
         heading.addView(back);heading.addView(more,LinearLayout.LayoutParams((48*resources.displayMetrics.density).toInt(),-2));root.addView(heading)
         stage=text(if(referenceFree) "SQUAT DEPTH · DIRECT PREVIEW" else "SQUAT DEPTH · REFERENCE SETUP",13f)
