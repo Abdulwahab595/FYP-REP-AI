@@ -3,14 +3,16 @@ package com.repai.dataset.armcheck
 import android.app.Dialog
 import android.content.Context
 import android.graphics.Color
+import android.graphics.Typeface
+import android.view.Gravity
 import android.view.ViewGroup
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import android.webkit.WebChromeClient
-import android.widget.Button
 import android.widget.LinearLayout
+import android.widget.TextView
 import java.io.ByteArrayInputStream
 import java.io.File
 
@@ -38,11 +40,21 @@ internal class CurlMovementDialog(
         val root = LinearLayout(context).apply {
             orientation = LinearLayout.VERTICAL
             setBackgroundColor(Color.rgb(20, 24, 30))
-            addView(Button(context).apply {
-                text = "Back to set"
-                isAllCaps = false
-                setOnClickListener { dismiss() }
-            })
+            addView(LinearLayout(context).apply {
+                orientation=LinearLayout.HORIZONTAL
+                gravity=Gravity.CENTER_VERTICAL
+                val pad=CoachUi.dp(context,12)
+                setPadding(pad,CoachUi.dp(context,8),pad,CoachUi.dp(context,8))
+                addView(CoachUi.actionButton(context,"‹ Summary",false).apply {
+                    textSize=14f
+                    contentDescription="Return to set summary"
+                    setOnClickListener { dismiss() }
+                },LinearLayout.LayoutParams(CoachUi.dp(context,112),-2))
+                addView(TextView(context).apply {
+                    text="Movement review";textSize=16f;setTextColor(Color.WHITE)
+                    typeface=Typeface.DEFAULT_BOLD;setPadding(pad,0,0,0)
+                },LinearLayout.LayoutParams(0,-2,1f))
+            },LinearLayout.LayoutParams(-1,-2))
             addView(webView, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f))
         }
         setContentView(root)

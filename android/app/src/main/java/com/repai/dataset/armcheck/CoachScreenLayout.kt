@@ -5,8 +5,6 @@ import android.content.res.ColorStateList
 import android.graphics.Color
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
-import android.graphics.drawable.RippleDrawable
-import android.graphics.drawable.StateListDrawable
 import android.view.Gravity
 import android.view.View
 import android.widget.Button
@@ -139,27 +137,7 @@ internal class CoachScreenLayout(private val context: Context, title: String, ba
         includeFontPadding=false
     }
 
-    fun actionButton(label: String,primary: Boolean)=Button(context).apply {
-        text=label
-        isAllCaps=false
-        textSize=16f
-        typeface=Typeface.DEFAULT_BOLD
-        minWidth=0
-        minimumWidth=0
-        minHeight=dp(48)
-        minimumHeight=dp(48)
-        includeFontPadding=false
-        setPadding(dp(10),dp(8),dp(10),dp(8))
-        backgroundTintList=null
-        val backgroundStates=StateListDrawable().apply {
-            addState(intArrayOf(-android.R.attr.state_enabled),rounded(Color.rgb(28,36,43),14,border))
-            addState(intArrayOf(),rounded(if(primary) accent else surface,14,if(primary) null else border))
-        }
-        background=RippleDrawable(ColorStateList.valueOf(Color.argb(45,255,255,255)),backgroundStates,rounded(Color.WHITE,14))
-        setTextColor(ColorStateList(arrayOf(intArrayOf(-android.R.attr.state_enabled),intArrayOf()),
-            intArrayOf(Color.rgb(103,121,128),if(primary) Color.rgb(12,35,30) else Color.WHITE)))
-        stateListAnimator=null
-    }
+    fun actionButton(label: String,primary: Boolean)=CoachUi.actionButton(context,label,primary)
 
     private fun rounded(color: Int,radius: Int,stroke: Int?=null)=GradientDrawable().apply {
         setColor(color)

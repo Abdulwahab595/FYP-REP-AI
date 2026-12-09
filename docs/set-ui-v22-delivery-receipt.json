@@ -1,0 +1,325 @@
+{
+  "status": "Saved-results UI built and checked; native summary rendering and summary/review navigation need phone confirmation.",
+  "apk": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\REP-AI-v0.22-Set-Results-UI.apk",
+  "apk_bytes": 63121510,
+  "apk_sha256": "9ff7273326e21c954cec6b159d69394b13f5df34a27b01941091dab7c500a0f0",
+  "version_code": 22,
+  "version_name": "0.22-set-results-ui",
+  "package": "com.repai.dataset.armcheck",
+  "signer_sha256": "c4604fc0115e32ebfbe76d443f2f1eb87699452e676b16f9573556206c082ebc",
+  "update_signature_verified": true,
+  "tests": {
+    "tests": 228,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "Warning": 143
+  },
+  "source_check": {
+    "changed_existing_android_inputs": [
+      "android/app/src/main/assets/curl_review/index.html",
+      "android/app/src/main/assets/curl_review/review.js",
+      "android/app/src/main/java/com/repai/dataset/armcheck/ArmCheckActivity.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/CoachScreenLayout.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/CurlMovementDialog.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/ShoulderCoachActivity.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/SquatCoachActivity.kt",
+      "android/app/build.gradle.kts"
+    ],
+    "other_v21_inputs_preserved": 144,
+    "new_android_inputs": [
+      "android/app/src/main/java/com/repai/dataset/armcheck/CoachSetSummary.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/CoachSetSummaryDialog.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/CoachUi.kt",
+      "android/app/src/test/java/com/repai/dataset/armcheck/CoachSetSummaryTest.kt"
+    ],
+    "frozen_build_inputs": 156,
+    "critical_activity_methods_preserved": {
+      "ArmCheckActivity.kt": [
+        "bindCamera",
+        "speak",
+        "beginCountdown"
+      ],
+      "SquatCoachActivity.kt": [
+        "bindCamera",
+        "speak"
+      ],
+      "ShoulderCoachActivity.kt": [
+        "bindCamera",
+        "speak"
+      ]
+    }
+  },
+  "asset_changes": [
+    "assets/curl_review/index.html",
+    "assets/curl_review/review.js"
+  ],
+  "all_other_assets_identical": true,
+  "review_functions_preserved": [
+    "reportVideo",
+    "prepareScene",
+    "frameAt",
+    "focus",
+    "drawUser",
+    "paint",
+    "pause",
+    "tick",
+    "startPlaying",
+    "play",
+    "selectRep",
+    "seekVideo",
+    "videoFallback",
+    "loadVideo",
+    "watchVideoFrame"
+  ],
+  "review_function_change": "selectRep also assigns display-state attributes; playback calculations are unchanged.",
+  "visual_check": {
+    "reviews": [
+      {
+        "case": "curl",
+        "nativePayload": true,
+        "savedLabels": true,
+        "repPicker": 8,
+        "feedbackBeforeComparison": true,
+        "videoPlays": false,
+        "poseOverlay": true,
+        "halfSpeed": true,
+        "widths": [
+          320,
+          360,
+          720
+        ]
+      },
+      {
+        "case": "press",
+        "nativePayload": true,
+        "savedLabels": true,
+        "repPicker": 8,
+        "feedbackBeforeComparison": true,
+        "videoPlays": true,
+        "poseOverlay": true,
+        "halfSpeed": true,
+        "widths": [
+          320,
+          360,
+          720
+        ]
+      },
+      {
+        "case": "squat-36",
+        "nativePayload": true,
+        "savedLabels": true,
+        "repPicker": 8,
+        "feedbackBeforeComparison": true,
+        "videoPlays": true,
+        "poseOverlay": true,
+        "halfSpeed": true,
+        "widths": [
+          320,
+          360,
+          720
+        ]
+      },
+      {
+        "case": "squat-38",
+        "nativePayload": true,
+        "savedLabels": true,
+        "repPicker": 8,
+        "feedbackBeforeComparison": true,
+        "videoPlays": true,
+        "poseOverlay": true,
+        "halfSpeed": true,
+        "widths": [
+          320,
+          360,
+          720
+        ]
+      },
+      {
+        "case": "squat-unknown",
+        "nativePayload": true,
+        "savedLabels": true,
+        "repPicker": 8,
+        "feedbackBeforeComparison": true,
+        "videoPlays": false,
+        "poseOverlay": true,
+        "halfSpeed": true,
+        "widths": [
+          320,
+          360,
+          720
+        ]
+      }
+    ],
+    "summaryLayoutReference": [
+      {
+        "case": "curl",
+        "width": 320,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "curl",
+        "width": 320,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "curl",
+        "width": 360,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "curl",
+        "width": 360,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "press",
+        "width": 320,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "press",
+        "width": 320,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "press",
+        "width": 360,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "press",
+        "width": 360,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "squat-36",
+        "width": 320,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "squat-36",
+        "width": 320,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "squat-36",
+        "width": 360,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 535.203125
+      },
+      {
+        "case": "squat-36",
+        "width": 360,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 511.203125
+      },
+      {
+        "case": "squat-38",
+        "width": 320,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "squat-38",
+        "width": 320,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "squat-38",
+        "width": 360,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "squat-38",
+        "width": 360,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "squat-unknown",
+        "width": 320,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "squat-unknown",
+        "width": 320,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      },
+      {
+        "case": "squat-unknown",
+        "width": 360,
+        "scale": 1,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 518.40625
+      },
+      {
+        "case": "squat-unknown",
+        "width": 360,
+        "scale": 1.4,
+        "horizontal": true,
+        "bottom": 688,
+        "content": 494.40625
+      }
+    ],
+    "errors": [],
+    "scope": "Desktop browser review of native saved payloads and real videos. Summary screenshots are HTML spacing references for native views. Android rendering and navigation need phone confirmation."
+  },
+  "previous_step_evidence": "User confirmed the v0.21 live-screen layout looks fine.",
+  "phone_check": "Use Review last set, then Summary to inspect the new result cards. Reopen Review movement and return to Summary. Existing saved sets are sufficient.",
+  "next_ui_step": "After phone confirmation, refine the spoken correction wording. Uneven-press training remains a later step.",
+  "build_log_sha256": "330297366f5afe26e882d560e1f588c477ad8d34146f934aa32093d9b835c41b"
+}

@@ -68,6 +68,7 @@ class ArmCheckActivity : ComponentActivity() {
     private var showingSummary = false
     private var lastRecord: CurlCoachRecord? = null
     private var movementDialog: CurlMovementDialog? = null
+    private var summaryDialog: CoachSetSummaryDialog? = null
     private val accent = Color.rgb(91, 225, 181)
     private val muted = Color.rgb(167, 182, 198)
     private val warning = Color.rgb(255, 202, 111)
@@ -242,77 +243,25 @@ class ArmCheckActivity : ComponentActivity() {
     }
 
     private fun showSummary() {
-        val record = lastRecord ?: return
-        showingSummary = true
-        val review = CurlSetReview.from(record)
-        val pad = (20 * resources.displayMetrics.density).toInt()
-        val content = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            setPadding(pad, pad / 2, pad, pad)
+        val record=lastRecord ?: return
+        if(recording || countdown>0 || saving || needsRetry || exporting || checkingVideo || preparingReview || summaryDialog?.isShowing==true) return
+        showingSummary=true
+        val dialog=CoachSetSummaryDialog(this,CoachSetSummary.from(record),
+            record.reps.isNotEmpty() && record.frames.size>=2) {
+            val summary=summaryDialog
+            summaryDialog=null
+            summary?.dismiss()
+            reviewLastSet()
         }
-        fun line(parent: LinearLayout, value: String, size: Float, color: Int, bold: Boolean = false) {
-            parent.addView(TextView(this).apply {
-                text = value; textSize = size; setTextColor(color)
-                if (bold) typeface = android.graphics.Typeface.DEFAULT_BOLD
-                setPadding(0, pad / 4, 0, pad / 4)
-            }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT))
-        }
-        line(content, "${review.count} / ${review.target} reps counted", 28f, accent, true)
-        line(content, review.details, 14f, muted)
-        line(content, review.message, 16f, Color.WHITE)
-        for (issue in review.issues) {
-            val card = LinearLayout(this).apply {
-                orientation = LinearLayout.VERTICAL
-                setPadding(pad / 2, pad / 2, pad / 2, pad / 2)
-                setBackgroundColor(Color.rgb(36, 43, 51))
-            }
-            content.addView(card, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT,
-                LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = pad / 2 })
-            line(card, issue.title, 18f, Color.WHITE, true)
-            val color = if (issue.flagged > 0 || issue.unknown > 0) warning else accent
-            line(card, issue.result, 16f, color)
-            line(card, issue.coverage, 14f, muted)
-        }
-        line(content, "For your next set", 18f, Color.WHITE, true)
-        line(content, review.nextSet, 16f, Color.WHITE)
-        for (note in review.notes) line(content, note, 14f, muted)
-        line(content, "Saved on this phone", 12f, muted)
-        val scroll = ScrollView(this).apply {
-            isFillViewport = true
-            setBackgroundColor(Color.rgb(20, 24, 30))
-            addView(content)
-        }
-        val builder = AlertDialog.Builder(this, android.R.style.Theme_Material_Dialog_Alert)
-            .setTitle("Your bicep curl set").setView(scroll)
-            .setPositiveButton("Next set") { _, _ -> chooseSetup() }
-            .setNegativeButton("Close", null)
-        if (review.issues.isNotEmpty()) {
-            builder.setNeutralButton("Review movement", null)
-        }
-        val dialog = builder.create()
-        dialog.setOnDismissListener { showingSummary=false;controls() }
-        dialog.setOnShowListener {
-            // Leave the setup confirmation/countdown in control of starting.
-            dialog.getButton(AlertDialog.BUTTON_POSITIVE).isEnabled = start.isEnabled
-            dialog.getButton(AlertDialog.BUTTON_POSITIVE).setTextColor(accent)
-            dialog.getButton(AlertDialog.BUTTON_NEGATIVE).setTextColor(muted)
-            if (review.issues.isNotEmpty()) {
-                dialog.getButton(AlertDialog.BUTTON_NEUTRAL).apply {
-                    setTextColor(accent)
-                    setOnClickListener {
-                        val movement = CurlMovementReview.from(record)
-                        if (movement == null) {
-                            Toast.makeText(this@ArmCheckActivity,
-                                "This set has too little tracked movement for replay.", Toast.LENGTH_SHORT).show()
-                        } else {
-                            dialog.dismiss()
-                            showMovement(movement)
-                        }
-                    }
-                }
+        summaryDialog=dialog
+        dialog.setOnDismissListener {
+            if(summaryDialog===dialog) {
+                summaryDialog=null;showingSummary=false;controls()
             }
         }
+        controls()
         dialog.show()
+        dialog.window?.setLayout(LinearLayout.LayoutParams.MATCH_PARENT,LinearLayout.LayoutParams.MATCH_PARENT)
     }
 
     private fun reviewLastSet() {
@@ -330,6 +279,7 @@ class ArmCheckActivity : ComponentActivity() {
                 if(review==null) {
                     showingSummary=false
                     Toast.makeText(this,"This set has too little tracked movement for replay.",Toast.LENGTH_SHORT).show()
+                    showSummary()
                 } else showMovement(review)
             }
         }
@@ -622,6 +572,10 @@ class ArmCheckActivity : ComponentActivity() {
     override fun onStop() {
         speech?.stop()
         setupDialog?.dismiss()
+        val summary=summaryDialog
+        summaryDialog=null
+        summary?.dismiss()
+        showingSummary=false
         val review = movementDialog
         movementDialog = null
         review?.dismiss()

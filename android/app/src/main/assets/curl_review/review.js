@@ -299,6 +299,8 @@
     timeline.max = duration();
     ui("straightening").textContent = label[rep.straightening];
     ui("upper-arm").textContent = label[rep.upperArm];
+    ui("straightening").dataset.state = rep.straightening;
+    ui("upper-arm").dataset.state = rep.upperArm;
     ui("correction").textContent = rep.correction || "";
     ui("correction").hidden = !rep.correction;
     playButton.textContent = loadingVideo ? "Loading…" : "Play";
@@ -396,8 +398,11 @@
   for (const item of set.reps) {
     const option = document.createElement("option");
     option.value = item.number;
-    option.textContent = "Rep " + item.number + (item.correction ? " · Needs attention" : "") +
-      (item.clip ? "" : " · No replay");
+    const checks = isPress || isSquat ? [item.straightening] : [item.straightening, item.upperArm];
+    const outcome = checks.includes("PRESENT") ? "Needs attention"
+      : checks.every(state => state === "UNKNOWN") ? "Unassessed"
+      : checks.includes("UNKNOWN") ? "Partly assessed" : "No issue found";
+    option.textContent = "Rep " + item.number + " · " + outcome + (item.clip ? "" : " · No replay");
     repPicker.append(option);
   }
   repPicker.value = set.initialRep;

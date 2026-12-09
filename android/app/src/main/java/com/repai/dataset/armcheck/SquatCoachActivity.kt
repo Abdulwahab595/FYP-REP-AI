@@ -74,7 +74,7 @@ class SquatCoachActivity : ComponentActivity() {
     private var displayedCount=0
     private var lastRecord: SquatCoachRecord?=null
     private var activeId: String?=null
-    private var summaryDialog: AlertDialog?=null
+    private var summaryDialog: CoachSetSummaryDialog?=null
     private var movementDialog: CurlMovementDialog?=null
     private var speech: TextToSpeech?=null
     private var speechReady=false
@@ -269,44 +269,24 @@ class SquatCoachActivity : ComponentActivity() {
 
     private fun showSummary() {
         val record=lastRecord ?: return
-        if(recording || saving || retry || exporting) return
+        if(recording || saving || retry || exporting || preparingReview || summaryDialog?.isShowing==true) return
         showingSummary=true
-        val summary=SquatCoachPresentation.summary(record)
-        val content=LinearLayout(this).apply { orientation=LinearLayout.VERTICAL;setPadding(30,10,30,25);setBackgroundColor(Color.rgb(20,24,30)) }
-        fun line(value:String,size:Float,color:Int=muted) { content.addView(TextView(this).apply { text=value;textSize=size;setTextColor(color);setPadding(0,9,0,9) }) }
-        line("${summary.count} / 8 working reps",27f,accent)
-        line("${record.side.replaceFirstChar { it.uppercase() }} side",14f)
-        if(record.schemaVersion=="squat-coach-v2") {
-            val ref=record.depthReference
-            line("${ref?.supportAttemptNumbers?.size ?: 0} / 2 reference reps accepted · separate from this count",13f)
-            if(ref?.status==SquatReferenceStatus.COLLECTING)
-                line("Depth setup was not completed.",16f,warning)
-            if(ref?.status==SquatReferenceStatus.LOST)
-                line("The depth target was lost. Earlier recorded checks are retained.",14f,warning)
-        } else if(record.schemaVersion!="squat-coach-v3") line("Previous preview result · fixed trainer-depth model",13f)
-        line(if(record.schemaVersion=="squat-coach-v2") "Depth against your reference" else "Squat depth",19f,Color.WHITE)
-        line(if(summary.shallow>0) "${summary.shallow} reps need depth attention" else
-            if(summary.assessed>0) if(record.schemaVersion=="squat-coach-v3") "Assessed reps reached the depth range"
-                else "Assessed reps matched the reference-depth range" else "Depth could not be assessed",17f,
-            if(summary.shallow>0 || summary.unknown>0) warning else accent)
-        line("${summary.assessed} assessed · ${summary.unknown} could not be assessed",14f)
-        line("For your next set",18f,Color.WHITE);line(summary.next,16f,Color.WHITE)
-        if(record.schemaVersion in setOf("squat-coach-v2","squat-coach-v3") && record.reps.isNotEmpty()) {
-            line("Your reps",18f,Color.WHITE)
-            record.reps.forEach { rep -> line(SquatReferencePresentation.repLine(rep),14f,
-                if(rep.result.state==SquatDepthState.SHALLOW) warning else muted) }
+        val dialog=CoachSetSummaryDialog(this,CoachSetSummary.from(record),
+            record.reps.isNotEmpty() && record.frames.size>=2) {
+            val summary=summaryDialog
+            summaryDialog=null
+            summary?.dismiss()
+            showMovement(record)
         }
-        if(summary.unknown>0) line("Unassessed reps are not labelled correct. Tracking or the movement measurements were uncertain.",13f)
-        if(record.observations.any { it.status!=CurlCycleObservationStatus.COMPLETED }) line("An interrupted or unfinished movement was left out of the count.",13f)
-        line(if(record.schemaVersion=="squat-coach-v3") "This preview checks depth from a fixed side view. Keep the selected leg and feet visible."
-            else "This preview checks depth only. Keep the same person, side and fixed camera. Reference tracking checks do not certify technique.",13f)
-        line(if(record.video!=null) "Video and measurements saved on this phone." else "Measurements saved. Video was unavailable.",12f)
-        val scroll=ScrollView(this).apply { addView(content) }
-        summaryDialog=AlertDialog.Builder(this,android.R.style.Theme_Material_Dialog_Alert).setTitle("Your squat set")
-            .setView(scroll).setPositiveButton("Close",null).setNeutralButton("Review movement") { _,_ -> showMovement(record) }.create()
-        summaryDialog?.setOnDismissListener { showingSummary=false }
-        summaryDialog?.show()
-        summaryDialog?.getButton(AlertDialog.BUTTON_NEUTRAL)?.isEnabled=record.reps.isNotEmpty()
+        summaryDialog=dialog
+        dialog.setOnDismissListener {
+            if(summaryDialog===dialog) {
+                summaryDialog=null;showingSummary=false;controls()
+            }
+        }
+        controls()
+        dialog.show()
+        dialog.window?.setLayout(LinearLayout.LayoutParams.MATCH_PARENT,LinearLayout.LayoutParams.MATCH_PARENT)
     }
 
     private fun showMovement(record: SquatCoachRecord) {
@@ -318,10 +298,15 @@ class SquatCoachActivity : ComponentActivity() {
             ui {
                 preparingReview=false;controls()
                 if(!lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)) { showingSummary=false;return@ui }
-                if(review==null) { showingSummary=false;Toast.makeText(this,"No complete movement to review.",Toast.LENGTH_SHORT).show();return@ui }
+                if(review==null) { showingSummary=false;showSummary();Toast.makeText(this,"No complete movement to review.",Toast.LENGTH_SHORT).show();return@ui }
                 val dialog=CurlMovementDialog(this,review,"squat_checks")
                 movementDialog=dialog
-                dialog.setOnDismissListener { movementDialog=null;showingSummary=false }
+                dialog.setOnDismissListener {
+                    if(movementDialog===dialog) {
+                        movementDialog=null;showingSummary=false
+                        if(lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) showSummary()
+                    }
+                }
                 dialog.show();dialog.window?.setLayout(-1,-1)
             }
         }
@@ -419,8 +404,10 @@ class SquatCoachActivity : ComponentActivity() {
     }
 
     override fun onStop() {
-        speech?.stop();summaryDialog?.dismiss();summaryDialog=null
-        movementDialog?.dismiss();movementDialog=null
+        speech?.stop()
+        val summary=summaryDialog;summaryDialog=null;summary?.dismiss()
+        val movement=movementDialog;movementDialog=null;movement?.dismiss()
+        showingSummary=false
         if(recording && !saving) { saving=true;controls();worker.execute { capture.finish("app_backgrounded") } }
         super.onStop()
     }

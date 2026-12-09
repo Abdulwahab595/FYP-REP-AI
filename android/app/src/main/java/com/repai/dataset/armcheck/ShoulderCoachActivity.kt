@@ -63,7 +63,7 @@ class ShoulderCoachActivity : ComponentActivity() {
     private var generation=0
     private var activeId: String?=null
     private var lastRecord: ShoulderCoachRecord?=null
-    private var summaryDialog: AlertDialog?=null
+    private var summaryDialog: CoachSetSummaryDialog?=null
     private var movementDialog: CurlMovementDialog?=null
     private var speech: TextToSpeech?=null
     private var speechReady=false
@@ -200,20 +200,26 @@ class ShoulderCoachActivity : ComponentActivity() {
     }
     private fun showSummary() {
         val record=lastRecord ?: return
-        if(recording || saving || retry || exporting) return
-        showingSummary=true;summaryDialog?.dismiss()
-        val content=TextView(this).apply {
-            text=ShoulderCoachPresentation.summary(record);textSize=16f;setTextColor(Color.WHITE)
-            val pad=(20*resources.displayMetrics.density).toInt();setPadding(pad,pad,pad,pad)
+        if(recording || saving || retry || exporting || preparingReview || summaryDialog?.isShowing==true) return
+        showingSummary=true
+        val dialog=CoachSetSummaryDialog(this,CoachSetSummary.from(record),
+            record.reps.isNotEmpty() && record.frames.size>=2) {
+            val summary=summaryDialog
+            summaryDialog=null
+            summary?.dismiss()
+            showMovement(record)
         }
-        val scroll=ScrollView(this).apply { setBackgroundColor(Color.rgb(20,24,30));addView(content) }
-        summaryDialog=AlertDialog.Builder(this,android.R.style.Theme_Material_Dialog_Alert).setTitle("Your shoulder-press set")
-            .setView(scroll).setPositiveButton("Next set") { _,_ -> showingSummary=false }
-            .setNegativeButton("Close",null).setNeutralButton("Review movement") { _,_ -> showMovement(record) }.create()
-        summaryDialog?.setOnDismissListener { showingSummary=false }
-        summaryDialog?.show()
-        summaryDialog?.getButton(AlertDialog.BUTTON_NEUTRAL)?.isEnabled=record.reps.isNotEmpty()
+        summaryDialog=dialog
+        dialog.setOnDismissListener {
+            if(summaryDialog===dialog) {
+                summaryDialog=null;showingSummary=false;controls()
+            }
+        }
+        controls()
+        dialog.show()
+        dialog.window?.setLayout(LinearLayout.LayoutParams.MATCH_PARENT,LinearLayout.LayoutParams.MATCH_PARENT)
     }
+
     private fun showMovement(record: ShoulderCoachRecord) {
         if(recording || saving || retry || exporting || preparingReview || movementDialog!=null) return
         preparingReview=true;showingSummary=true
@@ -223,10 +229,15 @@ class ShoulderCoachActivity : ComponentActivity() {
             ui {
                 preparingReview=false;controls()
                 if(!lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)) { showingSummary=false;return@ui }
-                if(review==null) { showingSummary=false;Toast.makeText(this,"No complete movement to review.",Toast.LENGTH_SHORT).show();return@ui }
+                if(review==null) { showingSummary=false;showSummary();Toast.makeText(this,"No complete movement to review.",Toast.LENGTH_SHORT).show();return@ui }
                 val dialog=CurlMovementDialog(this,review,"shoulder_checks")
                 movementDialog=dialog
-                dialog.setOnDismissListener { movementDialog=null;showingSummary=false }
+                dialog.setOnDismissListener {
+                    if(movementDialog===dialog) {
+                        movementDialog=null;showingSummary=false
+                        if(lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) showSummary()
+                    }
+                }
                 dialog.show();dialog.window?.setLayout(-1,-1)
             }
         }
@@ -305,7 +316,10 @@ class ShoulderCoachActivity : ComponentActivity() {
         }
     }
     override fun onStop() {
-        speech?.stop();summaryDialog?.dismiss();summaryDialog=null;movementDialog?.dismiss();movementDialog=null
+        speech?.stop()
+        val summary=summaryDialog;summaryDialog=null;summary?.dismiss()
+        val movement=movementDialog;movementDialog=null;movement?.dismiss()
+        showingSummary=false
         if(recording && !saving) { saving=true;controls();worker.execute { capture.finish("app_backgrounded") } }
         super.onStop()
     }
