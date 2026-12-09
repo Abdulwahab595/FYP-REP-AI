@@ -1,0 +1,88 @@
+{
+  "schema_version": "squat-general-depth-model-v1",
+  "model_id": "squat-general-depth-v5",
+  "model_type": "standardized_binary_logistic_regression",
+  "feature_version": "observed-bottom-knee-thigh-median-v1",
+  "feature_names": [
+    "bottom_thigh_vertical_fraction"
+  ],
+  "means": [
+    0.3695185898533069
+  ],
+  "scales": [
+    0.3290505792542533
+  ],
+  "coefficients": [
+    8.144240267269398
+  ],
+  "intercept": 1.7613082067059354,
+  "classes": [
+    "complete_depth",
+    "insufficient_depth"
+  ],
+  "positive_class": "insufficient_depth",
+  "score_interpretation": "uncalibrated_error_score",
+  "view": "fixed_near_side",
+  "uncertainty_score_lower": 0.2,
+  "uncertainty_score_upper": 0.8,
+  "quality": {
+    "minimum_joint_confidence": 0.8,
+    "minimum_reliable_fraction": 0.9,
+    "minimum_reliable_samples": 8,
+    "maximum_reliable_gap_ms": 400,
+    "bottom_neighbourhood_ms": 200,
+    "minimum_reliable_bottom_samples": 3,
+    "maximum_bottom_support_gap_ms": 200
+  },
+  "target": "Depth approximately thigh-parallel or lower in a fixed near-side view; not overall squat form",
+  "selected_candidate": {
+    "id": "thigh_C16",
+    "features": [
+      "bottom_thigh_vertical_fraction"
+    ],
+    "C": 16.0
+  },
+  "fitting_examples": 76,
+  "fitting_recordings": [
+    "Correct__i1",
+    "Correct__i3",
+    "Correct__i8",
+    "ShallowSquat__S10",
+    "ShallowSquat__S11",
+    "ShallowSquat__S12MOV",
+    "ShallowSquat__S13",
+    "ShallowSquat__S15",
+    "ShallowSquat__S2",
+    "ShallowSquat__S5",
+    "ShallowSquat__S6",
+    "ShallowSquat__S8",
+    "clip_33",
+    "clip_34",
+    "squat_right_1796724174695_d26f76bc-9c4f-48a7-8ef3-fd826dd0e8cf"
+  ],
+  "fitting_source_hashes": [
+    "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+    "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+    "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+    "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+    "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+    "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+    "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+    "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+    "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+    "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+    "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+    "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+    "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+    "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+    "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+  ],
+  "development_screen_passed": true,
+  "deployed": false,
+  "status": "sealed_for_explored_recording_challenge",
+  "scope": "Target-aligned assisted development labels; recording-disjoint nested validation. Participant identity across historical collections is not fully established; no unseen-user accuracy claim.",
+  "export_probes": 1203,
+  "maximum_scalar_score_delta": 0.0,
+  "sklearn_version": "1.6.1",
+  "numpy_version": "2.1.3"
+}

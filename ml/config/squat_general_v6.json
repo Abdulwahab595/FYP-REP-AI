@@ -1,0 +1,57 @@
+{
+  "schema_version": "squat-general-experiment-v6",
+  "target": "Depth approximately thigh-parallel or lower in a fixed near-side view; not overall squat form",
+  "feature_sets": [
+    [
+      "bottom_thigh_vertical_fraction"
+    ],
+    [
+      "bottom_knee_median_deg",
+      "bottom_thigh_vertical_fraction"
+    ]
+  ],
+  "C_values": [
+    1.0,
+    4.0,
+    16.0
+  ],
+  "estimator": "standardized_binary_logistic_regression_L2",
+  "weighting": "Equal classes, equal collection-domain totals within each class, equal recording totals within domain/class",
+  "maximum_iterations": 2000,
+  "seed": 20261209,
+  "score_band": [
+    0.2,
+    0.8
+  ],
+  "quality": {
+    "minimum_joint_confidence": 0.8,
+    "minimum_reliable_fraction": 0.9,
+    "minimum_reliable_samples": 8,
+    "maximum_reliable_gap_ms": 400,
+    "bottom_neighbourhood_ms": 200,
+    "minimum_reliable_bottom_samples": 3,
+    "maximum_bottom_support_gap_ms": 200
+  },
+  "selection": "Inner whole-recording leave-one-group-out; require aggregate and each domain/class coverage and accuracy, then macro F1, fewer normal false corrections, coverage, fewer features, lower C",
+  "evaluation": "Nested outer whole-recording leave-one-group-out development validation; no source recording crosses a fold and scaling is fitted on each training subset",
+  "development_screen": {
+    "minimum_macro_f1": 0.9,
+    "maximum_normal_false_correction_fraction": 0.1,
+    "minimum_assessment_coverage_per_class": 0.75,
+    "minimum_assessed_accuracy": 0.9
+  },
+  "challenge_screen": {
+    "minimum_assessment_coverage_per_class": 0.75,
+    "maximum_normal_false_corrections": 0,
+    "minimum_assessed_accuracy": 0.9
+  },
+  "challenge": "A new user-described mixed phone recording, planned normal1-3/shallow4-6/normal7-8, held entirely out of fitting and selection. All four earlier WhatsApp recordings are now development, explicitly superseding B role for this new version. Prior versions and their outcomes remain unchanged.",
+  "labels": "Source intent plus assistant visual review of actual bottom frames for the current depth target; no labels generated from classifier output",
+  "original_data": "Only original frozen fitting keys are eligible. Visually ambiguous/conflicting original examples are excluded in a separate audit; original labels/files and original validation/test stay unchanged.",
+  "deployment": "Requires aggregate and domain-specific nested development gates, a separate new phone-set challenge, native parity and a verified update. Keep working v0.24 until those checks support replacement.",
+  "domain_screen": {
+    "minimum_assessment_coverage": 0.75,
+    "minimum_assessed_accuracy": 0.9
+  },
+  "role_change": "clip_36/clip_38 promoted from explored geometric-pilot evaluation to v6 development to add moderate-shallow variation. Never report those clips as independent v6 test data."
+}

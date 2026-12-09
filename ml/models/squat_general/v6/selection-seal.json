@@ -1,0 +1,41 @@
+{
+  "model_sha256": "5d20f6119635a26482783bac975911907e43fe4e37e6b76eb32f12e183d94364",
+  "evaluation_sha256": "ba2b2df971deb37bf83b8e1925d83e33cc47b8519f23f874281b07c13e06dce1",
+  "input_fingerprints": {
+    "outputs\\rep-ai-curl-coach\\ml\\config\\squat_general_v6.json": "2aaf084e1a3fe30825699ea864d92ed946100d7803cda7dba791c9dbc042e0ab",
+    "outputs\\rep-ai-curl-coach\\ml\\data\\squat\\general-v6\\development.json": "79febac0726a8f2831a6b6bb437f791936f6a5375bdf571159317241eb8f25f1",
+    "outputs\\rep-ai-curl-coach\\ml\\data\\squat\\general-v6\\preparation-receipt.json": "f81a46806d794676ff58aff313a018804b831dbc42a2d3b3f47e70ecc2882315",
+    "outputs\\rep-ai-curl-coach\\ml\\src\\repai_squat\\general.py": "591f7afb60036d22521757b383281b2933d5a5e988be16cd095e4cb1d96a44ca",
+    "outputs\\rep-ai-curl-coach\\ml\\src\\repai_squat\\general_training.py": "8265c7147c8eab8d9218a4008683d6fb9a1f0318faaa92b91f5aa9d02a23dbfd",
+    "outputs\\rep-ai-curl-coach\\ml\\src\\repai_squat\\general_selection.py": "c63ad8634b9d189bba27a7b6f66fb7994e8c2ade20d9de8198fa9e86b8b6c979",
+    "outputs\\rep-ai-curl-coach\\ml\\src\\repai_squat\\features.py": "c208c8a2205d036c61158dba174dfa33eef4183ff941630ec27c5670d664da48",
+    "outputs\\rep-ai-curl-coach\\ml\\tools\\train_squat_general_v6.py": "aaa77e5c056ea78f1016ff6dec5eeda8968c69543d0c6f20558bcd289d645fbc",
+    "outputs\\rep-ai-curl-coach\\ml\\tools\\prepare_squat_general_v6.py": "fe5e28ec8e6e79f8f03a8d585c91c367c123ccc4f4504b82acbe058b735a82b4",
+    "work\\rep-ai\\squat-general-v6\\EXPERIMENT_PLAN.json": "435c0ddbc5e060160150e9b2a3a47f654b3f4b9181b758ba760fa7775ee057d6",
+    "work\\rep-ai\\squat-general-v5\\label-review.json": "f9cc1a3f8430b0af128502b2491745c40bcd0a39251c872acaae40d7bdb7d8ee"
+  },
+  "development_passed": true,
+  "independent_phone_validation_pending": true,
+  "phone_challenge_protocol": {
+    "planned_normal_reps": [
+      1,
+      2,
+      3,
+      7,
+      8
+    ],
+    "planned_shallow_reps": [
+      4,
+      5,
+      6
+    ],
+    "use_actual_owner_rep_labels_if_protocol_differed": true,
+    "whole_record_out_of_fitting": true,
+    "do_not_retune_on_challenge": true
+  },
+  "challenge_screen": {
+    "minimum_assessment_coverage_per_class": 0.75,
+    "maximum_normal_false_corrections": 0,
+    "minimum_assessed_accuracy": 0.9
+  }
+}

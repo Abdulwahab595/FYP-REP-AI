@@ -1,0 +1,163 @@
+{
+  "status": "Squat v6 sealed development candidate; fresh phone validation required before app change",
+  "model_sha256": "5d20f6119635a26482783bac975911907e43fe4e37e6b76eb32f12e183d94364",
+  "tests": {
+    "tests": 32,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "nested_development": {
+    "examples": 92,
+    "recordings": 17,
+    "matrix_order": [
+      "complete_depth",
+      "insufficient_depth"
+    ],
+    "raw_confusion_matrix": [
+      [
+        27,
+        0
+      ],
+      [
+        1,
+        64
+      ]
+    ],
+    "raw_accuracy": 0.9891304347826086,
+    "raw_macro_f1": 0.9870331219168429,
+    "raw_normal_false_prediction_fraction": 0.0,
+    "assessed": 90,
+    "unknown": 2,
+    "coverage": 0.9782608695652174,
+    "per_class": {
+      "0": {
+        "total": 27,
+        "assessed": 27,
+        "coverage": 1.0
+      },
+      "1": {
+        "total": 65,
+        "assessed": 63,
+        "coverage": 0.9692307692307692
+      }
+    },
+    "assessed_confusion_matrix": [
+      [
+        27,
+        0
+      ],
+      [
+        0,
+        63
+      ]
+    ],
+    "assessed_accuracy": 1.0,
+    "normal_false_corrections": 0,
+    "shallow_missed_as_clear": 0
+  },
+  "nested_domains": [
+    {
+      "domain": "historical_phone",
+      "target": 0,
+      "examples": 4,
+      "assessed": 4,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 4,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "historical_phone",
+      "target": 1,
+      "examples": 3,
+      "assessed": 3,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 3,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "new_A",
+      "target": 0,
+      "examples": 8,
+      "assessed": 8,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 8,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "new_A",
+      "target": 1,
+      "examples": 8,
+      "assessed": 6,
+      "unknown": 2,
+      "coverage": 0.75,
+      "assessed_correct": 6,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "new_B",
+      "target": 0,
+      "examples": 8,
+      "assessed": 8,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 8,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "new_B",
+      "target": 1,
+      "examples": 8,
+      "assessed": 8,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 8,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "original_trainer",
+      "target": 0,
+      "examples": 7,
+      "assessed": 7,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 7,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "original_trainer",
+      "target": 1,
+      "examples": 46,
+      "assessed": 46,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 46,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    }
+  ],
+  "native_geometry_and_score_parity": {
+    "cases": 92,
+    "model_sha256": "5d20f6119635a26482783bac975911907e43fe4e37e6b76eb32f12e183d94364",
+    "maximum_feature_delta": 2.842170943040401e-14,
+    "maximum_score_delta": 6.245004513516506e-17,
+    "all_states_match": true,
+    "scope": "Compiled v0.24 Android geometry plus pinned-model arithmetic in an external JVM helper; the learned classifier is not yet integrated in the APK. Fitting examples used only for parity, not a new accuracy evaluation."
+  },
+  "android_frozen_inputs_unchanged": 162,
+  "app_changed": false,
+  "reports_changed": false,
+  "all_four_pilot_clips_are_development": true,
+  "fresh_phone_pending": true,
+  "source_scope": "Assisted target-aligned labels and recording-disjoint development; not unseen-user or deployed-app accuracy"
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "squat-general-experiment-v5",
+  "target": "Depth approximately thigh-parallel or lower in a fixed near-side view; not overall squat form",
+  "feature_sets": [["bottom_thigh_vertical_fraction"], ["bottom_knee_median_deg", "bottom_thigh_vertical_fraction"]],
+  "C_values": [1.0, 4.0, 16.0],
+  "estimator": "standardized_binary_logistic_regression_L2",
+  "weighting": "Equal classes, equal collection-domain totals within each class, equal recording totals within domain/class",
+  "maximum_iterations": 2000,
+  "seed": 20261209,
+  "score_band": [0.2, 0.8],
+  "quality": {
+    "minimum_joint_confidence": 0.8,
+    "minimum_reliable_fraction": 0.9,
+    "minimum_reliable_samples": 8,
+    "maximum_reliable_gap_ms": 400,
+    "bottom_neighbourhood_ms": 200,
+    "minimum_reliable_bottom_samples": 3,
+    "maximum_bottom_support_gap_ms": 200
+  },
+  "selection": "Inner whole-recording leave-one-group-out; passing candidates first, then macro F1, fewer normal false corrections, coverage, fewer features, lower C",
+  "evaluation": "Nested outer whole-recording leave-one-group-out development validation; no source recording crosses a fold and scaling is fitted on each training subset",
+  "development_screen": {
+    "minimum_macro_f1": 0.9,
+    "maximum_normal_false_correction_fraction": 0.1,
+    "minimum_assessment_coverage_per_class": 0.75,
+    "minimum_assessed_accuracy": 0.9
+  },
+  "challenge_screen": {
+    "minimum_assessment_coverage_per_class": 0.75,
+    "maximum_normal_false_corrections": 0,
+    "minimum_assessed_accuracy": 0.9
+  },
+  "challenge": "clip_36 and clip_38 are never fitting/selection inputs. They were previously explored for a geometric pilot, so later scoring is a recording-disjoint challenge, not a fresh blind test. Participant B differs from A within this batch; earlier project participation is unconfirmed.",
+  "labels": "Source intent plus assistant visual review of actual bottom frames for the current depth target; no labels generated from classifier output",
+  "original_data": "Only original frozen fitting keys are eligible. Visually ambiguous/conflicting original examples are excluded in a separate audit; original labels/files and original validation/test stay unchanged.",
+  "deployment": "Requires passing development/challenge screens, native feature/score parity and fresh live-phone confirmation. No automatic promotion on fitting scores."
+}

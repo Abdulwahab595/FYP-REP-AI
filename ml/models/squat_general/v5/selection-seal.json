@@ -1,0 +1,24 @@
+{
+  "model_sha256": "f127f36780ddabdeceb86eff88096268595af958e8d52e3fcd960d2165459d52",
+  "development_report_sha256": "96aa9910c6fcbd401957bbad9e7b1b97eb2a35f8b408bd50fc78a0c3f773185a",
+  "input_fingerprints": {
+    "outputs\\rep-ai-curl-coach\\ml\\config\\squat_general_v5.json": "c28ac328024b3f984b6aefc76a11f5b0ed1362ecd6afa25767a596e4cb63d69a",
+    "outputs\\rep-ai-curl-coach\\ml\\data\\squat\\general-v5\\development.json": "6c045d3da878f64de17f855d0e90669feca28460f63917f8026094f82d124f7d",
+    "outputs\\rep-ai-curl-coach\\ml\\data\\squat\\general-v5\\preparation-receipt.json": "a0df76229fef6775e72644dc6e0b49506952d12ea686d614467600931bb00341",
+    "outputs\\rep-ai-curl-coach\\ml\\src\\repai_squat\\general.py": "591f7afb60036d22521757b383281b2933d5a5e988be16cd095e4cb1d96a44ca",
+    "outputs\\rep-ai-curl-coach\\ml\\src\\repai_squat\\general_training.py": "8265c7147c8eab8d9218a4008683d6fb9a1f0318faaa92b91f5aa9d02a23dbfd",
+    "outputs\\rep-ai-curl-coach\\ml\\src\\repai_squat\\features.py": "c208c8a2205d036c61158dba174dfa33eef4183ff941630ec27c5670d664da48",
+    "outputs\\rep-ai-curl-coach\\ml\\tools\\train_squat_general_v5.py": "960ac5eef53118c60a0129779dbc2165415e67bf4a71c122ad3b339eb266f5a9",
+    "outputs\\rep-ai-curl-coach\\ml\\tools\\prepare_squat_general_v5.py": "ea621a60aec5c28eda4e1772901e9f8a04c07bdd2616c92bd9c5c192acb6f009",
+    "work\\rep-ai\\squat-general-v5\\label-review.json": "f9cc1a3f8430b0af128502b2491745c40bcd0a39251c872acaae40d7bdb7d8ee",
+    "work\\rep-ai\\squat-general-v5\\EXPERIMENT_PLAN.json": "74483c77adc7effcd32db33733ef41ba5f28db1b091174759a8b295ab6bfec1c",
+    "work\\rep-ai\\squat-intake-2026-12-09\\participant-split.json": "214c34d1f3f8607aeae87a03556744b4fc27467574001fb08dca76f7d1a1deb6"
+  },
+  "challenge_may_be_scored": true,
+  "challenge_scope": "clip_36 and clip_38 are never fitting/selection inputs. They were previously explored for a geometric pilot, so later scoring is a recording-disjoint challenge, not a fresh blind test. Participant B differs from A within this batch; earlier project participation is unconfirmed.",
+  "challenge_screen": {
+    "minimum_assessment_coverage_per_class": 0.75,
+    "maximum_normal_false_corrections": 0,
+    "minimum_assessed_accuracy": 0.9
+  }
+}

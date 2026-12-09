@@ -1,0 +1,73 @@
+{
+  "status": "domain_coverage_failed_do_not_deploy",
+  "overall_nested_accuracy": 0.9473684210526315,
+  "overall_nested_macro_f1": 0.9341991341991343,
+  "domain_class_results": [
+    {
+      "domain": "original_trainer",
+      "target": 0,
+      "total": 7,
+      "assessed": 7,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 7,
+      "assessed_incorrect": 0
+    },
+    {
+      "domain": "original_trainer",
+      "target": 1,
+      "total": 46,
+      "assessed": 46,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 46,
+      "assessed_incorrect": 0
+    },
+    {
+      "domain": "historical_phone",
+      "target": 0,
+      "total": 4,
+      "assessed": 4,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 4,
+      "assessed_incorrect": 0
+    },
+    {
+      "domain": "historical_phone",
+      "target": 1,
+      "total": 3,
+      "assessed": 3,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 3,
+      "assessed_incorrect": 0
+    },
+    {
+      "domain": "new_A",
+      "target": 0,
+      "total": 8,
+      "assessed": 8,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 8,
+      "assessed_incorrect": 0
+    },
+    {
+      "domain": "new_A",
+      "target": 1,
+      "total": 8,
+      "assessed": 4,
+      "unknown": 4,
+      "coverage": 0.5,
+      "assessed_correct": 2,
+      "assessed_incorrect": 2
+    }
+  ],
+  "minimum_required_domain_class_coverage": 0.75,
+  "domain_coverage_passed": false,
+  "moderate_shallow_issue": "When the only new moderate-shallow recording is held out,2/8 are SHALLOW,4 UNKNOWN and2 incorrectly REFERENCE_DEPTH. Aggregate scores are dominated by older extreme-shallow examples.",
+  "B_challenge_scored": false,
+  "app_changed": false,
+  "next": "Additional moderate-depth recording variety is needed; keep v5 sealed and current app unchanged. Any use of the explored B clips for new fitting must explicitly promote them to development in a new experiment with fresh validation."
+}

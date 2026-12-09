@@ -1,0 +1,2496 @@
+{
+  "status": "development_passed_fresh_phone_challenge_pending",
+  "examples": 92,
+  "recordings": 17,
+  "class_counts": {
+    "0": 27,
+    "1": 65
+  },
+  "selected_candidate": {
+    "id": "thigh_C16",
+    "features": [
+      "bottom_thigh_vertical_fraction"
+    ],
+    "C": 16.0
+  },
+  "selected_grouped_development": {
+    "examples": 92,
+    "recordings": 17,
+    "matrix_order": [
+      "complete_depth",
+      "insufficient_depth"
+    ],
+    "raw_confusion_matrix": [
+      [
+        27,
+        0
+      ],
+      [
+        0,
+        65
+      ]
+    ],
+    "raw_accuracy": 1.0,
+    "raw_macro_f1": 1.0,
+    "raw_normal_false_prediction_fraction": 0.0,
+    "assessed": 90,
+    "unknown": 2,
+    "coverage": 0.9782608695652174,
+    "per_class": {
+      "0": {
+        "total": 27,
+        "assessed": 27,
+        "coverage": 1.0
+      },
+      "1": {
+        "total": 65,
+        "assessed": 63,
+        "coverage": 0.9692307692307692
+      }
+    },
+    "assessed_confusion_matrix": [
+      [
+        27,
+        0
+      ],
+      [
+        0,
+        63
+      ]
+    ],
+    "assessed_accuracy": 1.0,
+    "normal_false_corrections": 0,
+    "shallow_missed_as_clear": 0
+  },
+  "selected_domain_results": [
+    {
+      "domain": "historical_phone",
+      "target": 0,
+      "examples": 4,
+      "assessed": 4,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 4,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "historical_phone",
+      "target": 1,
+      "examples": 3,
+      "assessed": 3,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 3,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "new_A",
+      "target": 0,
+      "examples": 8,
+      "assessed": 8,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 8,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "new_A",
+      "target": 1,
+      "examples": 8,
+      "assessed": 6,
+      "unknown": 2,
+      "coverage": 0.75,
+      "assessed_correct": 6,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "new_B",
+      "target": 0,
+      "examples": 8,
+      "assessed": 8,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 8,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "new_B",
+      "target": 1,
+      "examples": 8,
+      "assessed": 8,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 8,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "original_trainer",
+      "target": 0,
+      "examples": 7,
+      "assessed": 7,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 7,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "original_trainer",
+      "target": 1,
+      "examples": 46,
+      "assessed": 46,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 46,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    }
+  ],
+  "nested_development": {
+    "examples": 92,
+    "recordings": 17,
+    "matrix_order": [
+      "complete_depth",
+      "insufficient_depth"
+    ],
+    "raw_confusion_matrix": [
+      [
+        27,
+        0
+      ],
+      [
+        1,
+        64
+      ]
+    ],
+    "raw_accuracy": 0.9891304347826086,
+    "raw_macro_f1": 0.9870331219168429,
+    "raw_normal_false_prediction_fraction": 0.0,
+    "assessed": 90,
+    "unknown": 2,
+    "coverage": 0.9782608695652174,
+    "per_class": {
+      "0": {
+        "total": 27,
+        "assessed": 27,
+        "coverage": 1.0
+      },
+      "1": {
+        "total": 65,
+        "assessed": 63,
+        "coverage": 0.9692307692307692
+      }
+    },
+    "assessed_confusion_matrix": [
+      [
+        27,
+        0
+      ],
+      [
+        0,
+        63
+      ]
+    ],
+    "assessed_accuracy": 1.0,
+    "normal_false_corrections": 0,
+    "shallow_missed_as_clear": 0
+  },
+  "nested_domain_results": [
+    {
+      "domain": "historical_phone",
+      "target": 0,
+      "examples": 4,
+      "assessed": 4,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 4,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "historical_phone",
+      "target": 1,
+      "examples": 3,
+      "assessed": 3,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 3,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "new_A",
+      "target": 0,
+      "examples": 8,
+      "assessed": 8,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 8,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "new_A",
+      "target": 1,
+      "examples": 8,
+      "assessed": 6,
+      "unknown": 2,
+      "coverage": 0.75,
+      "assessed_correct": 6,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "new_B",
+      "target": 0,
+      "examples": 8,
+      "assessed": 8,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 8,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "new_B",
+      "target": 1,
+      "examples": 8,
+      "assessed": 8,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 8,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "original_trainer",
+      "target": 0,
+      "examples": 7,
+      "assessed": 7,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 7,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    },
+    {
+      "domain": "original_trainer",
+      "target": 1,
+      "examples": 46,
+      "assessed": 46,
+      "unknown": 0,
+      "coverage": 1.0,
+      "assessed_correct": 46,
+      "assessed_incorrect": 0,
+      "assessed_accuracy": 1.0
+    }
+  ],
+  "aggregate_nested_passed": true,
+  "domain_nested_passed": true,
+  "full_selection_passed": true,
+  "development_passed": true,
+  "comparisons": [
+    {
+      "candidate": {
+        "id": "thigh_C1",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 1.0
+      },
+      "valid": true,
+      "passed": false,
+      "metrics": {
+        "examples": 92,
+        "recordings": 17,
+        "matrix_order": [
+          "complete_depth",
+          "insufficient_depth"
+        ],
+        "raw_confusion_matrix": [
+          [
+            27,
+            0
+          ],
+          [
+            1,
+            64
+          ]
+        ],
+        "raw_accuracy": 0.9891304347826086,
+        "raw_macro_f1": 0.9870331219168429,
+        "raw_normal_false_prediction_fraction": 0.0,
+        "assessed": 79,
+        "unknown": 13,
+        "coverage": 0.8586956521739131,
+        "per_class": {
+          "0": {
+            "total": 27,
+            "assessed": 22,
+            "coverage": 0.8148148148148148
+          },
+          "1": {
+            "total": 65,
+            "assessed": 57,
+            "coverage": 0.8769230769230769
+          }
+        },
+        "assessed_confusion_matrix": [
+          [
+            22,
+            0
+          ],
+          [
+            0,
+            57
+          ]
+        ],
+        "assessed_accuracy": 1.0,
+        "normal_false_corrections": 0,
+        "shallow_missed_as_clear": 0
+      },
+      "domain_metrics": [
+        {
+          "domain": "historical_phone",
+          "target": 0,
+          "examples": 4,
+          "assessed": 1,
+          "unknown": 3,
+          "coverage": 0.25,
+          "assessed_correct": 1,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "historical_phone",
+          "target": 1,
+          "examples": 3,
+          "assessed": 3,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 3,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_A",
+          "target": 0,
+          "examples": 8,
+          "assessed": 8,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 8,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_A",
+          "target": 1,
+          "examples": 8,
+          "assessed": 5,
+          "unknown": 3,
+          "coverage": 0.625,
+          "assessed_correct": 5,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_B",
+          "target": 0,
+          "examples": 8,
+          "assessed": 8,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 8,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_B",
+          "target": 1,
+          "examples": 8,
+          "assessed": 3,
+          "unknown": 5,
+          "coverage": 0.375,
+          "assessed_correct": 3,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "original_trainer",
+          "target": 0,
+          "examples": 7,
+          "assessed": 5,
+          "unknown": 2,
+          "coverage": 0.7142857142857143,
+          "assessed_correct": 5,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "original_trainer",
+          "target": 1,
+          "examples": 46,
+          "assessed": 46,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 46,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        }
+      ],
+      "aggregate_passed": true
+    },
+    {
+      "candidate": {
+        "id": "thigh_C4",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 4.0
+      },
+      "valid": true,
+      "passed": false,
+      "metrics": {
+        "examples": 92,
+        "recordings": 17,
+        "matrix_order": [
+          "complete_depth",
+          "insufficient_depth"
+        ],
+        "raw_confusion_matrix": [
+          [
+            27,
+            0
+          ],
+          [
+            1,
+            64
+          ]
+        ],
+        "raw_accuracy": 0.9891304347826086,
+        "raw_macro_f1": 0.9870331219168429,
+        "raw_normal_false_prediction_fraction": 0.0,
+        "assessed": 85,
+        "unknown": 7,
+        "coverage": 0.9239130434782609,
+        "per_class": {
+          "0": {
+            "total": 27,
+            "assessed": 25,
+            "coverage": 0.9259259259259259
+          },
+          "1": {
+            "total": 65,
+            "assessed": 60,
+            "coverage": 0.9230769230769231
+          }
+        },
+        "assessed_confusion_matrix": [
+          [
+            25,
+            0
+          ],
+          [
+            0,
+            60
+          ]
+        ],
+        "assessed_accuracy": 1.0,
+        "normal_false_corrections": 0,
+        "shallow_missed_as_clear": 0
+      },
+      "domain_metrics": [
+        {
+          "domain": "historical_phone",
+          "target": 0,
+          "examples": 4,
+          "assessed": 2,
+          "unknown": 2,
+          "coverage": 0.5,
+          "assessed_correct": 2,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "historical_phone",
+          "target": 1,
+          "examples": 3,
+          "assessed": 3,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 3,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_A",
+          "target": 0,
+          "examples": 8,
+          "assessed": 8,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 8,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_A",
+          "target": 1,
+          "examples": 8,
+          "assessed": 5,
+          "unknown": 3,
+          "coverage": 0.625,
+          "assessed_correct": 5,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_B",
+          "target": 0,
+          "examples": 8,
+          "assessed": 8,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 8,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_B",
+          "target": 1,
+          "examples": 8,
+          "assessed": 6,
+          "unknown": 2,
+          "coverage": 0.75,
+          "assessed_correct": 6,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "original_trainer",
+          "target": 0,
+          "examples": 7,
+          "assessed": 7,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 7,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "original_trainer",
+          "target": 1,
+          "examples": 46,
+          "assessed": 46,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 46,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        }
+      ],
+      "aggregate_passed": true
+    },
+    {
+      "candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "valid": true,
+      "passed": true,
+      "metrics": {
+        "examples": 92,
+        "recordings": 17,
+        "matrix_order": [
+          "complete_depth",
+          "insufficient_depth"
+        ],
+        "raw_confusion_matrix": [
+          [
+            27,
+            0
+          ],
+          [
+            0,
+            65
+          ]
+        ],
+        "raw_accuracy": 1.0,
+        "raw_macro_f1": 1.0,
+        "raw_normal_false_prediction_fraction": 0.0,
+        "assessed": 90,
+        "unknown": 2,
+        "coverage": 0.9782608695652174,
+        "per_class": {
+          "0": {
+            "total": 27,
+            "assessed": 27,
+            "coverage": 1.0
+          },
+          "1": {
+            "total": 65,
+            "assessed": 63,
+            "coverage": 0.9692307692307692
+          }
+        },
+        "assessed_confusion_matrix": [
+          [
+            27,
+            0
+          ],
+          [
+            0,
+            63
+          ]
+        ],
+        "assessed_accuracy": 1.0,
+        "normal_false_corrections": 0,
+        "shallow_missed_as_clear": 0
+      },
+      "domain_metrics": [
+        {
+          "domain": "historical_phone",
+          "target": 0,
+          "examples": 4,
+          "assessed": 4,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 4,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "historical_phone",
+          "target": 1,
+          "examples": 3,
+          "assessed": 3,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 3,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_A",
+          "target": 0,
+          "examples": 8,
+          "assessed": 8,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 8,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_A",
+          "target": 1,
+          "examples": 8,
+          "assessed": 6,
+          "unknown": 2,
+          "coverage": 0.75,
+          "assessed_correct": 6,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_B",
+          "target": 0,
+          "examples": 8,
+          "assessed": 8,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 8,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_B",
+          "target": 1,
+          "examples": 8,
+          "assessed": 8,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 8,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "original_trainer",
+          "target": 0,
+          "examples": 7,
+          "assessed": 7,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 7,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "original_trainer",
+          "target": 1,
+          "examples": 46,
+          "assessed": 46,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 46,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        }
+      ],
+      "aggregate_passed": true
+    },
+    {
+      "candidate": {
+        "id": "knee_thigh_C1",
+        "features": [
+          "bottom_knee_median_deg",
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 1.0
+      },
+      "valid": true,
+      "passed": false,
+      "metrics": {
+        "examples": 92,
+        "recordings": 17,
+        "matrix_order": [
+          "complete_depth",
+          "insufficient_depth"
+        ],
+        "raw_confusion_matrix": [
+          [
+            27,
+            0
+          ],
+          [
+            2,
+            63
+          ]
+        ],
+        "raw_accuracy": 0.9782608695652174,
+        "raw_macro_f1": 0.9743303571428572,
+        "raw_normal_false_prediction_fraction": 0.0,
+        "assessed": 81,
+        "unknown": 11,
+        "coverage": 0.8804347826086957,
+        "per_class": {
+          "0": {
+            "total": 27,
+            "assessed": 23,
+            "coverage": 0.8518518518518519
+          },
+          "1": {
+            "total": 65,
+            "assessed": 58,
+            "coverage": 0.8923076923076924
+          }
+        },
+        "assessed_confusion_matrix": [
+          [
+            23,
+            0
+          ],
+          [
+            0,
+            58
+          ]
+        ],
+        "assessed_accuracy": 1.0,
+        "normal_false_corrections": 0,
+        "shallow_missed_as_clear": 0
+      },
+      "domain_metrics": [
+        {
+          "domain": "historical_phone",
+          "target": 0,
+          "examples": 4,
+          "assessed": 3,
+          "unknown": 1,
+          "coverage": 0.75,
+          "assessed_correct": 3,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "historical_phone",
+          "target": 1,
+          "examples": 3,
+          "assessed": 3,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 3,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_A",
+          "target": 0,
+          "examples": 8,
+          "assessed": 8,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 8,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_A",
+          "target": 1,
+          "examples": 8,
+          "assessed": 4,
+          "unknown": 4,
+          "coverage": 0.5,
+          "assessed_correct": 4,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_B",
+          "target": 0,
+          "examples": 8,
+          "assessed": 8,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 8,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_B",
+          "target": 1,
+          "examples": 8,
+          "assessed": 5,
+          "unknown": 3,
+          "coverage": 0.625,
+          "assessed_correct": 5,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "original_trainer",
+          "target": 0,
+          "examples": 7,
+          "assessed": 4,
+          "unknown": 3,
+          "coverage": 0.5714285714285714,
+          "assessed_correct": 4,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "original_trainer",
+          "target": 1,
+          "examples": 46,
+          "assessed": 46,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 46,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        }
+      ],
+      "aggregate_passed": true
+    },
+    {
+      "candidate": {
+        "id": "knee_thigh_C4",
+        "features": [
+          "bottom_knee_median_deg",
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 4.0
+      },
+      "valid": true,
+      "passed": false,
+      "metrics": {
+        "examples": 92,
+        "recordings": 17,
+        "matrix_order": [
+          "complete_depth",
+          "insufficient_depth"
+        ],
+        "raw_confusion_matrix": [
+          [
+            27,
+            0
+          ],
+          [
+            1,
+            64
+          ]
+        ],
+        "raw_accuracy": 0.9891304347826086,
+        "raw_macro_f1": 0.9870331219168429,
+        "raw_normal_false_prediction_fraction": 0.0,
+        "assessed": 87,
+        "unknown": 5,
+        "coverage": 0.9456521739130435,
+        "per_class": {
+          "0": {
+            "total": 27,
+            "assessed": 26,
+            "coverage": 0.9629629629629629
+          },
+          "1": {
+            "total": 65,
+            "assessed": 61,
+            "coverage": 0.9384615384615385
+          }
+        },
+        "assessed_confusion_matrix": [
+          [
+            26,
+            0
+          ],
+          [
+            0,
+            61
+          ]
+        ],
+        "assessed_accuracy": 1.0,
+        "normal_false_corrections": 0,
+        "shallow_missed_as_clear": 0
+      },
+      "domain_metrics": [
+        {
+          "domain": "historical_phone",
+          "target": 0,
+          "examples": 4,
+          "assessed": 4,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 4,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "historical_phone",
+          "target": 1,
+          "examples": 3,
+          "assessed": 3,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 3,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_A",
+          "target": 0,
+          "examples": 8,
+          "assessed": 8,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 8,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_A",
+          "target": 1,
+          "examples": 8,
+          "assessed": 5,
+          "unknown": 3,
+          "coverage": 0.625,
+          "assessed_correct": 5,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_B",
+          "target": 0,
+          "examples": 8,
+          "assessed": 8,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 8,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_B",
+          "target": 1,
+          "examples": 8,
+          "assessed": 7,
+          "unknown": 1,
+          "coverage": 0.875,
+          "assessed_correct": 7,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "original_trainer",
+          "target": 0,
+          "examples": 7,
+          "assessed": 6,
+          "unknown": 1,
+          "coverage": 0.8571428571428571,
+          "assessed_correct": 6,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "original_trainer",
+          "target": 1,
+          "examples": 46,
+          "assessed": 46,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 46,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        }
+      ],
+      "aggregate_passed": true
+    },
+    {
+      "candidate": {
+        "id": "knee_thigh_C16",
+        "features": [
+          "bottom_knee_median_deg",
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "valid": true,
+      "passed": true,
+      "metrics": {
+        "examples": 92,
+        "recordings": 17,
+        "matrix_order": [
+          "complete_depth",
+          "insufficient_depth"
+        ],
+        "raw_confusion_matrix": [
+          [
+            27,
+            0
+          ],
+          [
+            1,
+            64
+          ]
+        ],
+        "raw_accuracy": 0.9891304347826086,
+        "raw_macro_f1": 0.9870331219168429,
+        "raw_normal_false_prediction_fraction": 0.0,
+        "assessed": 90,
+        "unknown": 2,
+        "coverage": 0.9782608695652174,
+        "per_class": {
+          "0": {
+            "total": 27,
+            "assessed": 27,
+            "coverage": 1.0
+          },
+          "1": {
+            "total": 65,
+            "assessed": 63,
+            "coverage": 0.9692307692307692
+          }
+        },
+        "assessed_confusion_matrix": [
+          [
+            27,
+            0
+          ],
+          [
+            0,
+            63
+          ]
+        ],
+        "assessed_accuracy": 1.0,
+        "normal_false_corrections": 0,
+        "shallow_missed_as_clear": 0
+      },
+      "domain_metrics": [
+        {
+          "domain": "historical_phone",
+          "target": 0,
+          "examples": 4,
+          "assessed": 4,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 4,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "historical_phone",
+          "target": 1,
+          "examples": 3,
+          "assessed": 3,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 3,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_A",
+          "target": 0,
+          "examples": 8,
+          "assessed": 8,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 8,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_A",
+          "target": 1,
+          "examples": 8,
+          "assessed": 6,
+          "unknown": 2,
+          "coverage": 0.75,
+          "assessed_correct": 6,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_B",
+          "target": 0,
+          "examples": 8,
+          "assessed": 8,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 8,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "new_B",
+          "target": 1,
+          "examples": 8,
+          "assessed": 8,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 8,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "original_trainer",
+          "target": 0,
+          "examples": 7,
+          "assessed": 7,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 7,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        },
+        {
+          "domain": "original_trainer",
+          "target": 1,
+          "examples": 46,
+          "assessed": 46,
+          "unknown": 0,
+          "coverage": 1.0,
+          "assessed_correct": 46,
+          "assessed_incorrect": 0,
+          "assessed_accuracy": 1.0
+        }
+      ],
+      "aggregate_passed": true
+    }
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "held_recording": "clip_33",
+      "training_source_hashes": [
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+      "held_examples": 8,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    },
+    {
+      "fold": 2,
+      "held_recording": "clip_34",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+      "held_examples": 8,
+      "selected_candidate": {
+        "id": "knee_thigh_C16",
+        "features": [
+          "bottom_knee_median_deg",
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": false
+    },
+    {
+      "fold": 3,
+      "held_recording": "ShallowSquat__S8",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+      "held_examples": 1,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    },
+    {
+      "fold": 4,
+      "held_recording": "squat_right_1796724174695_d26f76bc-9c4f-48a7-8ef3-fd826dd0e8cf",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+      "held_examples": 7,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    },
+    {
+      "fold": 5,
+      "held_recording": "ShallowSquat__S5",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+      "held_examples": 7,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    },
+    {
+      "fold": 6,
+      "held_recording": "Correct__i8",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+      "held_examples": 1,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    },
+    {
+      "fold": 7,
+      "held_recording": "Correct__i3",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+      "held_examples": 2,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    },
+    {
+      "fold": 8,
+      "held_recording": "clip_36",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+      "held_examples": 8,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    },
+    {
+      "fold": 9,
+      "held_recording": "ShallowSquat__S15",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+      "held_examples": 6,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    },
+    {
+      "fold": 10,
+      "held_recording": "ShallowSquat__S2",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+      "held_examples": 6,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    },
+    {
+      "fold": 11,
+      "held_recording": "ShallowSquat__S6",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+      "held_examples": 2,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    },
+    {
+      "fold": 12,
+      "held_recording": "clip_38",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+      "held_examples": 8,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": false
+    },
+    {
+      "fold": 13,
+      "held_recording": "ShallowSquat__S10",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+      "held_examples": 2,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    },
+    {
+      "fold": 14,
+      "held_recording": "Correct__i1",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+      "held_examples": 4,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    },
+    {
+      "fold": 15,
+      "held_recording": "ShallowSquat__S12MOV",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+      "held_examples": 8,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    },
+    {
+      "fold": 16,
+      "held_recording": "ShallowSquat__S13",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea"
+      ],
+      "held_source_hash": "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+      "held_examples": 7,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    },
+    {
+      "fold": 17,
+      "held_recording": "ShallowSquat__S11",
+      "training_source_hashes": [
+        "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+        "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+        "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+        "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+        "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+        "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+        "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+        "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+        "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+        "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+        "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+        "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+        "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+        "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+        "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+        "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209"
+      ],
+      "held_source_hash": "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea",
+      "held_examples": 7,
+      "selected_candidate": {
+        "id": "thigh_C16",
+        "features": [
+          "bottom_thigh_vertical_fraction"
+        ],
+        "C": 16.0
+      },
+      "inner_passed": true
+    }
+  ],
+  "predictions": [
+    {
+      "key": "Correct__i1__cycle2",
+      "domain": "original_trainer",
+      "source_sha256": "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+      "target": 0,
+      "out_of_fold_score": 0.08733412905693162,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "Correct__i1__cycle4",
+      "domain": "original_trainer",
+      "source_sha256": "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+      "target": 0,
+      "out_of_fold_score": 0.013834929070356482,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "Correct__i1__cycle5",
+      "domain": "original_trainer",
+      "source_sha256": "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+      "target": 0,
+      "out_of_fold_score": 0.014914720382201565,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "Correct__i1__cycle6",
+      "domain": "original_trainer",
+      "source_sha256": "c9d033c06db80fbb0fc74b9b425dc6c3dfdfcabeea2e9a80ad55c2853fb48c89",
+      "target": 0,
+      "out_of_fold_score": 0.04199749610639012,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "Correct__i3__cycle5",
+      "domain": "original_trainer",
+      "source_sha256": "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+      "target": 0,
+      "out_of_fold_score": 0.013656072045297233,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "Correct__i3__cycle6",
+      "domain": "original_trainer",
+      "source_sha256": "7793c49223058f9869ad8ecd492319a5f2399e57fb9f5e00fb3c7534f5c4c9d0",
+      "target": 0,
+      "out_of_fold_score": 0.03743926346734449,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "Correct__i8__cycle2",
+      "domain": "original_trainer",
+      "source_sha256": "68538c6ef332a212f7fcddc1235c9f32e9c12b2a9c69f2c15d6a4cba77d146bd",
+      "target": 0,
+      "out_of_fold_score": 0.05019831823700109,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "ShallowSquat__S10__cycle6",
+      "domain": "original_trainer",
+      "source_sha256": "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+      "target": 1,
+      "out_of_fold_score": 0.9999953814910427,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S10__cycle7",
+      "domain": "original_trainer",
+      "source_sha256": "c93d4f533bd83cdb6a0086512ce3d6348aab0062fd084ee16724f1c6ccf26b1c",
+      "target": 1,
+      "out_of_fold_score": 0.9999938079227108,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S11__cycle1",
+      "domain": "original_trainer",
+      "source_sha256": "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea",
+      "target": 1,
+      "out_of_fold_score": 0.9999995864251018,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S11__cycle2",
+      "domain": "original_trainer",
+      "source_sha256": "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea",
+      "target": 1,
+      "out_of_fold_score": 0.9999994851660913,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S11__cycle3",
+      "domain": "original_trainer",
+      "source_sha256": "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea",
+      "target": 1,
+      "out_of_fold_score": 0.9999993972829022,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S11__cycle4",
+      "domain": "original_trainer",
+      "source_sha256": "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea",
+      "target": 1,
+      "out_of_fold_score": 0.999999106227163,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S11__cycle5",
+      "domain": "original_trainer",
+      "source_sha256": "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea",
+      "target": 1,
+      "out_of_fold_score": 0.9999997451660082,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S11__cycle6",
+      "domain": "original_trainer",
+      "source_sha256": "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea",
+      "target": 1,
+      "out_of_fold_score": 0.9999997903864406,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S11__cycle7",
+      "domain": "original_trainer",
+      "source_sha256": "e3b64abd4aefbb4d27d1c9b92b27e277de4df30e05652e884c03e31c63a8ceea",
+      "target": 1,
+      "out_of_fold_score": 0.9999997360677947,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S12MOV__cycle1",
+      "domain": "original_trainer",
+      "source_sha256": "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+      "target": 1,
+      "out_of_fold_score": 0.9999808088757303,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S12MOV__cycle2",
+      "domain": "original_trainer",
+      "source_sha256": "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+      "target": 1,
+      "out_of_fold_score": 0.9999994596481652,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S12MOV__cycle3",
+      "domain": "original_trainer",
+      "source_sha256": "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+      "target": 1,
+      "out_of_fold_score": 0.9999992808504137,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S12MOV__cycle4",
+      "domain": "original_trainer",
+      "source_sha256": "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+      "target": 1,
+      "out_of_fold_score": 0.9999991773538848,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S12MOV__cycle5",
+      "domain": "original_trainer",
+      "source_sha256": "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+      "target": 1,
+      "out_of_fold_score": 0.9999990807237611,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S12MOV__cycle6",
+      "domain": "original_trainer",
+      "source_sha256": "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+      "target": 1,
+      "out_of_fold_score": 0.9999989206095585,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S12MOV__cycle7",
+      "domain": "original_trainer",
+      "source_sha256": "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+      "target": 1,
+      "out_of_fold_score": 0.9999986001422528,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S12MOV__cycle8",
+      "domain": "original_trainer",
+      "source_sha256": "cc815c561de12121ce9da6a42345eebb3dedf2bfeb5eb095840a1b483372a2ca",
+      "target": 1,
+      "out_of_fold_score": 0.9999980328030383,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S13__cycle1",
+      "domain": "original_trainer",
+      "source_sha256": "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+      "target": 1,
+      "out_of_fold_score": 0.9999939545075834,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S13__cycle2",
+      "domain": "original_trainer",
+      "source_sha256": "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+      "target": 1,
+      "out_of_fold_score": 0.9999935398658771,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S13__cycle3",
+      "domain": "original_trainer",
+      "source_sha256": "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+      "target": 1,
+      "out_of_fold_score": 0.9999980043039589,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S13__cycle4",
+      "domain": "original_trainer",
+      "source_sha256": "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+      "target": 1,
+      "out_of_fold_score": 0.9999957659155779,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S13__cycle5",
+      "domain": "original_trainer",
+      "source_sha256": "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+      "target": 1,
+      "out_of_fold_score": 0.9999946940345227,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S13__cycle6",
+      "domain": "original_trainer",
+      "source_sha256": "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+      "target": 1,
+      "out_of_fold_score": 0.9999945314010513,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S13__cycle7",
+      "domain": "original_trainer",
+      "source_sha256": "cd754b0b01339c5272270294856b4f710f11993a16a93f4c61b15820f6226209",
+      "target": 1,
+      "out_of_fold_score": 0.99999548383341,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S15__cycle2",
+      "domain": "original_trainer",
+      "source_sha256": "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+      "target": 1,
+      "out_of_fold_score": 0.9992777892285,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S15__cycle3",
+      "domain": "original_trainer",
+      "source_sha256": "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+      "target": 1,
+      "out_of_fold_score": 0.9999414864906367,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S15__cycle4",
+      "domain": "original_trainer",
+      "source_sha256": "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+      "target": 1,
+      "out_of_fold_score": 0.9933604854053183,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S15__cycle5",
+      "domain": "original_trainer",
+      "source_sha256": "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+      "target": 1,
+      "out_of_fold_score": 0.9999671749795161,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S15__cycle6",
+      "domain": "original_trainer",
+      "source_sha256": "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+      "target": 1,
+      "out_of_fold_score": 0.9999565758449105,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S15__cycle7",
+      "domain": "original_trainer",
+      "source_sha256": "91cc929a467185920f4aab10b3f85e81d99195cdb3dae77379fe3d2a43d39dd0",
+      "target": 1,
+      "out_of_fold_score": 0.9999080660710875,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S2__cycle1",
+      "domain": "original_trainer",
+      "source_sha256": "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+      "target": 1,
+      "out_of_fold_score": 0.9999993076605348,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S2__cycle2",
+      "domain": "original_trainer",
+      "source_sha256": "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+      "target": 1,
+      "out_of_fold_score": 0.9999994928098236,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S2__cycle3",
+      "domain": "original_trainer",
+      "source_sha256": "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+      "target": 1,
+      "out_of_fold_score": 0.9999993977045022,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S2__cycle4",
+      "domain": "original_trainer",
+      "source_sha256": "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+      "target": 1,
+      "out_of_fold_score": 0.9999995240021476,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S2__cycle5",
+      "domain": "original_trainer",
+      "source_sha256": "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+      "target": 1,
+      "out_of_fold_score": 0.9999691163076505,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S2__cycle6",
+      "domain": "original_trainer",
+      "source_sha256": "a0b6f9afd46ad6d7b738666793ab3722145a389439198cb1d828627c5c190a3d",
+      "target": 1,
+      "out_of_fold_score": 0.999998585109463,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S5__cycle1",
+      "domain": "original_trainer",
+      "source_sha256": "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+      "target": 1,
+      "out_of_fold_score": 0.9999985533271613,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S5__cycle2",
+      "domain": "original_trainer",
+      "source_sha256": "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+      "target": 1,
+      "out_of_fold_score": 0.9999961199247847,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S5__cycle3",
+      "domain": "original_trainer",
+      "source_sha256": "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+      "target": 1,
+      "out_of_fold_score": 0.9999965732742461,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S5__cycle4",
+      "domain": "original_trainer",
+      "source_sha256": "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+      "target": 1,
+      "out_of_fold_score": 0.9999969190492702,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S5__cycle5",
+      "domain": "original_trainer",
+      "source_sha256": "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+      "target": 1,
+      "out_of_fold_score": 0.9999991121542873,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S5__cycle6",
+      "domain": "original_trainer",
+      "source_sha256": "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+      "target": 1,
+      "out_of_fold_score": 0.9999924904351523,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S5__cycle7",
+      "domain": "original_trainer",
+      "source_sha256": "66ef312cecb4b7e0c6b7e625015a0571a08589510435970e18ab8ad85780d1f3",
+      "target": 1,
+      "out_of_fold_score": 0.9999989662921464,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S6__cycle2",
+      "domain": "original_trainer",
+      "source_sha256": "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+      "target": 1,
+      "out_of_fold_score": 0.9999995537291155,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S6__cycle5",
+      "domain": "original_trainer",
+      "source_sha256": "a1e095e5da28288206e59197487223cd2fbd8aa5cd9b882cfb1b421eda4ba9c8",
+      "target": 1,
+      "out_of_fold_score": 0.9999989970579,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "ShallowSquat__S8__cycle2",
+      "domain": "original_trainer",
+      "source_sha256": "2baaae78b834e5ac68713591abf21ce7c6b172cc508111aa14513828dcbbf600",
+      "target": 1,
+      "out_of_fold_score": 0.9999829216039805,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "squat_right_1796724174695_d26f76bc-9c4f-48a7-8ef3-fd826dd0e8cf__setup4",
+      "domain": "historical_phone",
+      "source_sha256": "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+      "target": 0,
+      "out_of_fold_score": 0.043064665348654,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "squat_right_1796724174695_d26f76bc-9c4f-48a7-8ef3-fd826dd0e8cf__setup5",
+      "domain": "historical_phone",
+      "source_sha256": "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+      "target": 0,
+      "out_of_fold_score": 0.005605940891574972,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "squat_right_1796724174695_d26f76bc-9c4f-48a7-8ef3-fd826dd0e8cf__working1",
+      "domain": "historical_phone",
+      "source_sha256": "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+      "target": 1,
+      "out_of_fold_score": 0.9999826263375051,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "squat_right_1796724174695_d26f76bc-9c4f-48a7-8ef3-fd826dd0e8cf__working2",
+      "domain": "historical_phone",
+      "source_sha256": "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+      "target": 0,
+      "out_of_fold_score": 0.17319699126383423,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "squat_right_1796724174695_d26f76bc-9c4f-48a7-8ef3-fd826dd0e8cf__working3",
+      "domain": "historical_phone",
+      "source_sha256": "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+      "target": 1,
+      "out_of_fold_score": 0.9999936043032448,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "squat_right_1796724174695_d26f76bc-9c4f-48a7-8ef3-fd826dd0e8cf__working4",
+      "domain": "historical_phone",
+      "source_sha256": "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+      "target": 0,
+      "out_of_fold_score": 0.1373908274689205,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "squat_right_1796724174695_d26f76bc-9c4f-48a7-8ef3-fd826dd0e8cf__working5",
+      "domain": "historical_phone",
+      "source_sha256": "65285a982a4b1fd1d3a266054880bf766c4f55220b4b60629ee13acabfdf1763",
+      "target": 1,
+      "out_of_fold_score": 0.9999864752110934,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "clip_33__cycle1",
+      "domain": "new_A",
+      "source_sha256": "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+      "target": 0,
+      "out_of_fold_score": 0.0034392766210727095,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_33__cycle2",
+      "domain": "new_A",
+      "source_sha256": "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+      "target": 0,
+      "out_of_fold_score": 0.006112034631216172,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_33__cycle3",
+      "domain": "new_A",
+      "source_sha256": "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+      "target": 0,
+      "out_of_fold_score": 5.255562783158331e-05,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_33__cycle4",
+      "domain": "new_A",
+      "source_sha256": "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+      "target": 0,
+      "out_of_fold_score": 3.614594214416942e-05,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_33__cycle5",
+      "domain": "new_A",
+      "source_sha256": "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+      "target": 0,
+      "out_of_fold_score": 5.93684671479018e-06,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_33__cycle6",
+      "domain": "new_A",
+      "source_sha256": "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+      "target": 0,
+      "out_of_fold_score": 3.3651221357561816e-06,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_33__cycle7",
+      "domain": "new_A",
+      "source_sha256": "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+      "target": 0,
+      "out_of_fold_score": 9.427894436439256e-06,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_33__cycle8",
+      "domain": "new_A",
+      "source_sha256": "004a3408d166505ccec3c5f2e3ffdfb535752a50b4e9a4225cbb58bfd463c83b",
+      "target": 0,
+      "out_of_fold_score": 3.46894369396643e-06,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_34__cycle1",
+      "domain": "new_A",
+      "source_sha256": "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+      "target": 1,
+      "out_of_fold_score": 0.997358467055064,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "clip_34__cycle2",
+      "domain": "new_A",
+      "source_sha256": "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+      "target": 1,
+      "out_of_fold_score": 0.9991920541158571,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "clip_34__cycle3",
+      "domain": "new_A",
+      "source_sha256": "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+      "target": 1,
+      "out_of_fold_score": 0.8601511279324093,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "clip_34__cycle4",
+      "domain": "new_A",
+      "source_sha256": "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+      "target": 1,
+      "out_of_fold_score": 0.6528513939514894,
+      "out_of_fold_state": "UNKNOWN"
+    },
+    {
+      "key": "clip_34__cycle5",
+      "domain": "new_A",
+      "source_sha256": "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+      "target": 1,
+      "out_of_fold_score": 0.4547513973615366,
+      "out_of_fold_state": "UNKNOWN"
+    },
+    {
+      "key": "clip_34__cycle6",
+      "domain": "new_A",
+      "source_sha256": "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+      "target": 1,
+      "out_of_fold_score": 0.9997655573972289,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "clip_34__cycle7",
+      "domain": "new_A",
+      "source_sha256": "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+      "target": 1,
+      "out_of_fold_score": 0.9794283007599568,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "clip_34__cycle8",
+      "domain": "new_A",
+      "source_sha256": "0e4c7f44df3032b743a04f6a991d967ef391b8b878eddfc537b1161f17f07bed",
+      "target": 1,
+      "out_of_fold_score": 0.9865881325270798,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "clip_36__cycle1",
+      "domain": "new_B",
+      "source_sha256": "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+      "target": 0,
+      "out_of_fold_score": 2.277206123399721e-07,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_36__cycle2",
+      "domain": "new_B",
+      "source_sha256": "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+      "target": 0,
+      "out_of_fold_score": 5.169640128844356e-07,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_36__cycle3",
+      "domain": "new_B",
+      "source_sha256": "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+      "target": 0,
+      "out_of_fold_score": 8.387260292640697e-07,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_36__cycle4",
+      "domain": "new_B",
+      "source_sha256": "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+      "target": 0,
+      "out_of_fold_score": 2.2804446527765924e-06,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_36__cycle5",
+      "domain": "new_B",
+      "source_sha256": "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+      "target": 0,
+      "out_of_fold_score": 5.542399988915635e-07,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_36__cycle6",
+      "domain": "new_B",
+      "source_sha256": "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+      "target": 0,
+      "out_of_fold_score": 7.7774576184632e-06,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_36__cycle7",
+      "domain": "new_B",
+      "source_sha256": "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+      "target": 0,
+      "out_of_fold_score": 5.887226207177829e-06,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_36__cycle8",
+      "domain": "new_B",
+      "source_sha256": "84fc979283f93cc2d1fda29f4d5d1274ac4265446c0454c29459581581fdb3e0",
+      "target": 0,
+      "out_of_fold_score": 2.955556280557431e-06,
+      "out_of_fold_state": "REFERENCE_DEPTH"
+    },
+    {
+      "key": "clip_38__cycle1",
+      "domain": "new_B",
+      "source_sha256": "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+      "target": 1,
+      "out_of_fold_score": 0.9331726434836,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "clip_38__cycle2",
+      "domain": "new_B",
+      "source_sha256": "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+      "target": 1,
+      "out_of_fold_score": 0.988679961809864,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "clip_38__cycle3",
+      "domain": "new_B",
+      "source_sha256": "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+      "target": 1,
+      "out_of_fold_score": 0.9912884436810598,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "clip_38__cycle4",
+      "domain": "new_B",
+      "source_sha256": "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+      "target": 1,
+      "out_of_fold_score": 0.9802326816521283,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "clip_38__cycle5",
+      "domain": "new_B",
+      "source_sha256": "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+      "target": 1,
+      "out_of_fold_score": 0.9284267130408229,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "clip_38__cycle6",
+      "domain": "new_B",
+      "source_sha256": "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+      "target": 1,
+      "out_of_fold_score": 0.8342434840813279,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "clip_38__cycle7",
+      "domain": "new_B",
+      "source_sha256": "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+      "target": 1,
+      "out_of_fold_score": 0.9780428437072206,
+      "out_of_fold_state": "SHALLOW"
+    },
+    {
+      "key": "clip_38__cycle8",
+      "domain": "new_B",
+      "source_sha256": "a28501f9c09cb97732b51a0326775fc85a86125e5a15fc359a7d0bed204f1a11",
+      "target": 1,
+      "out_of_fold_score": 0.9988012025667152,
+      "out_of_fold_state": "SHALLOW"
+    }
+  ],
+  "fresh_phone_scored": false,
+  "prior_model_and_report_files_changed": false
+}
