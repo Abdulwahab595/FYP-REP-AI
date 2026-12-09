@@ -24,9 +24,10 @@ internal data class CurlReplayRep(
     val straightening: CurlIssueState,
     val upperArm: CurlIssueState,
     val correction: String?,
-    val clip: CurlReplayClip?
+    val clip: CurlReplayClip?,
+    val unevenPress: CurlIssueState? = null
 ) {
-    val flagged: Boolean get() = straightening == CurlIssueState.PRESENT || upperArm == CurlIssueState.PRESENT
+    val flagged: Boolean get() = straightening == CurlIssueState.PRESENT || upperArm == CurlIssueState.PRESENT || unevenPress == CurlIssueState.PRESENT
 }
 
 /** Adapts finalized set data for playback without repeating the form checks. */

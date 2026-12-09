@@ -30,8 +30,14 @@ internal object ShoulderMovementReview {
                 ShoulderExtensionState.REFERENCE_EXTENSION -> CurlIssueState.NOT_OBSERVED
                 ShoulderExtensionState.UNKNOWN -> CurlIssueState.UNKNOWN
             }
+            val uneven=when(rep.uneven?.result?.state) {
+                ShoulderUnevenState.UNEVEN_PRESS -> CurlIssueState.PRESENT
+                ShoulderUnevenState.NO_UNEVEN_PRESS -> CurlIssueState.NOT_OBSERVED
+                ShoulderUnevenState.UNKNOWN -> CurlIssueState.UNKNOWN
+                null -> null
+            }
             CurlReplayRep(rep.number,state,CurlIssueState.UNKNOWN,
-                if(state==CurlIssueState.PRESENT) CoachCorrectionText.SHOULDER_EXTENSION else null,clip)
+                ShoulderCoachPresentation.correction(rep),clip,uneven)
         }
         val initial=reps.firstOrNull { it.flagged && it.clip!=null } ?: reps.firstOrNull { it.clip!=null } ?: return null
         return CurlMovementReview("both",record.detectedReps,initial.number,reps,record.video?.fileName,"shoulder_press")

@@ -1,0 +1,331 @@
+{
+  "status": "controlled_recording_holdout_passed_phone_validation_pending",
+  "model_sha256": "c80be3d28dd31c9ae01b2216df49a0b12b313c7e711853bb32231f7f56088741",
+  "raw_metrics": {
+    "examples": 37,
+    "recordings": 5,
+    "positive_class": "uneven_press",
+    "confusion_matrix_labels": [
+      "no_uneven_press",
+      "uneven_press"
+    ],
+    "confusion_matrix_rows": "intended_label",
+    "confusion_matrix_columns": "prediction",
+    "confusion_matrix": [
+      [
+        24,
+        0
+      ],
+      [
+        0,
+        13
+      ]
+    ],
+    "accuracy": 1.0,
+    "uneven_precision": 1.0,
+    "uneven_recall": 1.0,
+    "uneven_f1": 1.0,
+    "macro_f1": 1.0,
+    "recording_balanced_macro_f1": 1.0,
+    "false_corrections": 0,
+    "missed_uneven": 0,
+    "negative_examples": 24
+  },
+  "margin": {
+    "assessed": 37,
+    "unassessed": 0,
+    "coverage": 1.0,
+    "assessed_metrics": {
+      "examples": 37,
+      "recordings": 5,
+      "positive_class": "uneven_press",
+      "confusion_matrix_labels": [
+        "no_uneven_press",
+        "uneven_press"
+      ],
+      "confusion_matrix_rows": "intended_label",
+      "confusion_matrix_columns": "prediction",
+      "confusion_matrix": [
+        [
+          24,
+          0
+        ],
+        [
+          0,
+          13
+        ]
+      ],
+      "accuracy": 1.0,
+      "uneven_precision": 1.0,
+      "uneven_recall": 1.0,
+      "uneven_f1": 1.0,
+      "macro_f1": 1.0,
+      "recording_balanced_macro_f1": 1.0,
+      "false_corrections": 0,
+      "missed_uneven": 0,
+      "negative_examples": 24
+    }
+  },
+  "scope": "One-performer recording-disjoint development holdout. Source quality and labels were visually reviewed. No new-user accuracy claim.",
+  "predictions": [
+    {
+      "recording_id": "Unevenpress__4",
+      "rep_index": 1,
+      "intended_label": 1,
+      "score": 0.9999857119693596,
+      "state": "INCOMPLETE_EXTENSION"
+    },
+    {
+      "recording_id": "Unevenpress__4",
+      "rep_index": 2,
+      "intended_label": 1,
+      "score": 0.9999736142410094,
+      "state": "INCOMPLETE_EXTENSION"
+    },
+    {
+      "recording_id": "Unevenpress__4",
+      "rep_index": 3,
+      "intended_label": 1,
+      "score": 0.9999716345619706,
+      "state": "INCOMPLETE_EXTENSION"
+    },
+    {
+      "recording_id": "Unevenpress__4",
+      "rep_index": 4,
+      "intended_label": 1,
+      "score": 0.9999940464166018,
+      "state": "INCOMPLETE_EXTENSION"
+    },
+    {
+      "recording_id": "Unevenpress__4",
+      "rep_index": 5,
+      "intended_label": 1,
+      "score": 0.9999475124584525,
+      "state": "INCOMPLETE_EXTENSION"
+    },
+    {
+      "recording_id": "Unevenpress__4",
+      "rep_index": 6,
+      "intended_label": 1,
+      "score": 0.9998321475754053,
+      "state": "INCOMPLETE_EXTENSION"
+    },
+    {
+      "recording_id": "Unevenpress__11",
+      "rep_index": 1,
+      "intended_label": 1,
+      "score": 0.9995597255686423,
+      "state": "INCOMPLETE_EXTENSION"
+    },
+    {
+      "recording_id": "Unevenpress__11",
+      "rep_index": 2,
+      "intended_label": 1,
+      "score": 0.9844529262002233,
+      "state": "INCOMPLETE_EXTENSION"
+    },
+    {
+      "recording_id": "Unevenpress__11",
+      "rep_index": 3,
+      "intended_label": 1,
+      "score": 0.9959694379548553,
+      "state": "INCOMPLETE_EXTENSION"
+    },
+    {
+      "recording_id": "Unevenpress__11",
+      "rep_index": 4,
+      "intended_label": 1,
+      "score": 0.9981842741970879,
+      "state": "INCOMPLETE_EXTENSION"
+    },
+    {
+      "recording_id": "Unevenpress__11",
+      "rep_index": 5,
+      "intended_label": 1,
+      "score": 0.9947992740495417,
+      "state": "INCOMPLETE_EXTENSION"
+    },
+    {
+      "recording_id": "Unevenpress__11",
+      "rep_index": 6,
+      "intended_label": 1,
+      "score": 0.9785932087669282,
+      "state": "INCOMPLETE_EXTENSION"
+    },
+    {
+      "recording_id": "Unevenpress__11",
+      "rep_index": 7,
+      "intended_label": 1,
+      "score": 0.9849694129781611,
+      "state": "INCOMPLETE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 1,
+      "intended_label": 0,
+      "score": 0.03123844287378891,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 2,
+      "intended_label": 0,
+      "score": 0.03893761232031271,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 3,
+      "intended_label": 0,
+      "score": 0.013778024120439523,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 4,
+      "intended_label": 0,
+      "score": 0.01971170228303671,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 5,
+      "intended_label": 0,
+      "score": 0.0357351029604757,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 6,
+      "intended_label": 0,
+      "score": 0.022473272916572914,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 7,
+      "intended_label": 0,
+      "score": 0.03765645897172861,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__2",
+      "rep_index": 8,
+      "intended_label": 0,
+      "score": 0.038794024201756566,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 1,
+      "intended_label": 0,
+      "score": 0.042929997331038854,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 2,
+      "intended_label": 0,
+      "score": 0.0944050423838217,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 3,
+      "intended_label": 0,
+      "score": 0.04392052656284172,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 4,
+      "intended_label": 0,
+      "score": 0.03674801481763933,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 5,
+      "intended_label": 0,
+      "score": 0.06329516821362312,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 6,
+      "intended_label": 0,
+      "score": 0.044068379920548954,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 7,
+      "intended_label": 0,
+      "score": 0.03309188604828703,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__5",
+      "rep_index": 8,
+      "intended_label": 0,
+      "score": 0.024155984543107654,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 1,
+      "intended_label": 0,
+      "score": 0.029571895478978365,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 2,
+      "intended_label": 0,
+      "score": 0.06482899923399682,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 3,
+      "intended_label": 0,
+      "score": 0.03710434463701114,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 4,
+      "intended_label": 0,
+      "score": 0.06576901548382498,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 5,
+      "intended_label": 0,
+      "score": 0.04792122982108613,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 6,
+      "intended_label": 0,
+      "score": 0.034502045842283426,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 7,
+      "intended_label": 0,
+      "score": 0.04468606096921522,
+      "state": "REFERENCE_EXTENSION"
+    },
+    {
+      "recording_id": "correct__13",
+      "rep_index": 8,
+      "intended_label": 0,
+      "score": 0.02179282118836506,
+      "state": "REFERENCE_EXTENSION"
+    }
+  ]
+}

@@ -28,7 +28,7 @@
     for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
     return node;
   };
-  const label = {PRESENT: "Needs attention", NOT_OBSERVED: "No issue observed", UNKNOWN: "Could not assess"};
+  const label = {PRESENT: "Needs attention", NOT_OBSERVED: "No issue observed", UNKNOWN: "Could not assess", NOT_CHECKED: "Not checked in this saved set"};
   let rep;
   let scene;
   let time = 0;
@@ -127,6 +127,7 @@
   function focus() {
     if (isSquat) return rep.straightening === "PRESENT" ? "depth" : "none";
     if (rep.straightening === "PRESENT") return "extension";
+    if (isPress && rep.unevenPress === "PRESENT") return "extension";
     if (rep.upperArm === "PRESENT") return "upper-arm";
     return "none";
   }
@@ -301,6 +302,9 @@
     ui("upper-arm").textContent = label[rep.upperArm];
     ui("straightening").dataset.state = rep.straightening;
     ui("upper-arm").dataset.state = rep.upperArm;
+    const unevenState = rep.unevenPress ?? "NOT_CHECKED";
+    ui("uneven-press").textContent = label[unevenState];
+    ui("uneven-press").dataset.state = unevenState;
     ui("correction").textContent = rep.correction || "";
     ui("correction").hidden = !rep.correction;
     playButton.textContent = loadingVideo ? "Loading…" : "Play";
@@ -383,6 +387,7 @@
     ui("guide").nextElementSibling.textContent="Illustrative shoulder press";
     ui("straightening").previousElementSibling.textContent="Upward extension";
     ui("upper-arm").parentElement.hidden=true;
+    ui("uneven-press").parentElement.hidden=false;
   }
   if (isSquat) {
     document.title="Squat movement review";
@@ -398,7 +403,8 @@
   for (const item of set.reps) {
     const option = document.createElement("option");
     option.value = item.number;
-    const checks = isPress || isSquat ? [item.straightening] : [item.straightening, item.upperArm];
+    const checks = isPress ? [item.straightening, ...(item.unevenPress == null ? [] : [item.unevenPress])]
+      : isSquat ? [item.straightening] : [item.straightening, item.upperArm];
     const outcome = checks.includes("PRESENT") ? "Needs attention"
       : checks.every(state => state === "UNKNOWN") ? "Unassessed"
       : checks.includes("UNKNOWN") ? "Partly assessed" : "No issue found";

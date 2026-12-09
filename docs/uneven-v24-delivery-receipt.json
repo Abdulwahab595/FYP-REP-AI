@@ -1,0 +1,60 @@
+{
+  "status": "Uneven-press check trained, integrated and development-verified; fresh phone validation pending.",
+  "apk": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\REP-AI-v0.24-Uneven-Press.apk",
+  "apk_bytes": 63130776,
+  "apk_sha256": "35fe4b2d04a3cb65f9fe79f90107dbc30e2716575ec3564c4679d85f22ab53a8",
+  "version_code": 24,
+  "version_name": "0.24-uneven-press",
+  "package": "com.repai.dataset.armcheck",
+  "signer_sha256": "c4604fc0115e32ebfbe76d443f2f1eb87699452e676b16f9573556206c082ebc",
+  "update_signature_verified": true,
+  "tests": {
+    "tests": 240,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "Warning": 143
+  },
+  "frozen_android_inputs": 162,
+  "build_log_sha256": "fbc6c59e73e1da27f53da51ca73bc6ce2068953164953b19d3668041f37a441e",
+  "uneven_model_sha256": "c80be3d28dd31c9ae01b2216df49a0b12b313c7e711853bb32231f7f56088741",
+  "existing_pose_curl_squat_extension_assets_unchanged": true,
+  "native_python_parity": {
+    "cases": 211,
+    "maximum_feature_delta_deg": 1.4210854715202004e-14,
+    "maximum_score_delta": 1.1102230246251565e-16,
+    "states_match": true
+  },
+  "previous_shoulder_regressions": {
+    "feature_parity_cases": 211,
+    "maximum_feature_delta_deg": 1.4210854715202004e-14,
+    "legacy_recordings_unchanged": 30,
+    "legacy_extension_results_unchanged": 227,
+    "prior_phone_count": 8,
+    "prior_phone_uneven_false_corrections": 0,
+    "scope": "Development regression/parity replay; not a fresh live-camera accuracy test."
+  },
+  "other_exercise_replay_payloads_unchanged": [
+    "curl",
+    "squat-36",
+    "squat-38"
+  ],
+  "browser_review_cases": 8,
+  "summary_spacing_reference_cases": 32,
+  "browser_errors": [],
+  "validation_scope": "One-performer, recording-disjoint development assessment. Reserved data already explored; no weights, features or margins retuned after its first use. No new-user accuracy claim.",
+  "unknown_policy": "Low quality or interior-band scores remain unknown separately for each check. A rep can have both errors.",
+  "older_sets": "Version-one saved sets retain their original extension result; uneven press is explicitly not checked and never retroactively inferred.",
+  "evaluation_correction": "Use comparison-audited.json and test-evaluation-verified.json. An original evaluator miscounted UNKNOWN coverage; the audited correction preserves the exact original weights, scores and selection.",
+  "phone_check": "One fresh eight-rep mixed front-view set; confirm audible correction, both summary checks and recorded-video/guide review. Includes pending v0.22 summary/v0.23 wording check.",
+  "not_changed": [
+    "Reports",
+    "Presentations",
+    "Existing extension model",
+    "Repetition detector thresholds",
+    "Curl and squat assessment logic"
+  ],
+  "test_apk": "Compiled successfully; instrumentation tests were not executed on a physical phone."
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "shoulder-uneven-experiment-v1",
+  "seed": 417,
+  "intake_root": "work/rep-ai/shoulder-uneven-v1",
+  "positive_allowed_file_numbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "participant_id": "trainer_01",
+  "view": "front",
+  "positive_label": "uneven_press",
+  "negative_label": "no_uneven_press",
+  "maximum_working_reps": 8,
+  "minimum_joint_confidence": 0.6,
+  "minimum_cycle_samples": 6,
+  "maximum_reliable_gap_ms": 350,
+  "negative_controls": "Accepted original intended-correct recordings with their original recording-level partitions; incomplete-extension recordings are separate challenge cases until their symmetry labels are reviewed.",
+  "cross_validation_folds": 3,
+  "weighting": "Equal class weight; equal source-recording weight within each class.",
+  "scaling": "Weighted StandardScaler fitted on fitting rows only.",
+  "binary_score_threshold": 0.5,
+  "uncertainty_score_lower": 0.2,
+  "uncertainty_score_upper": 0.8,
+  "candidates": [
+    {"id": "lr_elbow_asymmetry", "kind": "logistic_regression", "features": ["elbow_asymmetry_p90_deg"], "C": 1.0},
+    {"id": "lr_shoulder_asymmetry", "kind": "logistic_regression", "features": ["shoulder_asymmetry_p90_deg"], "C": 1.0},
+    {"id": "lr_paired_asymmetry", "kind": "logistic_regression", "features": ["elbow_asymmetry_p90_deg", "shoulder_asymmetry_p90_deg"], "C": 1.0}
+  ],
+  "selection": ["Validation recording-balanced macro F1", "Fewest false corrections on intended-correct controls", "Training grouped-CV macro F1", "Fewest features", "Fixed candidate order"],
+  "candidate_screen": {
+    "minimum_training_grouped_cv_macro_f1": 0.9,
+    "minimum_validation_macro_f1": 0.9,
+    "maximum_validation_control_false_correction_fraction": 0.05,
+    "minimum_validation_margin_coverage": 0.8,
+    "require_nonnegative_coefficients_and_at_least_one_positive": true
+  },
+  "evaluation_scope": "One-performer recording-disjoint development holdout. Source quality and labels were visually reviewed. No new-user accuracy claim.",
+  "test_policy": "Seal candidate selection and fitted parameters before reserved-recording scoring; no test-based threshold or feature tuning.",
+  "no_synthetic_training_sequences": true
+}

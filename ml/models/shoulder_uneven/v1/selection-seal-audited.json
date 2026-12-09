@@ -1,0 +1,21 @@
+{
+  "input_fingerprints": {
+    "config\\shoulder_uneven_v1.json": "67cdbb18e6788421172683ab8e989a3fe8bc1bbea923b58860bcd95469361a2c",
+    "data\\shoulder_press\\uneven_v1\\features.json": "eb1fb01f7cf60dc8a0acc11c6f332a5457025ef6f4014f55efe78580e5b55780",
+    "data\\shoulder_press\\uneven_v1\\manifest.json": "3010c8be15374d8b83d5734161b514f022e4ef4ea78b2eb751ee0292e180e643",
+    "data\\shoulder_press\\uneven_v1\\preparation-receipt.json": "e21fd12324a00aaca96d222a75b4d900a169c21ca65b8ef163150f0ca9d14474",
+    "src\\repai_press\\uneven.py": "4ddc0d12377ea0b263da973ddbf9eeb29be01c297abeb72270f468e795d73905",
+    "src\\repai_press\\uneven_scoring.py": "6459272c8f54306f426cb59cf5e2b1ff39001aa9d3ff87185be88f1418875263",
+    "src\\repai_press\\preparation.py": "852584bd6c2a03424eae86eb38fb2357d929e2a968620a06e92f907c261e2112",
+    "src\\repai_press\\training.py": "aa81f83278ce4a7d6838720ee8eaef4fcad423f23b3239da373e620241c22088",
+    "tools\\train_shoulder_uneven.py": "28f1e3201a8bbb8edc843b0c34298ede14cece054bd5612da27c5851466a8935"
+  },
+  "model_sha256": "c80be3d28dd31c9ae01b2216df49a0b12b313c7e711853bb32231f7f56088741",
+  "comparison_file": "comparison-audited.json",
+  "comparison_sha256": "b189e9cbecc0b0c809021d6fec95526834af5ff00ac1bae7c61be38b2cfdbd20",
+  "original_selection_seal_sha256": "2cd8bfb46f12ef3654551560534ea5c23d8d564e404cc178ddb27f80a65c87dc",
+  "evaluation_bug_corrected_after_first_test": true,
+  "model_weights_or_thresholds_retuned": false,
+  "selected_candidate_unchanged": true,
+  "test_scored_before_original_selection": false
+}

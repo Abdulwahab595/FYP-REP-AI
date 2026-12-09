@@ -1,0 +1,832 @@
+{
+  "status": "selected",
+  "candidates": [
+    {
+      "candidate": {
+        "id": "lr_elbow_asymmetry",
+        "kind": "logistic_regression",
+        "features": [
+          "elbow_asymmetry_p90_deg"
+        ],
+        "C": 1.0
+      },
+      "preference_index": 0,
+      "grouped_cv": {
+        "folds": [
+          {
+            "fold": 1,
+            "fitting_recordings": [
+              "Unevenpress__1",
+              "Unevenpress__10",
+              "Unevenpress__12",
+              "Unevenpress__2",
+              "Unevenpress__3",
+              "Unevenpress__6",
+              "correct__10",
+              "correct__16",
+              "correct__4",
+              "correct__6",
+              "correct__9"
+            ],
+            "checking_recordings": [
+              "Unevenpress__5",
+              "Unevenpress__7",
+              "correct__11",
+              "correct__14",
+              "correct__17",
+              "correct__7"
+            ],
+            "metrics": {
+              "examples": 48,
+              "recordings": 6,
+              "positive_class": "uneven_press",
+              "confusion_matrix_labels": [
+                "no_uneven_press",
+                "uneven_press"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  32,
+                  0
+                ],
+                [
+                  0,
+                  16
+                ]
+              ],
+              "accuracy": 1.0,
+              "uneven_precision": 1.0,
+              "uneven_recall": 1.0,
+              "uneven_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "false_corrections": 0,
+              "missed_uneven": 0,
+              "negative_examples": 32
+            }
+          },
+          {
+            "fold": 2,
+            "fitting_recordings": [
+              "Unevenpress__1",
+              "Unevenpress__3",
+              "Unevenpress__5",
+              "Unevenpress__6",
+              "Unevenpress__7",
+              "correct__11",
+              "correct__14",
+              "correct__16",
+              "correct__17",
+              "correct__4",
+              "correct__7"
+            ],
+            "checking_recordings": [
+              "Unevenpress__10",
+              "Unevenpress__12",
+              "Unevenpress__2",
+              "correct__10",
+              "correct__6",
+              "correct__9"
+            ],
+            "metrics": {
+              "examples": 46,
+              "recordings": 6,
+              "positive_class": "uneven_press",
+              "confusion_matrix_labels": [
+                "no_uneven_press",
+                "uneven_press"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  24,
+                  0
+                ],
+                [
+                  0,
+                  22
+                ]
+              ],
+              "accuracy": 1.0,
+              "uneven_precision": 1.0,
+              "uneven_recall": 1.0,
+              "uneven_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "false_corrections": 0,
+              "missed_uneven": 0,
+              "negative_examples": 24
+            }
+          },
+          {
+            "fold": 3,
+            "fitting_recordings": [
+              "Unevenpress__10",
+              "Unevenpress__12",
+              "Unevenpress__2",
+              "Unevenpress__5",
+              "Unevenpress__7",
+              "correct__10",
+              "correct__11",
+              "correct__14",
+              "correct__17",
+              "correct__6",
+              "correct__7",
+              "correct__9"
+            ],
+            "checking_recordings": [
+              "Unevenpress__1",
+              "Unevenpress__3",
+              "Unevenpress__6",
+              "correct__16",
+              "correct__4"
+            ],
+            "metrics": {
+              "examples": 40,
+              "recordings": 5,
+              "positive_class": "uneven_press",
+              "confusion_matrix_labels": [
+                "no_uneven_press",
+                "uneven_press"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  16,
+                  0
+                ],
+                [
+                  0,
+                  24
+                ]
+              ],
+              "accuracy": 1.0,
+              "uneven_precision": 1.0,
+              "uneven_recall": 1.0,
+              "uneven_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "false_corrections": 0,
+              "missed_uneven": 0,
+              "negative_examples": 16
+            }
+          }
+        ],
+        "pooled_oof_metrics": {
+          "examples": 134,
+          "recordings": 17,
+          "positive_class": "uneven_press",
+          "confusion_matrix_labels": [
+            "no_uneven_press",
+            "uneven_press"
+          ],
+          "confusion_matrix_rows": "intended_label",
+          "confusion_matrix_columns": "prediction",
+          "confusion_matrix": [
+            [
+              72,
+              0
+            ],
+            [
+              0,
+              62
+            ]
+          ],
+          "accuracy": 1.0,
+          "uneven_precision": 1.0,
+          "uneven_recall": 1.0,
+          "uneven_f1": 1.0,
+          "macro_f1": 1.0,
+          "recording_balanced_macro_f1": 1.0,
+          "false_corrections": 0,
+          "missed_uneven": 0,
+          "negative_examples": 72
+        }
+      },
+      "validation_metrics": {
+        "examples": 40,
+        "recordings": 5,
+        "positive_class": "uneven_press",
+        "confusion_matrix_labels": [
+          "no_uneven_press",
+          "uneven_press"
+        ],
+        "confusion_matrix_rows": "intended_label",
+        "confusion_matrix_columns": "prediction",
+        "confusion_matrix": [
+          [
+            24,
+            0
+          ],
+          [
+            0,
+            16
+          ]
+        ],
+        "accuracy": 1.0,
+        "uneven_precision": 1.0,
+        "uneven_recall": 1.0,
+        "uneven_f1": 1.0,
+        "macro_f1": 1.0,
+        "recording_balanced_macro_f1": 1.0,
+        "false_corrections": 0,
+        "missed_uneven": 0,
+        "negative_examples": 24
+      },
+      "validation_margin": {
+        "assessed": 35,
+        "unassessed": 5,
+        "coverage": 0.875,
+        "assessed_metrics": {
+          "examples": 35,
+          "recordings": 5,
+          "positive_class": "uneven_press",
+          "confusion_matrix_labels": [
+            "no_uneven_press",
+            "uneven_press"
+          ],
+          "confusion_matrix_rows": "intended_label",
+          "confusion_matrix_columns": "prediction",
+          "confusion_matrix": [
+            [
+              24,
+              0
+            ],
+            [
+              0,
+              11
+            ]
+          ],
+          "accuracy": 1.0,
+          "uneven_precision": 1.0,
+          "uneven_recall": 1.0,
+          "uneven_f1": 1.0,
+          "macro_f1": 1.0,
+          "recording_balanced_macro_f1": 1.0,
+          "false_corrections": 0,
+          "missed_uneven": 0,
+          "negative_examples": 24
+        }
+      },
+      "monotone": true,
+      "passes_screen": true
+    },
+    {
+      "candidate": {
+        "id": "lr_shoulder_asymmetry",
+        "kind": "logistic_regression",
+        "features": [
+          "shoulder_asymmetry_p90_deg"
+        ],
+        "C": 1.0
+      },
+      "preference_index": 1,
+      "grouped_cv": {
+        "folds": [
+          {
+            "fold": 1,
+            "fitting_recordings": [
+              "Unevenpress__1",
+              "Unevenpress__10",
+              "Unevenpress__12",
+              "Unevenpress__2",
+              "Unevenpress__3",
+              "Unevenpress__6",
+              "correct__10",
+              "correct__16",
+              "correct__4",
+              "correct__6",
+              "correct__9"
+            ],
+            "checking_recordings": [
+              "Unevenpress__5",
+              "Unevenpress__7",
+              "correct__11",
+              "correct__14",
+              "correct__17",
+              "correct__7"
+            ],
+            "metrics": {
+              "examples": 48,
+              "recordings": 6,
+              "positive_class": "uneven_press",
+              "confusion_matrix_labels": [
+                "no_uneven_press",
+                "uneven_press"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  32,
+                  0
+                ],
+                [
+                  0,
+                  16
+                ]
+              ],
+              "accuracy": 1.0,
+              "uneven_precision": 1.0,
+              "uneven_recall": 1.0,
+              "uneven_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "false_corrections": 0,
+              "missed_uneven": 0,
+              "negative_examples": 32
+            }
+          },
+          {
+            "fold": 2,
+            "fitting_recordings": [
+              "Unevenpress__1",
+              "Unevenpress__3",
+              "Unevenpress__5",
+              "Unevenpress__6",
+              "Unevenpress__7",
+              "correct__11",
+              "correct__14",
+              "correct__16",
+              "correct__17",
+              "correct__4",
+              "correct__7"
+            ],
+            "checking_recordings": [
+              "Unevenpress__10",
+              "Unevenpress__12",
+              "Unevenpress__2",
+              "correct__10",
+              "correct__6",
+              "correct__9"
+            ],
+            "metrics": {
+              "examples": 46,
+              "recordings": 6,
+              "positive_class": "uneven_press",
+              "confusion_matrix_labels": [
+                "no_uneven_press",
+                "uneven_press"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  24,
+                  0
+                ],
+                [
+                  0,
+                  22
+                ]
+              ],
+              "accuracy": 1.0,
+              "uneven_precision": 1.0,
+              "uneven_recall": 1.0,
+              "uneven_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "false_corrections": 0,
+              "missed_uneven": 0,
+              "negative_examples": 24
+            }
+          },
+          {
+            "fold": 3,
+            "fitting_recordings": [
+              "Unevenpress__10",
+              "Unevenpress__12",
+              "Unevenpress__2",
+              "Unevenpress__5",
+              "Unevenpress__7",
+              "correct__10",
+              "correct__11",
+              "correct__14",
+              "correct__17",
+              "correct__6",
+              "correct__7",
+              "correct__9"
+            ],
+            "checking_recordings": [
+              "Unevenpress__1",
+              "Unevenpress__3",
+              "Unevenpress__6",
+              "correct__16",
+              "correct__4"
+            ],
+            "metrics": {
+              "examples": 40,
+              "recordings": 5,
+              "positive_class": "uneven_press",
+              "confusion_matrix_labels": [
+                "no_uneven_press",
+                "uneven_press"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  16,
+                  0
+                ],
+                [
+                  0,
+                  24
+                ]
+              ],
+              "accuracy": 1.0,
+              "uneven_precision": 1.0,
+              "uneven_recall": 1.0,
+              "uneven_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "false_corrections": 0,
+              "missed_uneven": 0,
+              "negative_examples": 16
+            }
+          }
+        ],
+        "pooled_oof_metrics": {
+          "examples": 134,
+          "recordings": 17,
+          "positive_class": "uneven_press",
+          "confusion_matrix_labels": [
+            "no_uneven_press",
+            "uneven_press"
+          ],
+          "confusion_matrix_rows": "intended_label",
+          "confusion_matrix_columns": "prediction",
+          "confusion_matrix": [
+            [
+              72,
+              0
+            ],
+            [
+              0,
+              62
+            ]
+          ],
+          "accuracy": 1.0,
+          "uneven_precision": 1.0,
+          "uneven_recall": 1.0,
+          "uneven_f1": 1.0,
+          "macro_f1": 1.0,
+          "recording_balanced_macro_f1": 1.0,
+          "false_corrections": 0,
+          "missed_uneven": 0,
+          "negative_examples": 72
+        }
+      },
+      "validation_metrics": {
+        "examples": 40,
+        "recordings": 5,
+        "positive_class": "uneven_press",
+        "confusion_matrix_labels": [
+          "no_uneven_press",
+          "uneven_press"
+        ],
+        "confusion_matrix_rows": "intended_label",
+        "confusion_matrix_columns": "prediction",
+        "confusion_matrix": [
+          [
+            24,
+            0
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "accuracy": 0.825,
+        "uneven_precision": 1.0,
+        "uneven_recall": 0.5625,
+        "uneven_f1": 0.72,
+        "macro_f1": 0.7963636363636364,
+        "recording_balanced_macro_f1": 0.7963636363636364,
+        "false_corrections": 0,
+        "missed_uneven": 7,
+        "negative_examples": 24
+      },
+      "validation_margin": {
+        "assessed": 30,
+        "unassessed": 10,
+        "coverage": 0.75,
+        "assessed_metrics": {
+          "examples": 30,
+          "recordings": 5,
+          "positive_class": "uneven_press",
+          "confusion_matrix_labels": [
+            "no_uneven_press",
+            "uneven_press"
+          ],
+          "confusion_matrix_rows": "intended_label",
+          "confusion_matrix_columns": "prediction",
+          "confusion_matrix": [
+            [
+              24,
+              0
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "accuracy": 0.9666666666666667,
+          "uneven_precision": 1.0,
+          "uneven_recall": 0.8333333333333334,
+          "uneven_f1": 0.9090909090909091,
+          "macro_f1": 0.9443413729128014,
+          "recording_balanced_macro_f1": 0.9282296650717703,
+          "false_corrections": 0,
+          "missed_uneven": 1,
+          "negative_examples": 24
+        }
+      },
+      "monotone": true,
+      "passes_screen": false
+    },
+    {
+      "candidate": {
+        "id": "lr_paired_asymmetry",
+        "kind": "logistic_regression",
+        "features": [
+          "elbow_asymmetry_p90_deg",
+          "shoulder_asymmetry_p90_deg"
+        ],
+        "C": 1.0
+      },
+      "preference_index": 2,
+      "grouped_cv": {
+        "folds": [
+          {
+            "fold": 1,
+            "fitting_recordings": [
+              "Unevenpress__1",
+              "Unevenpress__10",
+              "Unevenpress__12",
+              "Unevenpress__2",
+              "Unevenpress__3",
+              "Unevenpress__6",
+              "correct__10",
+              "correct__16",
+              "correct__4",
+              "correct__6",
+              "correct__9"
+            ],
+            "checking_recordings": [
+              "Unevenpress__5",
+              "Unevenpress__7",
+              "correct__11",
+              "correct__14",
+              "correct__17",
+              "correct__7"
+            ],
+            "metrics": {
+              "examples": 48,
+              "recordings": 6,
+              "positive_class": "uneven_press",
+              "confusion_matrix_labels": [
+                "no_uneven_press",
+                "uneven_press"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  32,
+                  0
+                ],
+                [
+                  0,
+                  16
+                ]
+              ],
+              "accuracy": 1.0,
+              "uneven_precision": 1.0,
+              "uneven_recall": 1.0,
+              "uneven_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "false_corrections": 0,
+              "missed_uneven": 0,
+              "negative_examples": 32
+            }
+          },
+          {
+            "fold": 2,
+            "fitting_recordings": [
+              "Unevenpress__1",
+              "Unevenpress__3",
+              "Unevenpress__5",
+              "Unevenpress__6",
+              "Unevenpress__7",
+              "correct__11",
+              "correct__14",
+              "correct__16",
+              "correct__17",
+              "correct__4",
+              "correct__7"
+            ],
+            "checking_recordings": [
+              "Unevenpress__10",
+              "Unevenpress__12",
+              "Unevenpress__2",
+              "correct__10",
+              "correct__6",
+              "correct__9"
+            ],
+            "metrics": {
+              "examples": 46,
+              "recordings": 6,
+              "positive_class": "uneven_press",
+              "confusion_matrix_labels": [
+                "no_uneven_press",
+                "uneven_press"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  24,
+                  0
+                ],
+                [
+                  0,
+                  22
+                ]
+              ],
+              "accuracy": 1.0,
+              "uneven_precision": 1.0,
+              "uneven_recall": 1.0,
+              "uneven_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "false_corrections": 0,
+              "missed_uneven": 0,
+              "negative_examples": 24
+            }
+          },
+          {
+            "fold": 3,
+            "fitting_recordings": [
+              "Unevenpress__10",
+              "Unevenpress__12",
+              "Unevenpress__2",
+              "Unevenpress__5",
+              "Unevenpress__7",
+              "correct__10",
+              "correct__11",
+              "correct__14",
+              "correct__17",
+              "correct__6",
+              "correct__7",
+              "correct__9"
+            ],
+            "checking_recordings": [
+              "Unevenpress__1",
+              "Unevenpress__3",
+              "Unevenpress__6",
+              "correct__16",
+              "correct__4"
+            ],
+            "metrics": {
+              "examples": 40,
+              "recordings": 5,
+              "positive_class": "uneven_press",
+              "confusion_matrix_labels": [
+                "no_uneven_press",
+                "uneven_press"
+              ],
+              "confusion_matrix_rows": "intended_label",
+              "confusion_matrix_columns": "prediction",
+              "confusion_matrix": [
+                [
+                  16,
+                  0
+                ],
+                [
+                  0,
+                  24
+                ]
+              ],
+              "accuracy": 1.0,
+              "uneven_precision": 1.0,
+              "uneven_recall": 1.0,
+              "uneven_f1": 1.0,
+              "macro_f1": 1.0,
+              "recording_balanced_macro_f1": 1.0,
+              "false_corrections": 0,
+              "missed_uneven": 0,
+              "negative_examples": 16
+            }
+          }
+        ],
+        "pooled_oof_metrics": {
+          "examples": 134,
+          "recordings": 17,
+          "positive_class": "uneven_press",
+          "confusion_matrix_labels": [
+            "no_uneven_press",
+            "uneven_press"
+          ],
+          "confusion_matrix_rows": "intended_label",
+          "confusion_matrix_columns": "prediction",
+          "confusion_matrix": [
+            [
+              72,
+              0
+            ],
+            [
+              0,
+              62
+            ]
+          ],
+          "accuracy": 1.0,
+          "uneven_precision": 1.0,
+          "uneven_recall": 1.0,
+          "uneven_f1": 1.0,
+          "macro_f1": 1.0,
+          "recording_balanced_macro_f1": 1.0,
+          "false_corrections": 0,
+          "missed_uneven": 0,
+          "negative_examples": 72
+        }
+      },
+      "validation_metrics": {
+        "examples": 40,
+        "recordings": 5,
+        "positive_class": "uneven_press",
+        "confusion_matrix_labels": [
+          "no_uneven_press",
+          "uneven_press"
+        ],
+        "confusion_matrix_rows": "intended_label",
+        "confusion_matrix_columns": "prediction",
+        "confusion_matrix": [
+          [
+            24,
+            0
+          ],
+          [
+            3,
+            13
+          ]
+        ],
+        "accuracy": 0.925,
+        "uneven_precision": 1.0,
+        "uneven_recall": 0.8125,
+        "uneven_f1": 0.896551724137931,
+        "macro_f1": 0.9188640973630832,
+        "recording_balanced_macro_f1": 0.9188640973630832,
+        "false_corrections": 0,
+        "missed_uneven": 3,
+        "negative_examples": 24
+      },
+      "validation_margin": {
+        "assessed": 34,
+        "unassessed": 6,
+        "coverage": 0.85,
+        "assessed_metrics": {
+          "examples": 34,
+          "recordings": 5,
+          "positive_class": "uneven_press",
+          "confusion_matrix_labels": [
+            "no_uneven_press",
+            "uneven_press"
+          ],
+          "confusion_matrix_rows": "intended_label",
+          "confusion_matrix_columns": "prediction",
+          "confusion_matrix": [
+            [
+              24,
+              0
+            ],
+            [
+              0,
+              10
+            ]
+          ],
+          "accuracy": 1.0,
+          "uneven_precision": 1.0,
+          "uneven_recall": 1.0,
+          "uneven_f1": 1.0,
+          "macro_f1": 1.0,
+          "recording_balanced_macro_f1": 1.0,
+          "false_corrections": 0,
+          "missed_uneven": 0,
+          "negative_examples": 24
+        }
+      },
+      "monotone": true,
+      "passes_screen": true
+    }
+  ],
+  "selected_candidate": "lr_elbow_asymmetry",
+  "test_used_for_selection": false,
+  "evaluation_bug_correction": "Use uneven-specific states and exclude UNKNOWN from assessed coverage. Candidate choice and model parameters remain unchanged.",
+  "original_test_already_explored": true
+}

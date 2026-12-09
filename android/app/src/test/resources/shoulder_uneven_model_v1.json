@@ -1,0 +1,69 @@
+{
+  "model_type": "standardized_binary_logistic_regression",
+  "feature_names": [
+    "elbow_asymmetry_p90_deg"
+  ],
+  "means": [
+    30.9737361965415
+  ],
+  "scales": [
+    22.54383179122278
+  ],
+  "coefficients": [
+    4.4331695442967645
+  ],
+  "intercept": 0.952327849787543,
+  "classes": [
+    "no_uneven_press",
+    "uneven_press"
+  ],
+  "positive_class": "uneven_press",
+  "score_interpretation": "uncalibrated_error_score",
+  "schema_version": "shoulder-uneven-model-v1",
+  "model_id": "shoulder-uneven-press-v1",
+  "feature_version": "bilateral-paired-angle-p90-difference-v1",
+  "view": "front",
+  "participant_count": 1,
+  "fitting_examples": 174,
+  "fitting_recordings": [
+    "Unevenpress__1",
+    "Unevenpress__10",
+    "Unevenpress__12",
+    "Unevenpress__2",
+    "Unevenpress__3",
+    "Unevenpress__5",
+    "Unevenpress__6",
+    "Unevenpress__7",
+    "Unevenpress__8",
+    "Unevenpress__9",
+    "correct__10",
+    "correct__11",
+    "correct__12",
+    "correct__14",
+    "correct__16",
+    "correct__17",
+    "correct__3",
+    "correct__4",
+    "correct__6",
+    "correct__7",
+    "correct__8",
+    "correct__9"
+  ],
+  "uncertainty_score_lower": 0.2,
+  "uncertainty_score_upper": 0.8,
+  "feature_quality": {
+    "minimum_joint_confidence": 0.6,
+    "minimum_samples": 6,
+    "maximum_gap_ms": 350,
+    "angle_unit": "degrees",
+    "percentile": "linear"
+  },
+  "evaluation_scope": "One-performer recording-disjoint development holdout. Source quality and labels were visually reviewed. No new-user accuracy claim.",
+  "independent_phone_validation_pending": true,
+  "export_verification": {
+    "probes": 475,
+    "maximum_score_delta": 5.551115123125783e-17
+  },
+  "sklearn_version": "1.6.1",
+  "numpy_version": "2.1.3"
+}

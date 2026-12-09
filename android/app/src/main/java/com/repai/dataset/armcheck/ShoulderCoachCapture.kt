@@ -23,6 +23,8 @@ internal class ShoulderCoachCapture(private val context: Context,
     private var delegateFallback: String?=null
     private var model: ShoulderExtensionModel?=null
     private var modelIssue: String?=null
+    private var unevenModel:ShoulderUnevenModel?=null
+    private var unevenModelIssue:String?=null
     private var session: ShoulderCoachSession?=null
     private var video: AsyncSquatVideo?=null // Shared, already verified local-video encoder.
     private var pending: ShoulderCoachRecord?=null
@@ -50,6 +52,8 @@ internal class ShoulderCoachCapture(private val context: Context,
             }
             try { model=context.assets.open(ShoulderExtensionModel.ASSET).use { ShoulderExtensionModel.parse(it.readBytes()) } }
             catch(_: Exception) { modelIssue="shoulder_model_validation_failed" }
+            try { unevenModel=context.assets.open(ShoulderUnevenModel.ASSET).use { ShoulderUnevenModel.parse(it.readBytes()) } }
+            catch(_: Exception) { unevenModelIssue="shoulder_uneven_model_validation_failed" }
             onReady()
         } catch(error: Exception) { onFailure("Body tracking could not start: ${error.message}",false,false) }
     }
@@ -63,7 +67,8 @@ internal class ShoulderCoachCapture(private val context: Context,
         session=ShoulderCoachSession(id,epoch,mapOf("manufacturer" to Build.MANUFACTURER,"model" to Build.MODEL,
             "android_sdk" to Build.VERSION.SDK_INT.toString(),"app_version" to version,"camera" to "rear",
             "orientation" to "portrait","initial_delegate" to delegate.name,"pose_model" to "pose_landmarker_lite.task",
-            "target_sample_interval_ms" to "125","video_target_interval_ms" to "250"),viewConfirmed,model,modelIssue)
+            "target_sample_interval_ms" to "125","video_target_interval_ms" to "250"),viewConfirmed,model,modelIssue,
+            unevenModel=unevenModel,unevenModelIssue=unevenModelIssue,unevenCheckEnabled=true)
         video=AsyncSquatVideo(File(context.filesDir,"shoulder_checks"),id)
         readySince=null;previousReadyTime=null;readyFrames=0
         startElapsed=SystemClock.elapsedRealtime();latestReceived=0
@@ -113,7 +118,7 @@ internal class ShoulderCoachCapture(private val context: Context,
             val trackingReady=readyFrames>=3 && readySince?.let { time-it>=250 }==true
             onLive(ShoulderCoachLive(current!=null,current?.count ?: 0,current?.armed ?: false,current?.active ?: false,
                 current?.issue ?: measured.issue,current?.latest,latestReceived,
-                if(current!=null) received-startElapsed else 0,model!=null,current?.id,trackingReady))
+                if(current!=null) received-startElapsed else 0,model!=null,current?.id,trackingReady,unevenModel!=null))
             if(current!=null && current.frameCount>=1800) finish("frame_limit")
         } catch(error: Exception) {
             if(session!=null) finish("processing_error")

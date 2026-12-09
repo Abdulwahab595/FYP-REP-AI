@@ -1,0 +1,15 @@
+{
+  "input_fingerprints": {
+    "config\\shoulder_uneven_v1.json": "67cdbb18e6788421172683ab8e989a3fe8bc1bbea923b58860bcd95469361a2c",
+    "data\\shoulder_press\\uneven_v1\\features.json": "eb1fb01f7cf60dc8a0acc11c6f332a5457025ef6f4014f55efe78580e5b55780",
+    "data\\shoulder_press\\uneven_v1\\manifest.json": "3010c8be15374d8b83d5734161b514f022e4ef4ea78b2eb751ee0292e180e643",
+    "data\\shoulder_press\\uneven_v1\\preparation-receipt.json": "e21fd12324a00aaca96d222a75b4d900a169c21ca65b8ef163150f0ca9d14474",
+    "src\\repai_press\\uneven.py": "4ddc0d12377ea0b263da973ddbf9eeb29be01c297abeb72270f468e795d73905",
+    "src\\repai_press\\preparation.py": "852584bd6c2a03424eae86eb38fb2357d929e2a968620a06e92f907c261e2112",
+    "src\\repai_press\\training.py": "aa81f83278ce4a7d6838720ee8eaef4fcad423f23b3239da373e620241c22088",
+    "tools\\train_shoulder_uneven.py": "69e27c86ae4da9d3d77038df02d83c38270a2a3c6b5c96bd0148d5c77aeb858f"
+  },
+  "model_sha256": "c80be3d28dd31c9ae01b2216df49a0b12b313c7e711853bb32231f7f56088741",
+  "comparison_sha256": "32b2a05a8639ed790bbc7f69b4e3d9880f0d70646f0a9e7b7ff337efed90dfc1",
+  "test_scored_before_selection": false
+}

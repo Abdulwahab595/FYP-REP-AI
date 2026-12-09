@@ -79,20 +79,35 @@ internal data class CoachSetSummary(
             val flagged=record.reps.filter { it.result.state==ShoulderExtensionState.INCOMPLETE_EXTENSION }.map { it.number }
             val assessed=record.reps.count { it.result.state!=ShoulderExtensionState.UNKNOWN }
             val unknown=record.reps.size-assessed
+            val hasUneven=record.schemaVersion=="shoulder-coach-v2"
+            val unevenReps=record.reps.filter { it.uneven?.result?.state==ShoulderUnevenState.UNEVEN_PRESS }.map { it.number }
+            val unevenAssessed=record.reps.count { it.uneven?.result?.state in setOf(ShoulderUnevenState.NO_UNEVEN_PRESS,ShoulderUnevenState.UNEVEN_PRESS) }
+            val unevenUnknown=if(hasUneven) record.reps.size-unevenAssessed else 0
             val next=when {
+                flagged.isNotEmpty() && unevenReps.isNotEmpty() -> CoachCorrectionText.SHOULDER_BOTH
                 flagged.isNotEmpty() -> CoachCorrectionText.SHOULDER_EXTENSION
-                unknown>0 -> "Keep both arms clearly visible for the next set."
+                unevenReps.isNotEmpty() -> CoachCorrectionText.SHOULDER_UNEVEN
+                unknown+unevenUnknown>0 -> "Keep both arms clearly visible for the next set."
                 record.detectedReps==0 -> "Hold the bent-arm starting position briefly, then press and return with control."
                 else -> "Keep the same controlled movement."
             }
             val notes=mutableListOf<String>()
-            if(unknown>0) notes+="Unassessed reps are not labelled correct. The view or movement measurements were uncertain."
-            notes+="Checks upward arm extension from the front view. Other shoulder-press form errors are not assessed here."
+            if(unknown+unevenUnknown>0) notes+="Unassessed reps are not labelled correct. The view or movement measurements were uncertain."
+            if(hasUneven) notes+="Checks upward arm extension and uneven press from the front view. A rep can have both issues. Other form errors are not assessed here."
+            else {
+                notes+="Checks upward arm extension from the front view. Other shoulder-press form errors are not assessed here."
+                notes+="Uneven press was not checked in this saved set."
+            }
+            if(record.observations.any { it.status!=com.repai.dataset.rep.ShoulderPressMotionStatus.COMPLETED })
+                notes+="An interrupted or unfinished movement was left out of the count."
             if(record.video==null || record.videoIssue!=null) notes+="Video was unavailable. Saved pose replay is used where tracking was sufficient."
             val span=if(record.frames.size<2) 0L else (record.frames.last().timestampMs-record.frames.first().timestampMs).coerceAtLeast(0)
             return CoachSetSummary("Shoulder press",record.detectedReps,record.targetReps,
                 "Both arms · ${CurlDemoPresentation.time(span)} recorded",countMessage(record.detectedReps,record.targetReps),
-                if(record.reps.isEmpty()) emptyList() else listOf(CoachSummaryCheck("Upward arm extension",flagged,assessed,unknown)),next,notes)
+                if(record.reps.isEmpty()) emptyList() else buildList {
+                    add(CoachSummaryCheck("Upward arm extension",flagged,assessed,unknown))
+                    if(hasUneven) add(CoachSummaryCheck("Uneven press",unevenReps,unevenAssessed,unevenUnknown))
+                },next,notes)
         }
     }
 }

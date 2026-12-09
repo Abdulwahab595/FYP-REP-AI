@@ -99,13 +99,19 @@ class ShoulderCoachActivity : ComponentActivity() {
                     screen.metadata.text="Both arms\n${CurlDemoPresentation.time(live.elapsedMs)}"
                     status.text=ShoulderCoachPresentation.status(live)
                     status.setTextColor(if(live.issue!=null || !live.trackingReady) warning else accent)
-                    feedback.text=live.latest?.let(ShoulderCoachPresentation::repLine) ?: "Extension feedback appears after each completed press."
-                    feedback.setTextColor(when(live.latest?.result?.state) {
-                        ShoulderExtensionState.INCOMPLETE_EXTENSION -> warning
-                        ShoulderExtensionState.REFERENCE_EXTENSION -> accent
+                    feedback.text=live.latest?.let(ShoulderCoachPresentation::repLine) ?: "Form feedback appears after each completed press."
+                    feedback.setTextColor(when {
+                        live.latest?.let(ShoulderCoachPresentation::correction)!=null -> warning
+                        live.latest?.result?.state==ShoulderExtensionState.REFERENCE_EXTENSION &&
+                            live.latest.uneven?.result?.state==ShoulderUnevenState.NO_UNEVEN_PRESS -> accent
                         else -> muted
                     })
-                    saved.text=if(live.modelAvailable) "${live.elapsedMs/1000}s · both-arm extension check" else "Counting on · extension feedback unavailable"
+                    saved.text=when {
+                        live.modelAvailable && live.unevenModelAvailable -> "${live.elapsedMs/1000}s · extension and uneven-press checks"
+                        live.modelAvailable -> "Counting on · uneven-press feedback unavailable"
+                        live.unevenModelAvailable -> "Counting on · extension feedback unavailable"
+                        else -> "Counting on · form feedback unavailable"
+                    }
                     speechPolicy.next(live,SystemClock.elapsedRealtime())?.let { speak(it,live) }
                 } else if(!recording && !saving && !retry && !exporting && !showingSummary && !preparingReview) {
                     status.text=if(live.trackingReady) "Both arms tracked · start when ready." else "Face the camera. Keep your hands, head and hips in view."
@@ -178,7 +184,7 @@ class ShoulderCoachActivity : ComponentActivity() {
         }
         screen.setup.addView(viewConfirmed)
         feedback.text="Press and return with control."
-        saved.text="Extension feedback appears after a completed rep."
+        saved.text="Extension and uneven-press feedback follow each completed rep."
         screen.review.setOnClickListener { lastRecord?.let(::showMovement) }
         setContentView(screen.root)
         controls()
@@ -256,7 +262,7 @@ class ShoulderCoachActivity : ComponentActivity() {
                     3 -> { voice=!voice;if(!voice) speech?.stop();updateVoice() }
                     4 -> speech?.speak("REP-AI shoulder press feedback is on.",TextToSpeech.QUEUE_FLUSH,null,"press_voice_test")
                     5 -> AlertDialog.Builder(this@ShoulderCoachActivity).setTitle("Shoulder press")
-                        .setMessage("Checks incomplete upward extension after a completed press and return. Use a fixed front view, with both arms, hands and hips visible. The model was trained on recorded examples; wider live-user validation is still needed.\n\nThis check does not assess every shoulder-press mistake. Uncertain measurements stay unassessed. After eight counted reps, tap Finish. Your video and pose stay on this phone unless you export them.")
+                        .setMessage("Checks incomplete upward extension and uneven press after a completed press and return. A rep can have both issues. Use a fixed front view, with both arms, hands and hips visible.\n\nThese checks do not assess every shoulder-press mistake. Uncertain measurements stay unassessed. After eight counted reps, tap Finish. Your video and pose stay on this phone unless you export them.")
                         .setPositiveButton("Close",null).show()
                 };true
             };show()
