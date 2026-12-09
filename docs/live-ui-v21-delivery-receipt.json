@@ -1,0 +1,203 @@
+{
+  "status": "Shared live coaching screens built; native phone layout and camera-overlay checks pending.",
+  "apk": "C:\\Users\\abdul\\Documents\\Codex\\2026-09-29\\d\\outputs\\REP-AI-v0.21-Live-Coaching-UI.apk",
+  "apk_bytes": 63113106,
+  "apk_sha256": "7622390837f48bc51fc04c3fa7f4b312b062b0a6ee8a6586cd10c9283b885219",
+  "version_code": 21,
+  "version_name": "0.21-live-coaching-ui",
+  "package": "com.repai.dataset.armcheck",
+  "signer_sha256": "c4604fc0115e32ebfbe76d443f2f1eb87699452e676b16f9573556206c082ebc",
+  "update_signature_verified": true,
+  "launcher": ".armcheck.ExerciseSelectionActivity",
+  "tests": {
+    "tests": 222,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "Warning": 143
+  },
+  "source_check": {
+    "changed_existing_android_inputs": [
+      "android/app/src/main/java/com/repai/dataset/armcheck/ArmCheckActivity.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/ShoulderCoachActivity.kt",
+      "android/app/src/main/java/com/repai/dataset/armcheck/SquatCoachActivity.kt",
+      "android/app/build.gradle.kts"
+    ],
+    "other_v20_inputs_preserved": 147,
+    "new_android_inputs": [
+      "android/app/src/main/java/com/repai/dataset/armcheck/CoachScreenLayout.kt"
+    ],
+    "frozen_build_inputs": 152,
+    "critical_activity_methods_preserved": {
+      "ArmCheckActivity.kt": [
+        "bindCamera",
+        "speak",
+        "beginCountdown"
+      ],
+      "SquatCoachActivity.kt": [
+        "bindCamera",
+        "speak"
+      ],
+      "ShoulderCoachActivity.kt": [
+        "bindCamera",
+        "speak"
+      ]
+    }
+  },
+  "existing_apk_assets_identical": true,
+  "build_log_sha256": "d3ef9d73808f7029f294316e811078d3090b5bf2fe2bb741831997ae48c28ae0",
+  "layout_reference": {
+    "scope": "HTML spacing reference for the shared native view structure. Phone layout and camera overlay checks pending.",
+    "checks": [
+      {
+        "exercise": "curl",
+        "state": "ready",
+        "width": 320,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 377.359375
+      },
+      {
+        "exercise": "curl",
+        "state": "ready",
+        "width": 360,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 377.359375
+      },
+      {
+        "exercise": "curl",
+        "state": "live",
+        "width": 320,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 461.609375
+      },
+      {
+        "exercise": "curl",
+        "state": "live",
+        "width": 360,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 461.609375
+      },
+      {
+        "exercise": "curl",
+        "state": "saved",
+        "width": 320,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 377.359375
+      },
+      {
+        "exercise": "curl",
+        "state": "saved",
+        "width": 360,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 377.359375
+      },
+      {
+        "exercise": "squat",
+        "state": "ready",
+        "width": 320,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 310.765625
+      },
+      {
+        "exercise": "squat",
+        "state": "ready",
+        "width": 360,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 310.765625
+      },
+      {
+        "exercise": "squat",
+        "state": "live",
+        "width": 320,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 443.015625
+      },
+      {
+        "exercise": "squat",
+        "state": "live",
+        "width": 360,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 443.015625
+      },
+      {
+        "exercise": "squat",
+        "state": "saved",
+        "width": 320,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 310.765625
+      },
+      {
+        "exercise": "squat",
+        "state": "saved",
+        "width": 360,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 310.765625
+      },
+      {
+        "exercise": "press",
+        "state": "ready",
+        "width": 320,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 359.734375
+      },
+      {
+        "exercise": "press",
+        "state": "ready",
+        "width": 360,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 375.015625
+      },
+      {
+        "exercise": "press",
+        "state": "live",
+        "width": 320,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 427.734375
+      },
+      {
+        "exercise": "press",
+        "state": "live",
+        "width": 360,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 443.015625
+      },
+      {
+        "exercise": "press",
+        "state": "saved",
+        "width": 320,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 359.734375
+      },
+      {
+        "exercise": "press",
+        "state": "saved",
+        "width": 360,
+        "horizontal": true,
+        "controlsBottom": 690,
+        "camera": 375.015625
+      }
+    ]
+  },
+  "phone_check": "Open each coach, confirm the controls and camera preview, then open Review last set when a saved set is available. No new physical set is required for this UI check.",
+  "previous_step_evidence": "The user's phone screenshot confirms rendering of the v0.20 exercise-selection screen.",
+  "next_ui_step": "Clearer saved results and movement-review flow, then more specific spoken correction wording."
+}

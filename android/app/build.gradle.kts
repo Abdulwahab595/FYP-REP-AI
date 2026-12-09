@@ -11,8 +11,8 @@ android {
         applicationId = "com.repai.dataset.armcheck"
         minSdk = 24
         targetSdk = 34
-        versionCode = 20
-        versionName = "0.20-exercise-selection"
+        versionCode = 21
+        versionName = "0.21-live-coaching-ui"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

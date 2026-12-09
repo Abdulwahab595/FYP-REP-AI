@@ -48,6 +48,7 @@ class ArmCheckActivity : ComponentActivity() {
     private val worker = Executors.newSingleThreadExecutor()
     private val handler = Handler(Looper.getMainLooper())
     private lateinit var capture: ArmCheckCapture
+    private lateinit var screen: CoachScreenLayout
     private lateinit var preview: PreviewView
     private lateinit var arms: RadioGroup
     private lateinit var left: RadioButton
@@ -82,6 +83,7 @@ class ArmCheckActivity : ComponentActivity() {
     private var needsRetry = false
     private var exporting = false
     private var checkingVideo = false
+    private var preparingReview = false
     private var countdown = 0
     private var generation = 0
     private var tone: ToneGenerator? = null
@@ -186,7 +188,7 @@ class ArmCheckActivity : ComponentActivity() {
             if (record != null) ui {
                 if (lastRecord == null && generation == restoreGeneration && !recording && !saving) {
                     lastRecord = record
-                    saved.text = "Previous set available · More options → Last set summary"
+                    saved.text = "Previous set available · tap Review last set"
                     controls()
                 }
             }
@@ -196,55 +198,40 @@ class ArmCheckActivity : ComponentActivity() {
     }
 
     private fun buildUi() {
-        val root = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            val pad = (12 * resources.displayMetrics.density).toInt()
-            setPadding(pad, pad, pad, pad)
-            setBackgroundColor(Color.rgb(20, 24, 30))
+        screen=CoachScreenLayout(this,"Bicep curl",getString(R.string.back_to_exercises))
+        exercisesButton=screen.back
+        screen.back.setOnClickListener { onBackPressedDispatcher.onBackPressed() }
+        export=screen.more
+        stage=screen.stage
+        counter=screen.counter
+        progress=screen.progress
+        preview=screen.preview
+        status=screen.status
+        saved=screen.detail
+        voiceStatus=screen.voice
+        start=screen.start
+        finish=screen.finish
+        signals=screen.metadata.apply { visibility=android.view.View.VISIBLE }
+        screen.feedback.visibility=android.view.View.GONE
+        signals.text="Choose your arm · 00:00"
+        saved.text="Side view, working arm nearest the camera"
+        screen.setup.addView(TextView(this).apply {
+            text="Working arm";textSize=13f;setTextColor(muted)
+        })
+        arms=RadioGroup(this).apply { orientation=RadioGroup.HORIZONTAL }
+        left=RadioButton(this).apply {
+            id=android.view.View.generateViewId();text="Left arm";textSize=14f;setTextColor(Color.WHITE)
+            buttonTintList=ColorStateList.valueOf(accent)
         }
-        fun text(value: String, size: Float = 14f) = TextView(this).apply {
-            text = value; textSize = size; setTextColor(Color.WHITE); root.addView(this)
+        right=RadioButton(this).apply {
+            id=android.view.View.generateViewId();text="Right arm";textSize=14f;setTextColor(Color.WHITE)
+            buttonTintList=ColorStateList.valueOf(accent)
         }
-        val heading = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-        heading.addView(TextView(this).apply { text = "REP-AI"; textSize = 25f; setTextColor(accent); typeface = android.graphics.Typeface.DEFAULT_BOLD }, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
-        if(intent.getBooleanExtra(ExerciseSelectionActivity.EXTRA_FROM_SELECTION,false)) {
-            exercisesButton=Button(this).apply {
-                setText(R.string.back_to_exercises)
-                isAllCaps=false
-                setOnClickListener { onBackPressedDispatcher.onBackPressed() }
-            }
-            heading.addView(exercisesButton)
-        }
-        export = Button(this).apply { text = "⋮"; textSize = 24f; contentDescription = "More options"; isAllCaps = false }
-        heading.addView(export, LinearLayout.LayoutParams((48 * resources.displayMetrics.density).toInt(), LinearLayout.LayoutParams.WRAP_CONTENT))
-        root.addView(heading)
-        stage = text("BICEP CURL  ·  SET UP", 14f).apply { setTextColor(muted) }
-        arms = RadioGroup(this).apply { orientation = RadioGroup.HORIZONTAL }
-        left = RadioButton(this).apply { id = android.view.View.generateViewId(); text = "Left arm"; setTextColor(Color.WHITE) }
-        right = RadioButton(this).apply { id = android.view.View.generateViewId(); text = "Right arm"; setTextColor(Color.WHITE) }
-        left.buttonTintList = ColorStateList.valueOf(accent); right.buttonTintList = ColorStateList.valueOf(accent)
-        arms.addView(left, RadioGroup.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
-        arms.addView(right, RadioGroup.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)); root.addView(arms)
-        preview = PreviewView(this).apply { scaleType = PreviewView.ScaleType.FIT_CENTER }
-        root.addView(preview, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f))
-        counter = text("0 / 8", 58f).apply { gravity = Gravity.CENTER; typeface = android.graphics.Typeface.DEFAULT_BOLD; setTextColor(accent) }
-        progress = ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal).apply {
-            max = 8; progress = 0; progressTintList = ColorStateList.valueOf(accent)
-            progressBackgroundTintList = ColorStateList.valueOf(Color.rgb(48, 63, 76))
-            contentDescription = "Eight-rep set progress"
-        }
-        root.addView(progress, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, (8 * resources.displayMetrics.density).toInt()))
-        signals = text("Choose your working arm   ·   00:00", 14f).apply { gravity = Gravity.CENTER; setTextColor(muted) }
-        status = text("Starting camera…", 16f).apply { minLines = 2; gravity = Gravity.CENTER_VERTICAL }
-        saved = text("Side view · selected arm nearest the camera", 12f).apply { setTextColor(muted) }
-        val buttons = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        start = Button(this).apply { text = "Set up"; isAllCaps = false; backgroundTintList = ColorStateList.valueOf(accent); setTextColor(Color.rgb(12, 35, 30)) }
-        finish = Button(this).apply { text = "Finish"; isAllCaps = false }
-        buttons.addView(start, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
-        buttons.addView(finish, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
-        root.addView(buttons)
-        voiceStatus = text("Preparing voice…", 12f).apply { setTextColor(muted) }
-        setContentView(root)
+        arms.addView(left,RadioGroup.LayoutParams(0,-2,1f))
+        arms.addView(right,RadioGroup.LayoutParams(0,-2,1f))
+        screen.setup.addView(arms)
+        screen.review.setOnClickListener { reviewLastSet() }
+        setContentView(screen.root)
     }
 
     private fun showCount(count: Int) {
@@ -256,6 +243,7 @@ class ArmCheckActivity : ComponentActivity() {
 
     private fun showSummary() {
         val record = lastRecord ?: return
+        showingSummary = true
         val review = CurlSetReview.from(record)
         val pad = (20 * resources.displayMetrics.density).toInt()
         val content = LinearLayout(this).apply {
@@ -302,6 +290,7 @@ class ArmCheckActivity : ComponentActivity() {
             builder.setNeutralButton("Review movement", null)
         }
         val dialog = builder.create()
+        dialog.setOnDismissListener { showingSummary=false;controls() }
         dialog.setOnShowListener {
             // Leave the setup confirmation/countdown in control of starting.
             dialog.getButton(AlertDialog.BUTTON_POSITIVE).isEnabled = start.isEnabled
@@ -326,7 +315,28 @@ class ArmCheckActivity : ComponentActivity() {
         dialog.show()
     }
 
+    private fun reviewLastSet() {
+        val record=lastRecord ?: return
+        if(recording || countdown>0 || saving || needsRetry || exporting || checkingVideo || preparingReview || movementDialog!=null) return
+        preparingReview=true;showingSummary=true
+        status.text="Opening your last set…"
+        controls()
+        worker.execute {
+            val review=runCatching { CurlMovementReview.from(record) }.getOrNull()
+            ui {
+                preparingReview=false
+                controls()
+                if(!lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)) { showingSummary=false;return@ui }
+                if(review==null) {
+                    showingSummary=false
+                    Toast.makeText(this,"This set has too little tracked movement for replay.",Toast.LENGTH_SHORT).show()
+                } else showMovement(review)
+            }
+        }
+    }
+
     private fun showMovement(review: CurlMovementReview) {
+        showingSummary=true
         val dialog = try {
             CurlMovementDialog(this, review)
         } catch (error: Exception) {
@@ -421,22 +431,24 @@ class ArmCheckActivity : ComponentActivity() {
     }
 
     private fun controls() {
-        val busy = recording || countdown > 0 || saving || needsRetry || exporting || checkingVideo
+        val busy = recording || countdown > 0 || saving || needsRetry || exporting || checkingVideo || preparingReview
         left.isEnabled = !busy; right.isEnabled = !busy
         start.isEnabled = modelReady && cameraBound && selected != null && !busy
-        start.text = if (lastRecord == null) "Set up" else "Next set"
+        start.text = if (lastRecord == null) "Start set" else "Next set"
         finish.isEnabled = !saving && !exporting && (recording || countdown > 0 || needsRetry)
         finish.text = if (needsRetry) "Retry save" else if (countdown > 0) "Cancel" else "Finish"
         export.isEnabled = !busy
         exercisesButton?.isEnabled = !busy
+        screen.updateSessionUi(recording || countdown>0 || saving || needsRetry,busy,lastRecord?.reps?.isNotEmpty()==true)
         stage.text = when {
-            checkingVideo -> "BICEP CURL  ·  CHECKING VIDEO"
-            exporting -> "BICEP CURL  ·  EXPORTING"
-            saving || needsRetry -> "BICEP CURL  ·  SAVING"
-            countdown > 0 -> "BICEP CURL  ·  GET READY"
-            recording -> if (setup == CurlCoachSetup.COUNT_ONLY) "BICEP CURL  ·  COUNT ONLY" else "BICEP CURL  ·  LIVE COACH"
-            showingSummary -> "BICEP CURL  ·  SET SAVED"
-            else -> "BICEP CURL  ·  SET UP"
+            preparingReview -> "Opening review"
+            checkingVideo -> "Checking video"
+            exporting -> "Exporting"
+            saving || needsRetry -> "Saving set"
+            countdown > 0 -> "Get ready"
+            recording -> if (setup == CurlCoachSetup.COUNT_ONLY) "Rep counting" else "Live set"
+            showingSummary || (lastRecord!=null && displayedCount>0) -> "Set saved"
+            else -> "Get ready"
         }
     }
 
@@ -452,9 +464,8 @@ class ArmCheckActivity : ComponentActivity() {
             text = value; textSize = 16f; setTextColor(color); setPadding(0, pad / 3, 0, pad / 3)
             content.addView(this)
         }
-        CurlCoachGuidance.setupSteps(side).forEach { instruction(it) }
-        instruction("Coaching checks arm straightening and upper-arm movement. You confirm the side view; the app cannot verify it automatically.", muted)
-        instruction("Your set video is saved on this phone for movement review.", muted)
+        instruction("Use a fixed side view, with your ${side.wireName} arm nearest the camera.")
+        instruction("Keep your shoulder, elbow, hand and hip visible.", muted)
         val voiceToggle = CheckBox(this).apply {
             text = "Spoken coaching"; textSize = 16f; setTextColor(Color.WHITE)
             buttonTintList = ColorStateList.valueOf(accent); isChecked = voiceEnabled
@@ -465,12 +476,11 @@ class ArmCheckActivity : ComponentActivity() {
             }
         }
         content.addView(voiceToggle)
-        setupVoiceButton = Button(this).apply {
-            text = "Test voice"; isAllCaps = false
+        setupVoiceButton = screen.actionButton("Test voice",false).apply {
             setOnClickListener { testSetupVoice() }; content.addView(this)
         }
         setupVoiceMessage = instruction("", muted)
-        instruction("Aim for 8 reps. Finish lowering, hold still, then tap Finish. Starting gives you 5 seconds to get into position.", muted)
+        instruction("You have 5 seconds to get ready. Finish after 8 reps. Your set video stays on this phone.", muted)
         val scroll = ScrollView(this).apply {
             isFillViewport = true; setBackgroundColor(Color.rgb(20, 24, 30)); addView(content)
         }

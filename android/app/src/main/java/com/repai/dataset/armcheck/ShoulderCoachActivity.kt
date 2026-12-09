@@ -35,6 +35,7 @@ class ShoulderCoachActivity : ComponentActivity() {
     private val fromExerciseSelection get()=intent.getBooleanExtra(ExerciseSelectionActivity.EXTRA_FROM_SELECTION,false)
     private val worker=Executors.newSingleThreadExecutor()
     private lateinit var capture: ShoulderCoachCapture
+    private lateinit var screen: CoachScreenLayout
     private lateinit var preview: PreviewView
     private lateinit var viewConfirmed: CheckBox
     private lateinit var start: Button
@@ -55,6 +56,7 @@ class ShoulderCoachActivity : ComponentActivity() {
     private var saving=false
     private var retry=false
     private var exporting=false
+    private var preparingReview=false
     private var showingSummary=false
     private var returnAfterSave=false
     private var displayedCount=0
@@ -91,19 +93,28 @@ class ShoulderCoachActivity : ComponentActivity() {
                     activeId=live.sessionId
                     if(live.count>displayedCount) tone?.startTone(ToneGenerator.TONE_PROP_BEEP,100)
                     displayedCount=live.count;counter.text="${live.count} / 8"
+                    screen.progress.progress=live.count.coerceIn(0,8)
+                    screen.stage.text=if(live.count>=8) "Set complete" else "Live set"
+                    screen.metadata.visibility=android.view.View.VISIBLE
+                    screen.metadata.text="Both arms\n${CurlDemoPresentation.time(live.elapsedMs)}"
                     status.text=ShoulderCoachPresentation.status(live)
                     status.setTextColor(if(live.issue!=null || !live.trackingReady) warning else accent)
                     feedback.text=live.latest?.let(ShoulderCoachPresentation::repLine) ?: "Extension feedback appears after each completed press."
-                    feedback.setTextColor(if(live.latest?.result?.state==ShoulderExtensionState.INCOMPLETE_EXTENSION) warning else muted)
+                    feedback.setTextColor(when(live.latest?.result?.state) {
+                        ShoulderExtensionState.INCOMPLETE_EXTENSION -> warning
+                        ShoulderExtensionState.REFERENCE_EXTENSION -> accent
+                        else -> muted
+                    })
                     saved.text=if(live.modelAvailable) "${live.elapsedMs/1000}s · both-arm extension check" else "Counting on · extension feedback unavailable"
                     speechPolicy.next(live,SystemClock.elapsedRealtime())?.let { speak(it,live) }
-                } else if(!recording && !saving && !retry && !exporting && !showingSummary) {
+                } else if(!recording && !saving && !retry && !exporting && !showingSummary && !preparingReview) {
                     status.text=if(live.trackingReady) "Both arms tracked · start when ready." else "Face the camera. Keep your hands, head and hips in view."
                     status.setTextColor(muted)
                 }
             } },onSaved={ record -> ui {
                 recording=false;saving=false;retry=false;activeId=null;lastRecord=record;showingSummary=true
                 counter.text="${record.detectedReps} / 8";saved.text="Set saved on this phone."
+                screen.stage.text="Set saved";screen.progress.progress=record.detectedReps.coerceIn(0,8)
                 status.text="Set saved";status.setTextColor(accent);controls()
                 if(returnAfterSave) finish() else if(lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) showSummary()
             } },onFailure={ message,canRetry,trackingReady -> ui {
@@ -115,6 +126,7 @@ class ShoulderCoachActivity : ComponentActivity() {
             if(!viewConfirmed.isChecked) return@setOnClickListener
             generation++;showingSummary=false;recording=true;displayedCount=0;activeId=null
             speech?.stop();speechPolicy=ShoulderSpeechPolicy();counter.text="0 / 8"
+            screen.progress.progress=0;screen.stage.text="Get ready";screen.metadata.text="Both arms\n00:00"
             status.text="Hold the bent-arm starting position briefly."
             feedback.text="Press and return with control.";controls();worker.execute { capture.start(true) }
         }
@@ -141,7 +153,7 @@ class ShoulderCoachActivity : ComponentActivity() {
                 runCatching { ShoulderCoachJson.decode(file.readText()).also { require(it.sessionId==file.nameWithoutExtension) } }.getOrNull()
             }
             if(record!=null) ui { if(lastRecord==null && generation==restoreGeneration && !recording && !saving) {
-                lastRecord=record;saved.text="Previous shoulder set available · More → Last set summary";controls()
+                lastRecord=record;saved.text="Previous set available · tap Review last set";controls()
             } }
         }
         if(ContextCompat.checkSelfPermission(this,Manifest.permission.CAMERA)==PackageManager.PERMISSION_GRANTED) bindCamera()
@@ -149,46 +161,41 @@ class ShoulderCoachActivity : ComponentActivity() {
     }
 
     private fun buildUi() {
-        val root=LinearLayout(this).apply {
-            orientation=LinearLayout.VERTICAL;setBackgroundColor(Color.rgb(20,24,30))
-            val pad=(12*resources.displayMetrics.density).toInt();setPadding(pad,pad,pad,pad)
-        }
-        fun line(value: String,size: Float=14f)=TextView(this).apply {
-            text=value;textSize=size;setTextColor(muted);setPadding(0,4,0,4);root.addView(this)
-        }
-        val heading=LinearLayout(this).apply { orientation=LinearLayout.HORIZONTAL;gravity=Gravity.CENTER_VERTICAL }
-        heading.addView(TextView(this).apply { text="REP-AI";textSize=24f;setTextColor(accent) },LinearLayout.LayoutParams(0,-2,1f))
-        back=Button(this).apply { text=if(fromExerciseSelection) getString(R.string.back_to_exercises) else "Curls";isAllCaps=false }
-        more=Button(this).apply { text="⋮";contentDescription="More shoulder press options";isAllCaps=false }
-        heading.addView(back);heading.addView(more);root.addView(heading)
-        line("SHOULDER PRESS",16f)
+        screen=CoachScreenLayout(this,"Shoulder press",if(fromExerciseSelection) getString(R.string.back_to_exercises) else "Curls")
+        back=screen.back
+        more=screen.more
+        counter=screen.counter
+        preview=screen.preview
+        status=screen.status
+        feedback=screen.feedback
+        saved=screen.detail
+        voiceStatus=screen.voice
+        start=screen.start
+        finishSetButton=screen.finish
         viewConfirmed=CheckBox(this).apply {
-            text="Phone fixed · front view · hands and hips visible";textSize=13f;setTextColor(muted)
+            text="Fixed front view, hands and hips visible";textSize=13f;setTextColor(muted)
             buttonTintList=android.content.res.ColorStateList.valueOf(accent)
-        };root.addView(viewConfirmed)
-        counter=line("0 / 8",36f).apply { gravity=Gravity.CENTER;setTextColor(accent) }
-        preview=PreviewView(this).apply { scaleType=PreviewView.ScaleType.FIT_CENTER }
-        root.addView(preview,LinearLayout.LayoutParams(-1,0,1f))
-        status=line("Starting camera…")
-        feedback=line("Extension feedback appears after each completed press.",13f)
-        saved=line("Video and pose are saved for rep review.",12f)
-        val actions=LinearLayout(this)
-        start=Button(this).apply { text="Start set";isAllCaps=false;backgroundTintList=android.content.res.ColorStateList.valueOf(accent) }
-        finishSetButton=Button(this).apply { text="Finish";isAllCaps=false }
-        actions.addView(start,LinearLayout.LayoutParams(0,-2,1f));actions.addView(finishSetButton,LinearLayout.LayoutParams(0,-2,1f));root.addView(actions)
-        voiceStatus=line("Preparing voice…",12f);setContentView(root);controls()
+        }
+        screen.setup.addView(viewConfirmed)
+        feedback.text="Press and return with control."
+        saved.text="Extension feedback appears after a completed rep."
+        screen.review.setOnClickListener { lastRecord?.let(::showMovement) }
+        setContentView(screen.root)
+        controls()
     }
+
     private fun controls() {
-        val busy=recording || saving || retry || exporting
+        val busy=recording || saving || retry || exporting || preparingReview
         start.isEnabled=ready && cameraBound && !busy && viewConfirmed.isChecked
         start.text=if(lastRecord==null) "Start set" else "Next set"
         viewConfirmed.isEnabled=!busy;more.isEnabled=!busy;back.isEnabled=!saving && !exporting
-        finishSetButton.isEnabled=recording || retry
+        finishSetButton.isEnabled=!saving && !exporting && (recording || retry)
         finishSetButton.text=if(saving) "Saving…" else if(retry) "Retry save" else "Finish"
+        screen.updateSessionUi(recording || saving || retry,busy,lastRecord?.reps?.isNotEmpty()==true)
     }
     private fun finishSet() {
         if(saving || (!recording && !retry)) return
-        saving=true;speech?.stop();status.text="Saving set…";controls()
+        saving=true;speech?.stop();status.text="Saving set…";screen.stage.text="Saving set";controls()
         worker.execute { capture.finish("manual_finish") }
     }
     private fun showSummary() {
@@ -208,10 +215,13 @@ class ShoulderCoachActivity : ComponentActivity() {
         summaryDialog?.getButton(AlertDialog.BUTTON_NEUTRAL)?.isEnabled=record.reps.isNotEmpty()
     }
     private fun showMovement(record: ShoulderCoachRecord) {
-        showingSummary=true
+        if(recording || saving || retry || exporting || preparingReview || movementDialog!=null) return
+        preparingReview=true;showingSummary=true
+        status.text="Opening your last set…";controls()
         worker.execute {
-            val review=ShoulderMovementReview.from(record)
+            val review=runCatching { ShoulderMovementReview.from(record) }.getOrNull()
             ui {
+                preparingReview=false;controls()
                 if(!lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)) { showingSummary=false;return@ui }
                 if(review==null) { showingSummary=false;Toast.makeText(this,"No complete movement to review.",Toast.LENGTH_SHORT).show();return@ui }
                 val dialog=CurlMovementDialog(this,review,"shoulder_checks")

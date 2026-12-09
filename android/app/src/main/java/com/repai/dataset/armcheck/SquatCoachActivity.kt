@@ -41,6 +41,7 @@ class SquatCoachActivity : ComponentActivity() {
     private val fromExerciseSelection get()=intent.getBooleanExtra(ExerciseSelectionActivity.EXTRA_FROM_SELECTION,false)
     private val worker=Executors.newSingleThreadExecutor()
     private lateinit var capture: SquatCoachCapture
+    private lateinit var screen: CoachScreenLayout
     private lateinit var preview: PreviewView
     private lateinit var sides: RadioGroup
     private lateinit var left: RadioButton
@@ -66,6 +67,7 @@ class SquatCoachActivity : ComponentActivity() {
     private var saving=false
     private var retry=false
     private var exporting=false
+    private var preparingReview=false
     private var showingSummary=false
     private var returnAfterSave=false
     private var generation=0
@@ -105,7 +107,15 @@ class SquatCoachActivity : ComponentActivity() {
                     activeId=live.sessionId
                     if(live.count>displayedCount) tone?.startTone(ToneGenerator.TONE_PROP_BEEP,100)
                     displayedCount=live.count;counter.text=SquatReferencePresentation.counter(live,referenceFree)
-                    stage.text=SquatReferencePresentation.stage(live,referenceFree)
+                    screen.progress.progress=live.count.coerceIn(0,8)
+                    stage.text=when {
+                        live.count>=8 -> "Set complete"
+                        live.depthReference?.snapshot?.status==SquatReferenceStatus.COLLECTING -> "Reference setup"
+                        live.depthReference?.snapshot?.status==SquatReferenceStatus.LOST -> "Depth target lost"
+                        else -> "Live set"
+                    }
+                    screen.metadata.visibility=android.view.View.VISIBLE
+                    screen.metadata.text="${side?.wireName?.replaceFirstChar { it.uppercase() }} side\n${CurlDemoPresentation.time(live.elapsedMs)}"
                     status.text=SquatReferencePresentation.status(live,referenceFree)
                     status.setTextColor(if(live.issue!=null || !live.legReady || live.depthReference?.snapshot?.status==SquatReferenceStatus.LOST) warning else accent)
                     val rep=live.latest
@@ -113,12 +123,16 @@ class SquatCoachActivity : ComponentActivity() {
                         "Reference setup is separate from your working-set count."
                         else rep?.let(SquatReferencePresentation::repLine) ?: if(referenceFree)
                             "Depth feedback appears after each completed rep." else "Target set · your working-set count starts at zero."
-                    feedback.setTextColor(if(rep?.result?.state==SquatDepthState.REFERENCE_DEPTH) accent else muted)
+                    feedback.setTextColor(when(rep?.result?.state) {
+                        SquatDepthState.SHALLOW -> warning
+                        SquatDepthState.REFERENCE_DEPTH -> accent
+                        else -> muted
+                    })
                     saved.text=if(live.modelAvailable) "Selected ${live.trackedSide?.wireName ?: "?"} leg · "+
                         if(live.legReady) "tracking clear" else "tracking needs attention"
                         else "Depth feedback unavailable. Counting remains on."
                     speechPolicy.next(live,SystemClock.elapsedRealtime())?.let { speak(it,live) }
-                } else if(!recording && !saving && !retry && !exporting && !showingSummary) {
+                } else if(!recording && !saving && !retry && !exporting && !showingSummary && !preparingReview) {
                     status.text=if(side==null) "Choose the side nearest the camera." else
                         if(live.trackedSide!=side || !live.legReady) "${side!!.wireName.replaceFirstChar { it.uppercase() }} leg unclear. Check the selection and keep your full body visible."
                         else "${side!!.wireName.replaceFirstChar { it.uppercase() }} leg tracked · "+if(referenceFree)
@@ -129,7 +143,7 @@ class SquatCoachActivity : ComponentActivity() {
             onSaved={ record -> ui {
                 recording=false;saving=false;retry=false;activeId=null;lastRecord=record
                 showingSummary=true;counter.text="${record.detectedReps} / 8"
-                stage.text="SET SAVED"
+                stage.text="Set saved";screen.progress.progress=record.detectedReps.coerceIn(0,8)
                 saved.text="Set saved on this phone.";status.text="Set saved";status.setTextColor(accent)
                 controls()
                 if(returnAfterSave) finish()
@@ -152,7 +166,9 @@ class SquatCoachActivity : ComponentActivity() {
             generation++;showingSummary=false;recording=true;displayedCount=0;activeId=null
             speech?.stop();speechPolicy=SquatReferenceSpeechPolicy(referenceFree)
             counter.text=if(referenceFree) "0 / 8" else "0 / 2"
-            stage.text=if(referenceFree) "YOUR SET · SQUAT DEPTH" else "SET DEPTH · TWO REFERENCE REPS"
+            stage.text=if(referenceFree) "Get ready" else "Reference setup"
+            screen.progress.progress=0
+            screen.metadata.text="${selected.wireName.replaceFirstChar { it.uppercase() }} side\n00:00"
             status.text=if(referenceFree) "Stand tall briefly. Wait for Ready, then begin your squats."
                 else "Stand tall briefly. Wait for Ready, then perform two complete reference squats."
             feedback.text=if(referenceFree) "Squat and return to standing to complete each rep." else "Then your working set starts at 0 / 8."
@@ -182,7 +198,7 @@ class SquatCoachActivity : ComponentActivity() {
             }
             if(record!=null) ui {
                 if(lastRecord==null && generation==restoreGeneration && !recording && !saving) {
-                    lastRecord=record;saved.text="Previous squat set available · More → Last set summary";controls()
+                    lastRecord=record;saved.text="Previous set available · tap Review last set";controls()
                 }
             }
         }
@@ -192,53 +208,62 @@ class SquatCoachActivity : ComponentActivity() {
     }
 
     private fun buildUi() {
-        val root=LinearLayout(this).apply {
-            orientation=LinearLayout.VERTICAL;setBackgroundColor(Color.rgb(20,24,30))
-            val pad=(12*resources.displayMetrics.density).toInt();setPadding(pad,pad,pad,pad)
-        }
-        fun text(value: String,size: Float=14f)=TextView(this).apply {
-            text=value;textSize=size;setTextColor(muted);setPadding(0,4,0,4);root.addView(this)
-        }
-        val heading=LinearLayout(this).apply { orientation=LinearLayout.HORIZONTAL;gravity=Gravity.CENTER_VERTICAL }
-        heading.addView(TextView(this).apply { text="REP-AI";textSize=24f;setTextColor(accent) },LinearLayout.LayoutParams(0,-2,1f))
-        back=Button(this).apply { text=if(fromExerciseSelection) getString(R.string.back_to_exercises) else "Curls";isAllCaps=false }
-        more=Button(this).apply { text="⋮";contentDescription="More squat options";isAllCaps=false }
-        heading.addView(back);heading.addView(more,LinearLayout.LayoutParams((48*resources.displayMetrics.density).toInt(),-2));root.addView(heading)
-        stage=text(if(referenceFree) "SQUAT DEPTH · DIRECT PREVIEW" else "SQUAT DEPTH · REFERENCE SETUP",13f)
-        text("Side nearest the camera",14f)
+        screen=CoachScreenLayout(this,"Squat",if(fromExerciseSelection) getString(R.string.back_to_exercises) else "Curls")
+        back=screen.back
+        more=screen.more
+        stage=screen.stage
+        counter=screen.counter
+        preview=screen.preview
+        status=screen.status
+        feedback=screen.feedback
+        saved=screen.detail
+        voiceStatus=screen.voice
+        start=screen.start
+        finish=screen.finish
+        stage.text=if(referenceFree) "Get ready" else "Reference setup"
+        screen.progress.visibility=if(referenceFree) android.view.View.VISIBLE else android.view.View.GONE
+        counter.text=if(referenceFree) "0 / 8" else "0 / 2"
+        screen.setup.addView(TextView(this).apply {
+            text="Side nearest the camera";textSize=13f;setTextColor(muted)
+        })
         sides=RadioGroup(this).apply { orientation=RadioGroup.HORIZONTAL }
-        left=RadioButton(this).apply { id=android.view.View.generateViewId();text="Left side";setTextColor(Color.WHITE) }
-        right=RadioButton(this).apply { id=android.view.View.generateViewId();text="Right side";setTextColor(Color.WHITE) }
-        sides.addView(left);sides.addView(right);root.addView(sides)
-        viewConfirmed=CheckBox(this).apply { text="Phone fixed to one side · full body and feet visible";textSize=13f;setTextColor(muted) }
-        root.addView(viewConfirmed)
-        counter=text(if(referenceFree) "0 / 8" else "0 / 2",38f).apply { setTextColor(accent);gravity=Gravity.CENTER }
-        preview=PreviewView(this).apply { scaleType=PreviewView.ScaleType.FIT_CENTER;setBackgroundColor(Color.BLACK) }
-        root.addView(preview,LinearLayout.LayoutParams(-1,0,1f))
-        status=text("Starting body tracking…",15f)
-        feedback=text(if(referenceFree) "Aim for thighs roughly parallel to the floor, with control."
-            else "Two complete reference reps, then your working set.",14f)
-        saved=text("Depth check only · some reps may be unassessed",12f)
-        val actions=LinearLayout(this).apply { orientation=LinearLayout.HORIZONTAL }
-        start=Button(this).apply { text=if(referenceFree) "Start set" else "Set depth & start";isAllCaps=false;setBackgroundColor(accent) }
-        finish=Button(this).apply { text="Finish";isAllCaps=false }
-        actions.addView(start,LinearLayout.LayoutParams(0,-2,1f));actions.addView(finish,LinearLayout.LayoutParams(0,-2,1f));root.addView(actions)
-        voiceStatus=text("Voice starting…",12f)
-        setContentView(root)
+        left=RadioButton(this).apply {
+            id=android.view.View.generateViewId();text="Left side";textSize=14f;setTextColor(Color.WHITE)
+            buttonTintList=android.content.res.ColorStateList.valueOf(accent)
+        }
+        right=RadioButton(this).apply {
+            id=android.view.View.generateViewId();text="Right side";textSize=14f;setTextColor(Color.WHITE)
+            buttonTintList=android.content.res.ColorStateList.valueOf(accent)
+        }
+        sides.addView(left,RadioGroup.LayoutParams(0,-2,1f))
+        sides.addView(right,RadioGroup.LayoutParams(0,-2,1f))
+        screen.setup.addView(sides)
+        viewConfirmed=CheckBox(this).apply {
+            text="Fixed side view, full body and feet visible";textSize=13f;setTextColor(muted)
+            buttonTintList=android.content.res.ColorStateList.valueOf(accent)
+        }
+        screen.setup.addView(viewConfirmed)
+        feedback.text=if(referenceFree) "Aim for thighs roughly parallel, with control."
+            else "Two reference reps, then your working set."
+        saved.text="Depth feedback appears after a completed rep."
+        start.text=if(referenceFree) "Start set" else "Set depth"
+        screen.review.setOnClickListener { lastRecord?.let(::showMovement) }
+        setContentView(screen.root)
     }
 
     private fun controls() {
-        val busy=recording || saving || retry || exporting
+        val busy=recording || saving || retry || exporting || preparingReview
         left.isEnabled=!busy;right.isEnabled=!busy;viewConfirmed.isEnabled=!busy
         start.isEnabled=ready && cameraBound && side!=null && viewConfirmed.isChecked && !busy
         finish.isEnabled=(recording || retry) && !saving && !exporting
         finish.text=if(retry) "Retry save" else "Finish"
         more.isEnabled=!busy;back.isEnabled=!saving && !exporting
+        screen.updateSessionUi(recording || saving || retry,busy,lastRecord?.reps?.isNotEmpty()==true)
     }
 
     private fun finishSet() {
         if(saving || exporting || (!recording && !retry)) return
-        saving=true;speech?.stop();status.text="Saving set…";controls()
+        saving=true;speech?.stop();status.text="Saving set…";stage.text="Saving set";controls()
         worker.execute { capture.finish("manual_finish") }
     }
 
@@ -285,10 +310,13 @@ class SquatCoachActivity : ComponentActivity() {
     }
 
     private fun showMovement(record: SquatCoachRecord) {
-        showingSummary=true
+        if(recording || saving || retry || exporting || preparingReview || movementDialog!=null) return
+        preparingReview=true;showingSummary=true
+        status.text="Opening your last set…";controls()
         worker.execute {
-            val review=SquatMovementReview.from(record)
+            val review=runCatching { SquatMovementReview.from(record) }.getOrNull()
             ui {
+                preparingReview=false;controls()
                 if(!lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)) { showingSummary=false;return@ui }
                 if(review==null) { showingSummary=false;Toast.makeText(this,"No complete movement to review.",Toast.LENGTH_SHORT).show();return@ui }
                 val dialog=CurlMovementDialog(this,review,"squat_checks")

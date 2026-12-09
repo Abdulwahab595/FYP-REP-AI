@@ -1,10 +1,11 @@
 # REP-AI code review guide
 
-Start with the current Android entry points and their tests. The app source corresponds to v0.20, with an exercise-selection screen that opens each coach.
+Start with the current Android entry points and their tests. The app source corresponds to v0.21, with exercise selection and a shared live coaching layout.
 
 | Review area | Main files |
 | --- | --- |
 | Exercise-selection screen and coach destinations | `android/app/src/main/java/com/repai/dataset/armcheck/ExerciseSelectionActivity.kt` |
+| Shared camera, count, guidance and action layout | `android/app/src/main/java/com/repai/dataset/armcheck/CoachScreenLayout.kt` |
 | Exercise navigation and curl coach | `android/app/src/main/java/com/repai/dataset/armcheck/ArmCheckActivity.kt` |
 | Curl counting, learned scores and coaching decisions | `CurlRepDetector.kt` in the `rep` package, and `CurlLearnedMath.kt`, `CurlCoachingPolicy.kt` in `armcheck` |
 | Shoulder-press session and coaching UI | `ShoulderCoachCore.kt`, `ShoulderCoachActivity.kt` and related `Shoulder*` files in `armcheck` |
@@ -28,6 +29,6 @@ Start with the current Android entry points and their tests. The app source corr
 
 Check that counting and depth assessment remain separate, weak or borderline measurements remain unassessed, and Finish cannot manufacture a completed rep. The direct mode should count its first completed squat as rep 1 and freeze assessments after eight. Check that the summary and movement review display the saved per-rep decisions and that voice cues come from fresh shallow-depth findings.
 
-The latest build passed all 222 JVM tests with zero failures, errors or skips. Software checks cover repetition counting, Python/Kotlin geometry consistency, saved feedback and comparison-review playback. See `squat-v19-delivery-receipt.json` for the verification record.
+The latest build passed all 222 JVM tests with zero failures, errors or skips. Software checks cover repetition counting, Python/Kotlin geometry consistency, saved feedback and comparison-review playback. The v0.21 source and APK checks are recorded in `live-ui-v21-delivery-receipt.json`. The shared layout changes presentation and action visibility; the coaching core and bundled assets retain their previous inputs.
 
-Device checks verify live camera sampling, audible corrections, recording save and Android review playback.
+Device checks cover live camera sampling, audible corrections, recording save and Android review playback. The v0.21 native layout and camera-overlay check is pending.
