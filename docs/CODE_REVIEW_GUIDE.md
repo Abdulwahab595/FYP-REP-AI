@@ -19,7 +19,7 @@ Start with the current Android entry points and their tests. The app source corr
 ## Training and feature preparation
 
 - Bicep-curl fitting uses `ml/tools/probe_issue_features.py` and `ml/src/repai_curl/issue_features.py`. `ml/tools/export_android_issue_models.py` prepares the portable model bundle.
-- Shoulder-press extraction and fitting use `ml/tools/prepare_shoulder_videos.py`, `ml/tools/train_shoulder_extension.py` and `ml/src/repai_press/`. The packaged model checks incomplete overhead extension.
+- Shoulder-press extraction and fitting use `ml/tools/prepare_shoulder_videos.py`, `ml/tools/train_shoulder_extension.py` and `ml/src/repai_press/`.
 - Squat extraction, cycle segmentation and fitting use `ml/tools/prepare_squat_videos.py`, `ml/tools/export_squat_cycles.ps1`, `ml/tools/train_squat_depth.py` and `ml/src/repai_squat/`.
 - The current direct squat preview uses projected-thigh geometry. It keeps its rule metadata in the saved session. The exploratory general logistic-regression candidate requires further validation and is separate from this preview.
 
@@ -27,6 +27,6 @@ Start with the current Android entry points and their tests. The app source corr
 
 Check that counting and depth assessment remain separate, weak or borderline measurements remain unassessed, and Finish cannot manufacture a completed rep. The direct mode should count its first completed squat as rep 1 and freeze assessments after eight. Check that the summary and movement review display the saved per-rep decisions and that voice cues come from fresh shallow-depth findings.
 
-The latest build passed all 222 JVM tests with zero failures, errors or skips. The native implementation reproduced 8/8 reps in each of the four supplied videos and matched the saved Python geometry calculations. The desktop review loaded the actual videos with landmarks, rep selection and half-speed playback. See `squat-v19-delivery-receipt.json` for the saved results and their scope.
+The latest build passed all 222 JVM tests with zero failures, errors or skips. Software checks cover repetition counting, Python/Kotlin geometry consistency, saved feedback and comparison-review playback. See `squat-v19-delivery-receipt.json` for the verification record.
 
-The next device check uses a fresh side-view set of eight alternating normal-depth and shallow squats. It verifies live camera sampling, audible corrections, recording save and Android review playback.
+Device checks verify live camera sampling, audible corrections, recording save and Android review playback.
