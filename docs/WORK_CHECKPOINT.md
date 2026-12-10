@@ -1,5 +1,15 @@
 # REP-AI work checkpoint — updated 10 December 2026
 
+## Current focus — VS Code walkthrough and presentation alignment
+
+The owner reports that the tested v0.26 APK seems fine; no new ZIP or detailed per-rep confirmation was supplied. They now want gradual teaching of the real project structure for opening the code after the demo, alongside finishing the presentation one stage at a time. Do not resume model/counter edits as part of this documentation step. Earlier moderate-depth limitations and the undeployed v6 candidate remain as documented below.
+
+Added `REP-AI.code-workspace` using this canonical source folder with a friendly REP-AI Explorer label. Only generated build/cache folders are excluded from the Explorer. `docs/START_HERE.md` introduces the three main folders, training versus inference, model parameters versus session JSON, and the actual launcher. Current README and CODE_REVIEW_GUIDE now match v0.26/251 tests. The earlier README is preserved in DEVELOPMENT_HISTORY.md. The guide correctly identifies CurlCoachSession > CurlPendingReturn > CurlCycleObserver as the current curl counting path, rather than pointing to the earlier collector detector. No exact training-dataset information was added to CODE_REVIEW_GUIDE.
+
+All169 inputs from the verified v0.26 APK build remain byte-identical. Workspace JSON, referenced source locations and document links were checked; no runtime changes or new build. VS Code CLI is installed. The workspace has not been opened on the owner's behalf because they asked to prepare it for their code walkthrough.
+
+The owner approved continuing with the same newer Downloads presentation ending `(2).pptx`, saved8December. Its exact path/hash and the learning plan are retained locally in `work/rep-ai/final-walkthrough/SESSION_CHECKPOINT.json`. No presentation or report edit in this step. NEXT: explain launcher/routing, then the selected Activity/Capture path. Read the presentation skill and inspect the approved actual deck before changing slides; align its system-flow explanation with this source. Teach one stage at a time.
+
 ## Latest delivery — v0.26 squat setup-count safeguard; depth boundary remains unresolved
 
 Complete received ZIP `REP_AI_squat_sets_1796871869786.zip`, SHA256 `ed62c2e79138f8271f5137c14de71ef66b205853dd399615f4007b6d2903e60f`, has 21 sets and passes all archive CRC checks. It is a full all-set export, not proof that the new single-set share route was used. The latest v0.25 set flags saved4/5 as shallow, but also counted an early standing/setup adjustment as1. Owner explicitly confirmed no squat there. Video contains camera repositioning and two other unrecorded squat attempts; the displayed8 did not establish eight physical squats. The preceding v0.24 set accepted the owner-intended moderate4 and left5 unassessed. Ground-truth uncertainty and actual video alignment were retained.

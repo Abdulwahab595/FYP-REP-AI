@@ -1,0 +1,22 @@
+{
+  "folders": [
+    {
+      "name": "REP-AI",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "explorer.compactFolders": false,
+    "workbench.editor.enablePreview": false,
+    "editor.wordWrap": "on",
+    "files.exclude": {
+      "**/.gradle": true,
+      "**/.kotlin": true,
+      "**/.idea": true,
+      "**/build": true,
+      "**/__pycache__": true,
+      "**/.pytest_cache": true,
+      "**/.venv": true
+    }
+  }
+}
