@@ -1,5 +1,17 @@
 # REP-AI work checkpoint — updated 10 December 2026
 
+## Latest delivery — v0.25 verified latest-set sharing
+
+The owner has already repeated the old squat export/WhatsApp transfer three times. Do not ask for another physical set or repeat the same transfer instructions. Two received ZIPs lack their end directory and stop within an entry (37,329,916 and 7,496,391 bytes). Earlier records were recovered only after checking their local entry CRCs, but the fresh owner-described mixed set is unavailable. The exact export-versus-transfer cause remains unconfirmed.
+
+An export-only update adds Squat > More > **Share latest squat set**. `SavedSetExport.kt` selects by saved session timestamp, validates the latest record and matching video, finishes a private cached ZIP, and verifies every decompressed entry using length, CRC and SHA256 before sharing through a restricted FileProvider. It never silently falls back to an older set. The user sees the rep count and ZIP size before opening the Android share chooser. Existing full export remains available. No counting, scoring, capture, voice or movement-review source was changed, and all ten packaged assets match v0.24.
+
+Delivered APK: `outputs/REP-AI-v0.25-Verified-Export.apk`, versionCode25 / `0.25-verified-export`, SHA256 `3fbfd6689d394ccb5f22e7841babe18d04da5b313d71f069a39823c8a7a4d917`, 63,143,610 bytes. Same package and signing certificate as v0.24, so install as an update to preserve app-private sets. All 245 JVM tests passed, including five export tests; app and instrumentation APK builds and lint passed (152 warnings, no errors). Provider device tests compiled but were not run on a phone. The first build could not replace an existing test APK under restricted process access; the identical frozen inputs passed after retry with normal process access.
+
+A compiled-helper replay on an actual previously saved eight-rep recording selected the newest complete pair among sixteen recovered pairs, produced a valid 1,877,642-byte ZIP, and extracted byte-identical JSON/video while all originals stayed unchanged. This checks export implementation only; it is not fresh classifier validation or proof that physical WhatsApp transfer is fixed. Receipt: `docs/export-v25-delivery-receipt.json`; local source freeze/log: `work/export-v25-build-inputs.json`, `work/export-v25-build.log`; real replay: `work/rep-ai/export-v25/real-record-replay/receipt.json`.
+
+NEXT: install v0.25 over the current app, then Squat > More > Share latest squat set > Share > WhatsApp. No additional exercise performance is required. Once the intact existing new session arrives, inspect owner-labelled reps4/5 and the video, freeze actual labels before scoring, then run the unchanged sealed v6 candidate. The new learned squat model remains undeployed; reports/presentations are untouched. Older sections below describe their original milestones.
+
 ## Latest squat research checkpoint — v6 development passed, phone validation pending
 
 Current branch `model/squat-reference-free`, based on v0.24 commit `5254896`. The user authorized continuing after a code/APK recheck confirmed that the home Squat card uses the geometric direct-depth flow, although older trained-model reference modes and assets remain available. Do not claim the current APK uses the new classifier. No Android source/assets, APK, report or presentation were changed during this research step.

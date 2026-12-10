@@ -22,6 +22,14 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.RepAI_Dataset">
 
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.exports"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/export_paths" />
+        </provider>
+
         <activity
             android:name=".armcheck.ExerciseSelectionActivity"
             android:exported="true"

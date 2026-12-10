@@ -2,6 +2,8 @@ package com.repai.dataset.armcheck
 
 import android.Manifest
 import android.app.AlertDialog
+import android.content.ClipData
+import android.content.Intent
 import android.content.pm.PackageManager
 import android.graphics.Color
 import android.media.AudioManager
@@ -23,6 +25,7 @@ import androidx.camera.core.Preview
 import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.camera.view.PreviewView
 import androidx.core.content.ContextCompat
+import androidx.core.content.FileProvider
 import androidx.lifecycle.Lifecycle
 import com.repai.dataset.R
 import java.io.File
@@ -180,6 +183,7 @@ class SquatCoachActivity : ComponentActivity() {
         onBackPressedDispatcher.addCallback(this,object:OnBackPressedCallback(true) {
             override fun handleOnBackPressed() {
                 when {
+                    exporting -> Toast.makeText(this@SquatCoachActivity,"Preparing your saved set…",Toast.LENGTH_SHORT).show()
                     saving -> Toast.makeText(this@SquatCoachActivity,"Saving your set…",Toast.LENGTH_SHORT).show()
                     retry -> Toast.makeText(this@SquatCoachActivity,"Tap Retry save before leaving.",Toast.LENGTH_SHORT).show()
                     recording -> AlertDialog.Builder(this@SquatCoachActivity).setTitle("Finish this set?")
@@ -321,14 +325,16 @@ class SquatCoachActivity : ComponentActivity() {
     private fun menu() {
         PopupMenu(this,more).apply {
             menu.add(0,1,0,"Last set summary").isEnabled=lastRecord!=null
-            menu.add(0,2,1,"Export squat sets ZIP").isEnabled=files().isNotEmpty()
-            menu.add(0,3,2,if(voice) "Turn voice off" else "Turn voice on")
-            menu.add(0,4,3,"Test voice").isEnabled=speechReady
-            menu.add(0,5,4,"Tracking details").isEnabled=lastRecord!=null
-            menu.add(0,6,5,"About squat preview")
+            menu.add(0,7,1,"Share latest squat set").isEnabled=files().isNotEmpty()
+            menu.add(0,2,2,"Export squat sets ZIP").isEnabled=files().isNotEmpty()
+            menu.add(0,3,3,if(voice) "Turn voice off" else "Turn voice on")
+            menu.add(0,4,4,"Test voice").isEnabled=speechReady
+            menu.add(0,5,5,"Tracking details").isEnabled=lastRecord!=null
+            menu.add(0,6,6,"About squat preview")
             setOnMenuItemClickListener { item ->
                 when(item.itemId) {
                     1 -> showSummary()
+                    7 -> shareLatestSet()
                     2 -> createZip.launch("REP_AI_squat_sets_${System.currentTimeMillis()}.zip")
                     3 -> { voice=!voice;if(!voice) speech?.stop();updateVoice() }
                     4 -> speech?.speak("REP-AI squat feedback is on.",TextToSpeech.QUEUE_FLUSH,null,"squat_voice_test")
@@ -340,6 +346,46 @@ class SquatCoachActivity : ComponentActivity() {
                         .setPositiveButton("Close",null).show()
                 };true
             };show()
+        }
+    }
+
+    private fun shareLatestSet() {
+        if(recording || saving || retry || exporting || preparingReview) return
+        exporting=true;status.text="Preparing and checking your latest set…";controls()
+        worker.execute {
+            try {
+                val prepared=SavedSetExport.prepareLatestSquat(files(),File(cacheDir,"set_exports"))
+                ui {
+                    exporting=false;controls()
+                    saved.text="Latest set ready · ${prepared.repCount} reps · ${android.text.format.Formatter.formatFileSize(this,prepared.bytes)}"
+                    status.text="Sharing file checked and ready."
+                    if(lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)) {
+                        AlertDialog.Builder(this).setTitle("Share latest squat set")
+                            .setMessage("${prepared.repCount} reps · ${android.text.format.Formatter.formatFileSize(this,prepared.bytes)}\n\n"+
+                                if(prepared.includesVideo) "Includes this set's results and recorded video. The complete ZIP has been checked."
+                                else "Includes this set's results. No video was saved for this set. The complete ZIP has been checked.")
+                            .setPositiveButton("Share") { _,_ -> openShareChooser(prepared) }
+                            .setNegativeButton("Cancel",null).show()
+                    }
+                }
+            } catch(error:Exception) { ui {
+                exporting=false;status.text="Could not prepare sharing file: ${error.message}";controls()
+            } }
+        }
+    }
+
+    private fun openShareChooser(prepared:PreparedSetExport) {
+        try {
+            val uri=FileProvider.getUriForFile(this,"$packageName.exports",prepared.file)
+            val send=Intent(Intent.ACTION_SEND).apply {
+                type="application/zip"
+                putExtra(Intent.EXTRA_STREAM,uri)
+                clipData=ClipData.newRawUri("REP-AI saved squat set",uri)
+                addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+            }
+            startActivity(Intent.createChooser(send,"Share latest squat set"))
+        } catch(error:Exception) {
+            status.text="Could not open sharing: ${error.message}"
         }
     }
 

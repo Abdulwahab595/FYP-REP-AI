@@ -1,0 +1,52 @@
+{
+  "version_code": 25,
+  "version_name": "0.25-verified-export",
+  "apk": "outputs/REP-AI-v0.25-Verified-Export.apk",
+  "apk_bytes": 63143610,
+  "apk_sha256": "3fbfd6689d394ccb5f22e7841babe18d04da5b313d71f069a39823c8a7a4d917",
+  "package": "com.repai.dataset.armcheck",
+  "signer_sha256": "c4604fc0115e32ebfbe76d443f2f1eb87699452e676b16f9573556206c082ebc",
+  "same_update_signature_as_v24": true,
+  "change": "Add Squat > More > Share latest squat set. A private, finalized ZIP contains only the latest JSON and its saved video, with directory, decompressed lengths, CRC and SHA256 verified before a read-granted content URI is shared.",
+  "root_cause_status": "Both received all-set archives are truncated at different locations. Export interruption versus WhatsApp/transfer interruption cannot be distinguished from these files. This is a smaller verified alternate route, not proof of the exact transport cause.",
+  "tests": {
+    "tests": 245,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "new_export_tests": 5,
+  "build": {
+    "assembleDebug": "passed",
+    "testDebugUnitTest": "passed",
+    "assembleDebugAndroidTest": "passed",
+    "lintDebug": "passed",
+    "lint_warnings": 152,
+    "lint_errors": 0,
+    "instrumentation_tests": "compiled, not executed on a phone",
+    "first_attempt": "Sandbox could not replace the existing test APK. Retried same frozen sources with normal process access; all tasks passed."
+  },
+  "frozen_android_inputs": 166,
+  "existing_v24_inputs_changed": [
+    "android/app/src/main/AndroidManifest.xml",
+    "android/app/src/main/java/com/repai/dataset/armcheck/SquatCoachActivity.kt",
+    "android/app/build.gradle.kts"
+  ],
+  "packaged_assets_unchanged": 10,
+  "all_counting_scoring_capture_voice_and_review_sources_unchanged": true,
+  "squat_v6_model_sha256": "5d20f6119635a26482783bac975911907e43fe4e37e6b76eb32f12e183d94364",
+  "squat_v6_deployed": false,
+  "real_export_replay": {
+    "historical_complete_source_pairs": 16,
+    "selected_latest_among_complete_pairs": true,
+    "zip_bytes": 1877642,
+    "entries": 2,
+    "zip_verified_and_recovered_contents_byte_identical": true,
+    "all_original_source_files_unchanged": true,
+    "scope": "Compiled helper on an actual older saved set, not classifier accuracy or physical WhatsApp transport verification."
+  },
+  "saved_data": "App-private existing recordings retained; install as update using same package and signer. No deletion/migration added.",
+  "reports_or_presentations_changed": false,
+  "physical_share_confirmation": "pending; use the existing latest set, no new exercise recording required.",
+  "next": "Install v0.25 as update, open Squat > More > Share latest squat set > Share > WhatsApp. Analyze that existing record with sealed v6 only after ground-truth intake."
+}
