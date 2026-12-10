@@ -55,7 +55,9 @@ internal data class CoachSetSummary(
             val existing=SquatCoachPresentation.summary(record)
             val notes=mutableListOf<String>()
             if(existing.unknown>0) notes+="Unassessed reps are not labelled correct. The view or movement measurements were uncertain."
-            if(record.observations.any { it.status!=CurlCycleObservationStatus.COMPLETED })
+            if(record.observations.any { it.reason==SquatMotionGuard.REJECTION_REASON })
+                notes+="A small movement could not be confirmed as a squat and was left out of the count."
+            if(record.observations.any { it.status!=CurlCycleObservationStatus.COMPLETED && it.reason!=SquatMotionGuard.REJECTION_REASON })
                 notes+="An interrupted or unfinished movement was left out of the count."
             if(record.schemaVersion=="squat-coach-v2") {
                 notes+="This saved set used a personal depth reference."

@@ -117,7 +117,8 @@ data class SquatCoachRecord(
     val depthReference: SquatReferenceSnapshot?=null,
     val referenceAttempts: List<SquatReferenceAttempt>?=null,
     val assessmentClosedAtMs: Long?=null,
-    val depthRule: SquatDepthRuleInfo?=null
+    val depthRule: SquatDepthRuleInfo?=null,
+    val motionValidation: SquatMotionGuardInfo?=null
 )
 
 class SquatCoachSession(val id: String, val side: SquatSide, private val epochMs: Long,
@@ -189,5 +190,6 @@ object SquatCoachJson {
             require(it.detectedReps<=8 && it.depthReference==null && it.referenceAttempts.isNullOrEmpty())
             require(it.reps.all { rep -> rep.referenceFreeDecision?.result==rep.result && rep.result.uncalibratedScore==null })
         }
+        if(it.motionValidation!=null) require(it.schemaVersion=="squat-coach-v3" && it.motionValidation==SquatMotionGuard.info)
     }
 }

@@ -75,7 +75,7 @@ internal class SquatCoachCapture(private val context: Context,
             "pose_model" to "pose_landmarker_lite.task","target_sample_interval_ms" to "125",
             "video_target_interval_ms" to "250","mode" to "phone_validation_preview",
             "depth_protocol" to if(referenceFree) "direct_side_view_thigh_geometry" else "two_reference_setup_reps_then_working_set"),
-            viewConfirmed,model,referenceModel,modelIssue,referenceFree)
+            viewConfirmed,model,referenceModel,modelIssue,referenceFree,validateStandingMotion=referenceFree)
         readiness.reset()
         video=AsyncSquatVideo(File(context.filesDir,"squat_checks"),id)
         startElapsed=SystemClock.elapsedRealtime();latestReceived=0

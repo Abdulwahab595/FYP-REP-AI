@@ -1,0 +1,100 @@
+{
+  "candidate_id": "squat-general-depth-v6",
+  "model_sha256": "5d20f6119635a26482783bac975911907e43fe4e37e6b76eb32f12e183d94364",
+  "source_archive_sha256": "ed62c2e79138f8271f5137c14de71ef66b205853dd399615f4007b6d2903e60f",
+  "label_review_sha256": "8cdc90736d6a0229d387e6e0171778b706bbb670c5b432b9d536ad03c814bfff",
+  "model_frozen_before_receipt": true,
+  "weights_features_margins_not_retuned": true,
+  "sources_excluded_from_fitting": true,
+  "latest_owner_label": "may be rep 4 and rep 5",
+  "latest_owner_label_uncertain": true,
+  "latest_assisted_depth_check": {
+    "labelled_recorded_true_squat_cycles": 7,
+    "states_agree_with_assisted_review": 7,
+    "unassessed": 0,
+    "setup_rep_excluded_from_depth_accuracy": [
+      1
+    ],
+    "scope": "Tentative owner4/5 plus assistant video review; seven classified true-squat cycles only. Whole session has camera movement and counting differences, so not a clean prospective fixed-view app trial."
+  },
+  "latest_current_app_shallow_reps": [
+    1,
+    4,
+    5
+  ],
+  "owner_and_video_confirm_non_squat_rep": [
+    1
+  ],
+  "latest_recording_protocol": "Includes setup movement, camera repositioning and two visible unrecorded cycles. Not a clean fixed-view eight-physical-rep trial.",
+  "previous_v24_moderate_diagnostic": [
+    {
+      "rep": 4,
+      "current_app_state": "REFERENCE_DEPTH",
+      "frozen_v6_state": "REFERENCE_DEPTH",
+      "frozen_v6_score": 0.01992314412148949
+    },
+    {
+      "rep": 5,
+      "current_app_state": "UNKNOWN",
+      "frozen_v6_state": "REFERENCE_DEPTH",
+      "frozen_v6_score": 0.13826262662118563
+    }
+  ],
+  "previous_label_caveat": "Owner earlier reported moderate shallow4/5; exact older-session identity not explicitly confirmed. Video is less deep than full examples but borderline against a precise anatomical depth target.",
+  "native_parity": {
+    "model_sha256": "5d20f6119635a26482783bac975911907e43fe4e37e6b76eb32f12e183d94364",
+    "cases": 16,
+    "states_match": true,
+    "maximum_feature_delta": 1.1102230246251565e-16,
+    "maximum_score_delta": 1.942890293094024e-16,
+    "replay": [
+      {
+        "role": "latest",
+        "count": 8,
+        "all_cycle_bounds_and_saved_results_match": true,
+        "speech_cues_match": true,
+        "cues": [
+          {
+            "kind": "READY"
+          },
+          {
+            "kind": "SHALLOW_DEPTH",
+            "rep": 1
+          },
+          {
+            "kind": "SHALLOW_DEPTH",
+            "rep": 4
+          },
+          {
+            "kind": "TARGET_REACHED",
+            "rep": 8
+          }
+        ]
+      },
+      {
+        "role": "previous",
+        "count": 8,
+        "all_cycle_bounds_and_saved_results_match": true,
+        "speech_cues_match": true,
+        "cues": [
+          {
+            "kind": "READY"
+          },
+          {
+            "kind": "SHALLOW_DEPTH",
+            "rep": 6
+          },
+          {
+            "kind": "TARGET_REACHED",
+            "rep": 8
+          }
+        ]
+      }
+    ],
+    "scope": "Compiled unchanged v0.25 counter/geometry/speech with external pinned-model shadow scoring. Includes observed setup/counting problems; not model deployment or live-camera validation."
+  },
+  "decision": "Do not replace current depth scoring with this candidate: it does not resolve the earlier subtler owner-intended errors and the newest set is not a clean protocol pass.",
+  "deployed": false,
+  "counting_bug_fix": "Handled separately by motion validation; this does not change the frozen model or turn this explored recording into a new independent test.",
+  "report_presentation_or_published_app_accuracy_updated": false
+}

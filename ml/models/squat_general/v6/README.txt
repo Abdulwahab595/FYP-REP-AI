@@ -1,4 +1,4 @@
-Squat learned-depth v6 — development passed; fresh phone validation pending
+Squat learned-depth v6 — development passed; phone audit does not support deployment
 
 Model: candidate-model.json
 SHA256: 5d20f6119635a26482783bac975911907e43fe4e37e6b76eb32f12e183d94364
@@ -44,7 +44,22 @@ on all92 fitting inputs: maximum feature delta2.85e-14 and score delta6.25e-17,
 with every state matching Python. This establishes arithmetic compatibility,
 not APK integration, camera accuracy or an additional accuracy evaluation.
 
-Next: validate the sealed candidate on one new mixed phone set kept out of fitting.
-Planned normal reps1-3 and7-8, moderate-shallow reps4-6. Use actual stated labels
-if the recording protocol differed. Preserve unknowns and count discrepancies.
-Only after that check supports replacement should Android integration proceed.
+Phone audit: see phone-audit.json. The subsequently supplied complete export
+contained a latest v0.25 recording and an earlier v0.24 moderate-depth example.
+Owner labels for the newest4/5 were tentative. Seven actual recorded squat
+cycles agreed with assisted video review, but the clip also contained a false
+setup count, camera repositioning and two unrecorded cycles. The false setup
+must not be credited as a successfully classified shallow squat. This is not
+a clean prospective eight-physical-rep fixed-view trial or an app accuracy score.
+
+The earlier owner-intended moderate4/5 remain accepted by this candidate, while
+the current app accepted4 and left5 unassessed. Their exact anatomical-depth
+labels are borderline in the video; these diagnostics still do not support
+claiming that the owner's subtler-depth problem is solved. A separate compiled
+native replay matched all16 feature/score/state comparisons and the original
+counter/speech outputs. Arithmetic correctness does not remove these limits.
+
+Decision: do not deploy or retune this sealed candidate. The later setup-count
+fix is a separate application regression change. These recordings are now
+explored evidence; do not reuse them as independent performance proof for a
+new model or counter developed against them. Report/presentation unchanged.

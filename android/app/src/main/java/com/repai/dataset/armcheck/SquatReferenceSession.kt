@@ -26,7 +26,9 @@ data class SquatReferenceLive(val snapshot: SquatReferenceSnapshot, val attempts
 class SquatReferenceSession(val id: String, val side: SquatSide, private val epochMs: Long,
     private val device: Map<String,String>, private val viewConfirmed: Boolean,
     private val kneeModel: SquatModelBundle?, private val referenceModel: SquatReferenceModel?,
-    private val modelIssue: String?, val referenceFree: Boolean=false) {
+    private val modelIssue: String?, val referenceFree: Boolean=false,
+    private val validateStandingMotion: Boolean=false) {
+    init { require(!validateStandingMotion || referenceFree) }
     private val observer=CurlCycleObserver(SquatCoachSettings.observer)
     private val frames=mutableListOf<SquatObservation>()
     private val events=mutableListOf<CurlCycleObservation>()
@@ -94,13 +96,19 @@ class SquatReferenceSession(val id: String, val side: SquatSide, private val epo
             previousGeometry=geometry
         }
         val inputIssue=if(changed) "geometry_changed" else leg.issue
-        observer.advance(frame.timestampMs,leg.kneeDegrees,inputIssue)?.let { event ->
+        observer.advance(frame.timestampMs,leg.kneeDegrees,inputIssue)?.let { observed ->
+            val quality=if(observed.status==CurlCycleObservationStatus.COMPLETED)
+                SquatDepthInputAdapter.extract(frames,observed,side) else null
+            val motionEvidence=if(validateStandingMotion && quality!=null)
+                SquatMotionGuard.evaluate(frames,observed,side,quality) else null
+            val event=if(motionEvidence?.reject==true) observed.copy(
+                status=CurlCycleObservationStatus.INCOMPLETE,reason=SquatMotionGuard.REJECTION_REASON) else observed
             events+=event
             if(event.status!=CurlCycleObservationStatus.COMPLETED) return@let
-            val quality=SquatDepthInputAdapter.extract(frames,event,side)
-            val bottom=SquatBottomGeometry.extract(frames,event,side,quality)
+            val input=checkNotNull(quality)
+            val bottom=SquatBottomGeometry.extract(frames,event,side,input)
             if(!referenceFree && referenceStatus==SquatReferenceStatus.COLLECTING) {
-                collectReference(event,quality,bottom,frame.receivedElapsedRealtimeMs)
+                collectReference(event,input,bottom,frame.receivedElapsedRealtimeMs)
             } else {
                 val delta=if(bottom.eligible && target!=null) bottom.thighMedian!!-target!! else null
                 val direct=if(referenceFree) SquatReferenceFreeDepth.assess(bottom,viewConfirmed) else null
@@ -111,7 +119,7 @@ class SquatReferenceSession(val id: String, val side: SquatSide, private val epo
                     referenceStatus==SquatReferenceStatus.LOST -> SquatDepthScore(SquatDepthState.UNKNOWN,null,"reference_lost")
                     else -> referenceModel!!.relativeScore(delta,bottom.eligible)
                 }
-                reps+=SquatCoachRep(reps.size+1,event,quality,result,
+                reps+=SquatCoachRep(reps.size+1,event,input,result,
                     if(referenceFree) null else SquatReferenceDecision(bottom,target,delta,support.map { it.number },establishedAt),
                     direct)
                 if(reps.size>=8) {
@@ -162,7 +170,8 @@ class SquatReferenceSession(val id: String, val side: SquatSide, private val epo
             endReason=reason,detectedReps=count,observations=events.toList(),reps=reps.toList(),
             frames=frames.toList(),speechAttempts=speech.toList(),referenceModel=if(referenceFree) null else referenceModel?.info,
             depthReference=if(referenceFree) null else snapshot(),referenceAttempts=if(referenceFree) emptyList() else attempts.toList(),
-            assessmentClosedAtMs=assessmentClosedAt,depthRule=if(referenceFree) SquatReferenceFreeDepth.info else null).also { finished=it }
+            assessmentClosedAtMs=assessmentClosedAt,depthRule=if(referenceFree) SquatReferenceFreeDepth.info else null,
+            motionValidation=if(validateStandingMotion) SquatMotionGuard.info else null).also { finished=it }
     }
 }
 

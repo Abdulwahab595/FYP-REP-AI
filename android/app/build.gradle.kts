@@ -11,8 +11,8 @@ android {
         applicationId = "com.repai.dataset.armcheck"
         minSdk = 24
         targetSdk = 34
-        versionCode = 25
-        versionName = "0.25-verified-export"
+        versionCode = 26
+        versionName = "0.26-squat-motion"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

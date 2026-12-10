@@ -1,0 +1,79 @@
+{
+  "version_code": 26,
+  "version_name": "0.26-squat-motion",
+  "apk": "outputs/REP-AI-v0.26-Squat-Counting.apk",
+  "apk_bytes": 63151794,
+  "apk_sha256": "9b858d14ee24cc97079127d830bd27d08fb0474a5a7bf50eba596f5b4b25899f",
+  "package": "com.repai.dataset.armcheck",
+  "signer_sha256": "c4604fc0115e32ebfbe76d443f2f1eb87699452e676b16f9573556206c082ebc",
+  "same_update_signature": true,
+  "change": "Count validation in the direct squat flow: confidence-supported near-standing knee movement with less than0.15 standing-thigh-length hip lowering is kept as an unconfirmed observation instead of a repetition. Other exercise counters, depth scoring and learned parameters unchanged.",
+  "motion_guard": "near_standing_motion_guard_v1",
+  "motion_rule_metadata_saved": true,
+  "old_saved_sets_not_rewritten_or_rescored": true,
+  "latest_phone_audit": "ml/models/squat_general/v6/phone-audit.json",
+  "squat_v6_deployed": false,
+  "squat_v6_decision": "Frozen candidate does not fix earlier owner-intended moderate4/5; do not deploy or retune.",
+  "tests": {
+    "tests": 251,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "new_regression_tests": 6,
+  "lint": {
+    "Warning": 152
+  },
+  "frozen_android_inputs": 169,
+  "changed_existing_v25_inputs": [
+    "android/app/src/main/java/com/repai/dataset/armcheck/CoachSetSummary.kt",
+    "android/app/src/main/java/com/repai/dataset/armcheck/SquatCoachCapture.kt",
+    "android/app/src/main/java/com/repai/dataset/armcheck/SquatCoachCore.kt",
+    "android/app/src/main/java/com/repai/dataset/armcheck/SquatReferenceSession.kt",
+    "android/app/build.gradle.kts"
+  ],
+  "packaged_assets_unchanged": 10,
+  "build_tasks": [
+    "assembleDebug",
+    "testDebugUnitTest",
+    "assembleDebugAndroidTest",
+    "lintDebug"
+  ],
+  "device_execution": "Instrumentation tests compiled but not run on a phone.",
+  "regression": {
+    "old_saved_record_roundtrips": 21,
+    "legacy_saved_sets_untouched": 10,
+    "direct_sets_unchanged": 10,
+    "owner_confirmed_setup_case_fixed": 1,
+    "before_completed_events": 77,
+    "after_completed_events": 76,
+    "sole_removed_event": "Owner-confirmed non-squat setup movement",
+    "all_retained_cycle_bounds_depth_results_and_video_references_match": true,
+    "latest_replayed_count": 7,
+    "latest_shallow_reps_after_renumbering": [
+      3,
+      4
+    ],
+    "latest_voice_cues": [
+      {
+        "kind": "READY",
+        "rep": null
+      },
+      {
+        "kind": "SHALLOW_DEPTH",
+        "rep": 3
+      }
+    ],
+    "review_initial_rep": 3,
+    "scope": "Regression on explored saved phone records, not new-user accuracy or a physical run of the new APK. The two other interrupted/unarmed physical attempts remain uncounted; no count is forced to eight."
+  },
+  "test_development_notes": [
+    "A first0.25 hip-motion hypothesis was rejected because raw video showed it would exclude a real extremely shallow squat; final0.15 guard preserves that case.",
+    "The first build was stopped while correcting a regression fixture field name.",
+    "First completed test run had two expectation failures: the guard also excluded a later post-target standing adjustment previously hidden by the old8rep cap. Video confirmed no squat. Expectations corrected without changing app logic or guard thresholds; final251tests passed."
+  ],
+  "scope": "Software fix checked on explored recorded data. This is not a new-user accuracy result or proof that every future non-exercise movement is rejected.",
+  "remaining_issue": "Earlier subtler depth-boundary cases remain unresolved. No new manual workout requested.",
+  "reports_presentations_and_code_review_guide_changed": false,
+  "next": "Install as an update when convenient; fix affects new sessions. Old saved result remains original. Continue depth-boundary work from existing evidence, keeping a separate model version and honest evaluation roles."
+}
